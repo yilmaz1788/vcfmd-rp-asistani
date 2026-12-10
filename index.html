@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VCFMD RP Asistanı</title>
+<meta name="claude:search" content="SAMP roleplay için /me ve /do tedavi akışı üreten Türkçe araç. Vaka yazılır veya hazır senaryo seçilir; satırlar sırayla kopyalanır. Doktor, paramedik ve itfaiye rolleri, kitapçık araması.">
+<style>
+:root{--bg:#eef0f5;--card:#fff;--ink:#171a24;--dim:#5d6477;--line:#d5d9e4;--acc:#c01d6b;--accink:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#10121a;--card:#191c27;--ink:#e8eaf2;--dim:#949bb0;--line:#2c3142;--acc:#ff4f9a;--accink:#170610}}
+:root[data-theme=dark]{--bg:#10121a;--card:#191c27;--ink:#e8eaf2;--dim:#949bb0;--line:#2c3142;--acc:#ff4f9a;--accink:#170610}
+:root[data-theme=light]{--bg:#eef0f5;--card:#fff;--ink:#171a24;--dim:#5d6477;--line:#d5d9e4;--acc:#c01d6b;--accink:#fff}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,Segoe UI,sans-serif}
+main{max-width:860px;margin:0 auto;padding:16px 14px 110px}
+h1{font-size:22px;margin:4px 0 0}small,.dim{color:var(--dim);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+textarea,input,select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:8px;max-width:100%}
+textarea{width:100%;resize:vertical}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:7px 12px;cursor:pointer}
+button.p{background:var(--acc);border-color:var(--acc);color:var(--accink);font-weight:600}
+button.on{border-color:var(--acc);color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+label{font-size:13px;color:var(--dim);display:flex;gap:6px;align-items:center}
+#chat{background:#0b0c10;color:#d7d9e0;border-radius:10px;padding:8px;margin-top:10px;font:14px/1.45 Arial,Helvetica,sans-serif}
+#chat h3{font-size:13px;color:#7fd8e8;margin:12px 6px 4px;display:flex;gap:8px;align-items:center}
+.ln{display:block;width:100%;text-align:left;background:none;border:0;border-left:3px solid transparent;border-radius:0;color:#c2a2da;padding:3px 8px;overflow-wrap:anywhere}
+.ln:hover{background:#1b1d27}.ln.done{opacity:.38}.ln.next{border-left-color:#ff4f9a;background:#1b1d27}
+.note{color:#e8c36a;font-size:13px;padding:2px 11px}
+#bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px}
+#bar div{max-width:832px;margin:0 auto;display:flex;gap:8px;align-items:center}
+#bar .p{flex:1;padding:11px}
+pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
+</style></head><body><main>
+<h1>VCFMD RP Asistanı</h1>
+<small>Doktor · Paramedik · İtfaiye için /me akışı. Yalnızca oyun içi roleplay içindir, gerçek tıbbi rehber değildir.</small>
+<div class="row"><button id="t1" class="on">Vaka</button><button id="t2">Kitapçıkta ara</button></div>
+
+<section id="v">
+<div class="card">
+<textarea id="vaka" rows="3" placeholder="Örn: Göğüs bölgesinden iki kurşun, iç kanama var, bilinci kapalı"></textarea>
+<div class="row">
+<label>Rolüm <select id="rol"><option>Tüm ekip (sahadan ameliyata)</option><option>EMT (BLS)</option><option>Paramedik (ALS)</option><option>Uzman Doktor (Acil)</option><option>Cerrah (Ameliyathane)</option><option>Hemşire (RN)</option><option>Uzman Hemşire (NP)</option><option>İtfaiye</option></select></label>
+<label>Detay <select id="detay"><option>Aşırı detaylı</option><option>Normal</option><option>Kısa</option></select></label>
+</div>
+<div class="row">
+<label>Yapay zekâ <select id="ai"><option value="claude">Claude</option><option value="chatgpt">ChatGPT</option><option value="gemini">Gemini</option></select></label>
+<label class="api">Model <input id="model" spellcheck="false" style="width:170px"></label>
+</div>
+<div class="row api"><input id="key" type="password" autocomplete="off" style="flex:1;min-width:200px"><label><input id="hatirla" type="checkbox"> Bu cihazda hatırla</label></div>
+<div class="dim" id="aibilgi"></div>
+<div class="row"><button class="p" id="uret">Yapay zekâ ile oluştur</button><button id="hazirBtn">Hazır senaryodan bul</button><button id="dur" hidden>Durdur</button></div>
+<div class="dim" id="durum" role="status"></div>
+<div id="elle" hidden>
+<div class="row"><a id="site" target="_blank" rel="noopener" style="color:var(--acc);font-weight:600"></a></div>
+<textarea id="yanit" rows="4" placeholder="Yapay zekânın verdiği yanıtın tamamını buraya yapıştır"></textarea>
+<div class="row"><button id="aktar">Yanıtı akışa çevir</button></div>
+</div>
+<div class="row"><input id="hf" placeholder="Hazır senaryolarda ara" style="flex:1;min-width:180px"></div>
+<div id="hazir"></div>
+</div>
+
+<div class="card" id="sonuc" hidden>
+<strong id="baslik"></strong>
+<div class="row">
+<label>Satır sınırı <input id="limit" type="number" min="60" max="144" value="120" style="width:72px"></label>
+<label><input id="sade" type="checkbox"> Türkçe harfleri sadeleştir</label>
+<button id="tum">Tümünü kopyala</button><button id="sifirla">Baştan başla</button>
+</div>
+<div class="row" id="fazlar"></div>
+<div id="chat"></div>
+<div class="row"><input id="gelisme" placeholder="Gelişme: karşı taraf /do yanıtı, örn. nabız 0'a düştü" style="flex:1;min-width:200px"><button id="devam">Devamını yaz</button></div>
+</div>
+</section>
+
+<section id="a" hidden><div class="card">
+<input id="q" placeholder="Örn: turnike, göğüs tüpü, hidrant, otopsi" style="width:100%">
+<div id="qs" class="dim" style="margin-top:8px">Kitapçıklar yükleniyor…</div></div></section>
+</main>
+<div id="bar" hidden><div><button class="p" id="sirada">Sıradakini kopyala</button><span class="dim" id="say"></span></div></div>
+<textarea id="yedek" hidden rows="2" style="position:fixed;bottom:70px;left:14px;width:calc(100% - 28px)"></textarea>
+
+<script src="senaryo.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let ham="",ad="",bitti=new Set(),kapali=new Set(),satirlar=[],KITAP=[],sample=null,ctl=null;
+const norm=s=>s.toLocaleLowerCase('tr').replace(/[çğıöşü]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u'}[c]));
+const duz=s=>s.replace(/[çğıöşüÇĞİÖŞÜ]/g,c=>"cgiosuCGIOSU"["çğıöşüÇĞİÖŞÜ".indexOf(c)]);
+
+function bol(l,max){
+  const m=l.match(/^(\/me|\/do)\s+(.*)$/); if(!m) return [l];
+  const [,k,g]=m; if(l.length<=max) return [l];
+  const out=[];let cur="";
+  for(const w of g.split(/\s+/)){
+    const bas=k+(out.length?" .. ":" ");
+    if(cur && (bas+cur+" "+w+" ..").length>max){out.push(bas+cur+" ..");cur=w}else cur=cur?cur+" "+w:w;
+  }
+  out.push(k+(out.length?" .. ":" ")+cur);return out;
+}
+function parcala(){
+  const f=[];let cur=null;
+  for(let l of ham.split('\n')){
+    l=l.trim().replace(/^[-*•]\s+/,'').replace(/\*\*/g,'').replace(/^`|`$/g,'');
+    if(!l) continue;
+    if(/^#+\s/.test(l)){cur={t:l.replace(/^#+\s*/,''),l:[]};f.push(cur);continue}
+    if(!cur){cur={t:"Akış",l:[]};f.push(cur)}
+    cur.l.push(l);
+  }
+  return f;
+}
+function ciz(){
+  const fz=parcala(),max=Math.min(144,Math.max(60,+$('limit').value||120)),sade=$('sade').checked;
+  const chat=$('chat'),chips=$('fazlar');chat.textContent="";chips.textContent="";satirlar=[];
+  fz.forEach((f,i)=>{
+    const c=document.createElement('button');c.textContent=f.t;c.className=kapali.has(i)?'':'on';
+    c.setAttribute('aria-pressed',!kapali.has(i));
+    c.onclick=()=>{kapali.has(i)?kapali.delete(i):kapali.add(i);ciz()};chips.append(c);
+    if(kapali.has(i))return;
+    const h=document.createElement('h3');h.textContent=f.t;chat.append(h);
+    f.l.forEach((l,j)=>{
+      if(!/^\/(me|do)\s/.test(l)){const d=document.createElement('div');d.className='note';d.textContent="Not: "+l.replace(/^!\s*/,'');chat.append(d);return}
+      bol(sade?duz(l):l,max).forEach((p,n)=>{
+        const id=i+'.'+j+'.'+n,b=document.createElement('button');b.className='ln';b.textContent=p;
+        b.onclick=()=>kopyala(p,id);chat.append(b);satirlar.push({id,p,b});
+      });
+    });
+  });
+  isaretle();
+}
+function isaretle(){
+  let n=null,k=0;
+  for(const s of satirlar){const d=bitti.has(s.id);if(d)k++;s.b.classList.toggle('done',d);s.b.classList.remove('next');if(!d&&!n)n=s}
+  if(n)n.b.classList.add('next');
+  $('say').textContent=k+" / "+satirlar.length;
+  $('sirada').textContent=n?"Sıradakini kopyala: "+n.p.slice(0,34)+"…":"Akış tamamlandı";
+  $('bar').hidden=!satirlar.length||$('v').hidden;
+  return n;
+}
+async function pano(t){
+  try{await navigator.clipboard.writeText(t);$('yedek').hidden=true;return true}
+  catch(e){const y=$('yedek');y.hidden=false;y.value=t;y.select();return false}
+}
+async function kopyala(p,id){await pano(p);if(id){bitti.add(id);const n=isaretle();n&&n.b.scrollIntoView({block:'nearest'})}kaydet()}
+function kaydet(){store.set('rp.son',{ham,ad,b:[...bitti],k:[...kapali]})}
+function goster(t,h){ad=t;ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;ciz();kaydet()}
+
+const GRUP=["Travma","Ameliyat","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
+SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
+const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
+function hazirCiz(){
+  const q=norm($('hf').value.trim()),o=$('hazir');o.textContent="";
+  for(const g of GRUP){
+    const l=SENARYOLAR.filter(s=>s.g===g&&(!q||q.split(/\s+/).every(w=>norm(s.ad+" "+s.k).includes(w))));
+    if(!l.length)continue;
+    const d=document.createElement('details'),m=document.createElement('summary'),r=document.createElement('div');
+    d.open=!!q||g==="Travma";m.textContent=g+" ("+l.length+")";m.style.cssText="cursor:pointer;margin-top:10px;font-weight:600";r.className='row';
+    for(const s of l){const b=document.createElement('button');b.textContent=s.ad;b.onclick=()=>ac(s);r.append(b)}
+    d.append(m,r);o.append(d);
+  }
+  if(!o.firstChild)o.textContent="Eşleşen hazır senaryo yok.";
+}
+$('hf').oninput=hazirCiz;hazirCiz();
+const EKSIZ=new Set(["var","bir","iki","ile","icin","hasta","oldu","ama","cok"]);
+function eslestir(q){
+  const w=norm(q).split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
+  const H=SENARYOLAR.map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
+  const var_=(h,x)=>h.some(y=>y.startsWith(x.slice(0,5))||x.startsWith(y));
+  const agirlik=w.map(x=>1/(1+H.filter(o=>var_(o.h,x)).length));
+  let best=null,sk=0;
+  for(const{s,h}of H){let n=0;w.forEach((x,i)=>{if(var_(h,x))n+=agirlik[i]+(h.includes(x)?0.01:0)});if(n>sk){sk=n;best=s}}
+  return best;
+}
+$('hazirBtn').onclick=()=>{
+  if(ctl)return;
+  const s=eslestir($('vaka').value);
+  if(s){goster(s.ad,s.m.trim());$('durum').textContent="En yakın hazır senaryo açıldı. Vakana tam uymayan adımları kontrol et."}
+  else $('durum').textContent="Uyan hazır senaryo yok. Yapay zekâ ile oluştur veya listeden seç.";
+};
+
+function ilgili(q,butce){
+  const w=[...new Set(norm(q).split(/\W+/).filter(x=>x.length>2).map(x=>x.slice(0,5)))];
+  const N=KITAP.length,idf=w.map(x=>Math.log(1+N/(1+KITAP.filter(c=>c.n.includes(x)).length)));
+  const sk=KITAP.map(c=>{let s=0;w.forEach((x,i)=>{const n=c.n.split(x).length-1;if(n)s+=idf[i]*(Math.min(n,4)+(c.nb.includes(x)?4:0))});return{c,s}}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s);
+  let out=[],len=0;for(const{c}of sk){if(len+c.t.length>butce)continue;out.push(c);len+=c.t.length}
+  return out;
+}
+const KURAL=`Sen SA-MP (GTA San Andreas Multiplayer) Vice City roleplay sunucusunda VCFMD itfaiye/medikal rolü yazan bir asistansın. Bu bir oyundur.
+Çıktı biçimi (başka hiçbir şey yazma, giriş ve kapanış cümlesi yok):
+## Aşama adı | Rol
+/me ...  (karakterin yaptığı eylem, 3. tekil şahıs, küçük harfle başlar)
+/do ...  (ortamı betimleme veya karşı oyuncuya soru)
+! ...    (oyuncuya OOC uyarı/not, oyuna yazılmaz)
+Kurallar:
+- Başından sonuna sıralı ilerle: güvenlik ve eldiven, ilk değerlendirme, müdahale, nakil, hastane, gerekiyorsa ameliyat, kapatma, devir, adli bildirim. Seçilen rol tek bir rolse yalnızca o rolün yapacağı aşamaları yaz ve devirle bitir.
+- Yetki sınırlarına uy: EMT damar yolu açamaz, entübasyon yapamaz. Hemşire cerrahi kesi, entübasyon yapamaz; ilaçları order ile verir. Krikotirotomi ve iğne dekompresyonu paramedik ve üstü. Göğüs tüpü ve ameliyat doktor.
+- Karşı oyuncunun yerine sonuç belirleme (powergaming yapma): bulgu ve sonuçları "/do ... var mı?" diye sor. Cevaba göre değişen adımları "!" notuyla belirt.
+- Her /me tek bir eylem olsun, en fazla 120 karakter civarı. Aletin, ilacın, dozun ve bölgenin adını yaz.
+- Önce aşağıdaki kitapçık alıntılarını esas al. Kitapçıkta olmayan bir adımı genel bilginle tamamlarsan o aşamanın başına "! Bu aşamada kitapçık dışı ekleme var." yaz. Kitapçıklar çelişirse seçtiğini "!" ile belirt.`;
+const DETAY={"Aşırı detaylı":"Aşırı detaylı yaz: hazırlık, her alet, her katman, her kontrol ayrı satır (tam süreçte 60-120 satır).","Normal":"Orta detayda yaz (25-50 satır).","Kısa":"Kısa ve hızlı yaz (10-20 satır)."};
+function istem(vaka,ek,butce){
+  const alinti=ilgili(vaka+" "+(ek||""),butce).map(c=>"[["+c.k+" — "+c.b+"]]\n"+c.t).join("\n\n");
+  let p=KURAL+"\n\nROL: "+$('rol').value+"\n"+DETAY[$('detay').value]+"\n\nKİTAPÇIK ALINTILARI:\n"+alinti+"\n\nVAKA: "+vaka;
+  if(ek)p+="\n\nŞU ANA KADARKİ AKIŞ:\n"+ham.slice(-12000)+"\n\nYENİ GELİŞME: "+ek+"\nYalnızca bu gelişmeden sonra yapılacak YENİ adımları aynı biçimde yaz.";
+  return p;
+}
+const HATA={rate_limited:"Kullanım sınırına takıldı, biraz sonra tekrar dene.",refused:"Bu istek yanıtlanmadı. Vakayı farklı yaz.",session_expired:"Oturum süresi doldu, sayfayı yenile.",not_granted:"Yapay zekâ izni verilmedi. Hazır senaryolar çalışmaya devam eder.",anahtar:"API anahtarı kabul edilmedi. Anahtarı ve seçili sağlayıcıyı kontrol et.",model:"Model bulunamadı. Model adını kontrol et.",bos:"Yanıt boş geldi, tekrar dene."};
+const AI={
+ claude:{ad:"Claude",model:"claude-sonnet-5-5",site:"https://claude.ai/new",anahtar:"Anthropic API anahtarı"},
+ chatgpt:{ad:"ChatGPT",model:"gpt-6.2-sol",site:"https://chatgpt.com/",anahtar:"OpenAI API anahtarı"},
+ gemini:{ad:"Gemini",model:"gemini-3.8-flash",site:"https://gemini.google.com/app",anahtar:"Gemini API anahtarı (Google AI Studio)"}};
+const claudeIcinde=!!window.claude;
+// yol: "sayfa" (Claude artifact), "api" (anahtarla doğrudan), "elle" (kopyala-yapıştır)
+function yol(){
+  const a=$('ai').value;
+  if(claudeIcinde)return a==="claude"?"sayfa":"elle";
+  return $('key').value.trim()?"api":"elle";
+}
+function aiArayuz(){
+  const a=AI[$('ai').value],y=yol();
+  document.querySelectorAll('.api').forEach(e=>e.hidden=claudeIcinde);
+  $('uret').textContent=y==="elle"?a.ad+" için istemi kopyala":a.ad+" ile oluştur";
+  $('aibilgi').textContent=y==="sayfa"?"Kendi Claude hesabının kullanımından harcar.":
+    y==="api"?"Anahtar yalnızca "+a.ad+" sunucusuna gönderilir. Kullanım API hesabından ücretlendirilebilir.":
+    claudeIcinde?"Bu sayfa "+a.ad+"'ye doğrudan bağlanamaz: istemi kopyala, "+a.ad+"'ye yapıştır, yanıtı geri getir.":
+    "Anahtar girersen otomatik oluşturur. Girmezsen istemi kopyalayıp "+a.ad+" sitesine yapıştırırsın.";
+  $('site').href=a.site;$('site').textContent=a.ad+" sitesini aç";
+}
+function aiSec(){
+  const k=$('ai').value,kayit=store.get('rp.ai.'+k)||{};
+  $('model').value=kayit.model||AI[k].model;
+  $('key').value=kayit.key||"";$('key').placeholder=AI[k].anahtar+" (isteğe bağlı)";
+  $('hatirla').checked=!!kayit.key;$('elle').hidden=true;$('yanit').value="";
+  store.set('rp.aisec',k);aiArayuz();
+}
+function aiKaydet(){
+  store.set('rp.ai.'+$('ai').value,{model:$('model').value.trim(),key:$('hatirla').checked?$('key').value.trim():""});
+  aiArayuz();
+}
+async function apiSor(p,signal){
+  const a=$('ai').value,key=$('key').value.trim(),model=$('model').value.trim()||AI[a].model;
+  let url,h={"content-type":"application/json"},body;
+  if(a==="claude"){url="https://api.anthropic.com/v1/messages";Object.assign(h,{"x-api-key":key,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"});body={model,max_tokens:16000,messages:[{role:"user",content:p}]}}
+  else if(a==="chatgpt"){url="https://api.openai.com/v1/chat/completions";h.authorization="Bearer "+key;body={model,messages:[{role:"user",content:p}],store:false}}
+  else{url="https://generativelanguage.googleapis.com/v1beta/models/"+encodeURIComponent(model)+":generateContent";h["x-goog-api-key"]=key;body={contents:[{role:"user",parts:[{text:p}]}],store:false}}
+  const r=await fetch(url,{method:"POST",headers:h,body:JSON.stringify(body),signal});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok){const m=j.error&&j.error.message||"";throw{code:r.status===401||r.status===403||/api key/i.test(m)?"anahtar":r.status===404?"model":r.status===429?"rate_limited":"api",mesaj:r.status+" "+m.slice(0,200)}}
+  let text,kesik;
+  if(a==="claude"){text=(j.content||[]).map(x=>x.text||"").join("");kesik=j.stop_reason==="max_tokens"}
+  else if(a==="chatgpt"){const c=j.choices&&j.choices[0]||{};text=c.message&&c.message.content||"";kesik=c.finish_reason==="length"}
+  else{const c=j.candidates&&j.candidates[0]||{};text=(c.content&&c.content.parts||[]).filter(x=>!x.thought).map(x=>x.text||"").join("");kesik=c.finishReason==="MAX_TOKENS"}
+  if(!text.trim())throw{code:"bos"};
+  return{text,truncated:kesik};
+}
+let bekleyen=null;
+async function sor(ek){
+  if(ctl)return;
+  const vaka=$('vaka').value.trim()||ad;
+  if(!vaka){$('durum').textContent="Önce vakayı yaz.";return}
+  const y=yol(),once=ek?ham+"\n## Gelişme: "+ek.replace(/\n/g,' ')+"\n":"";
+  if(y==="elle"){
+    bekleyen={vaka,ek,once};$('elle').hidden=false;$('yanit').value="";
+    const ok=await pano(istem(vaka,ek,24000));
+    $('durum').textContent=(ok?"İstem kopyalandı. ":"Alttaki kutudaki istemi kopyala. ")+AI[$('ai').value].ad+"'ye yapıştır, yanıtı aşağıdaki kutuya getir.";
+    $('elle').scrollIntoView({block:'nearest'});return;
+  }
+  if(y==="sayfa"&&!sample){$('durum').textContent="Yapay zekâ bu görünümde kullanılamıyor. Hazır senaryodan bul'u kullan.";return}
+  $('elle').hidden=true;
+  ctl=new AbortController();$('dur').hidden=false;$('uret').disabled=$('devam').disabled=$('ai').disabled=true;
+  $('durum').textContent="Düşünüyor… yanıt bir iki dakikayı bulabilir.";
+  const p=istem(vaka,ek,45000);let ilk=true;
+  const al=t=>{if(ilk){ilk=false;if(!ek){goster(vaka,"")}$('durum').textContent="Yazılıyor…"}ham=once+t;ciz()};
+  try{
+    let r;
+    if(y==="sayfa")r=await sample(p,{signal:ctl.signal,cache:false,onText:({text})=>al(text)});
+    else{r=await apiSor(p,ctl.signal);al(r.text)}
+    $('durum').textContent=r.truncated?"Yanıt yarıda kesildi. Gelişme kutusuna \"devam et\" yaz.":"Hazır.";
+    if(ek)$('gelisme').value="";
+  }catch(e){
+    if(e.code==="refused"&&!ilk){ham=once;ciz()}
+    $('durum').textContent=e.code==="cancelled"||e.name==="AbortError"?"Durduruldu.":HATA[e.code]||"Bağlantı hatası, tekrar dene. "+(e.mesaj||"");
+  }
+  ctl=null;$('dur').hidden=true;$('uret').disabled=$('devam').disabled=$('ai').disabled=false;kaydet();
+}
+$('aktar').onclick=()=>{
+  const t=$('yanit').value.trim();
+  if(!bekleyen||!/^\W*\/(me|do)\s/m.test(t)){$('durum').textContent="Kutuda /me veya /do satırı bulunamadı. Yanıtın tamamını yapıştır.";return}
+  const temiz=t.split('\n').filter(l=>!l.trim().startsWith('```')).join('\n');
+  if(bekleyen.ek){ham=bekleyen.once+temiz;ciz();kaydet();$('gelisme').value=""}else goster(bekleyen.vaka,temiz);
+  $('elle').hidden=true;$('durum').textContent="Hazır.";
+};
+$('ai').onchange=aiSec;$('model').onchange=$('hatirla').onchange=aiKaydet;$('key').oninput=aiKaydet;
+$('ai').value=store.get('rp.aisec')||"claude";aiSec();
+$('uret').onclick=()=>sor();
+$('devam').onclick=()=>{const g=$('gelisme').value.trim();if(g)sor(g)};
+$('dur').onclick=()=>ctl&&ctl.abort();
+$('sirada').onclick=()=>{const n=isaretle();if(n)kopyala(n.p,n.id)};
+$('tum').onclick=async()=>{$('durum').textContent=await pano(satirlar.map(s=>s.p).join('\n'))?"Tüm satırlar kopyalandı.":"Alttaki kutudan kopyala."};
+$('sifirla').onclick=()=>{bitti=new Set();isaretle();kaydet()};
+$('limit').onchange=$('sade').onchange=()=>{bitti=new Set();ciz();store.set('rp.ayar',{l:$('limit').value,s:$('sade').checked})};
+
+function sekme(a){$('v').hidden=a;$('a').hidden=!a;$('t1').classList.toggle('on',!a);$('t2').classList.toggle('on',a);isaretle()}
+$('t1').onclick=()=>sekme(false);$('t2').onclick=()=>sekme(true);
+function sirala(q){
+  const tam=norm(q).replace(/\s+/g,' ').trim();
+  const w=tam.split(/\W+/).filter(x=>x.length>1).map(x=>x.length>4?x.slice(0,x.length>6?5:4):x);
+  if(!w.length)return[];
+  return KITAP.map(c=>{
+    const bk=w.filter(x=>c.nb.includes(x)).length,mt=w.filter(x=>c.n.includes(x)).length;
+    if(!mt)return null;
+    const me=(c.t.match(/^\/me /gm)||[]).length,sik=w.reduce((t,x)=>t+Math.min(c.n.split(x).length-1,5),0);
+    const ilgiliMe=c.n.split('\n').filter(l=>l.startsWith('/me ')&&w.some(x=>l.includes(x))).length;
+    let p=mt*10+sik+bk*40+Math.min(me,8)+Math.min(ilgiliMe,8)*6;
+    if(bk===w.length)p+=200;
+    if(c.nb.includes(tam))p+=100;else if(c.n.includes(tam))p+=30;
+    if(mt===w.length)p+=50;
+    return{c,p};
+  }).filter(Boolean).sort((a,b)=>b.p-a.p).map(x=>x.c);
+}
+function kart(c,acik){
+  const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('pre');
+  d.open=acik;s.textContent=c.k+" — "+c.b;s.style.cssText="cursor:pointer;padding:4px 0"+(acik?";font-weight:600;color:var(--acc)":"");
+  p.textContent=c.t;d.append(s,p);
+  const me=c.t.split('\n').map(x=>x.trim()).filter(x=>/^\/(me|do)\s/.test(x));
+  if(me.length){const b=document.createElement('button');b.textContent="Bu bölümün /me satırlarını akışa al";b.onclick=()=>{if(ctl)return;goster(c.b,"## "+c.b.replace(/\n/g,' ')+"\n"+me.join('\n'));sekme(false);$('sonuc').scrollIntoView({block:'start'})};d.append(b)}
+  return d;
+}
+function ara(){
+  const q=$('q').value.trim(),o=$('qs');o.textContent="";
+  if(!q){o.textContent=KITAP.length?KITAP.length+" bölüm hazır. Aramak için yaz.":"Kitapçıklar yüklenemedi.";return}
+  const r=sirala(q).slice(0,20);
+  if(!r.length){o.textContent="Sonuç yok.";return}
+  o.append(kart(r[0],true));
+  if(r.length>1){const h=document.createElement('div');h.textContent="Diğer ilgili bölümler";h.style.margin="14px 0 4px";o.append(h);r.slice(1).forEach(c=>o.append(kart(c,false)))}
+}
+$('q').oninput=ara;
+
+const ay=store.get('rp.ayar');if(ay){$('limit').value=ay.l;$('sade').checked=ay.s}
+const son=store.get('rp.son');
+if(son&&son.ham){goster(son.ad,son.ham);bitti=new Set(son.b);kapali=new Set(son.k);ciz();kaydet()}
+fetch('kitap.json').then(r=>r.json()).then(j=>{KITAP=j.map(c=>({...c,n:norm(c.b+" "+c.t),nb:norm(c.b)}));ara()}).catch(()=>ara());
+if(claudeIcinde)claude.use('sample').then(s=>{sample=s});
+</script>
+</body></html>
