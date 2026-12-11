@@ -220,7 +220,7 @@ function goster(t,h){ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();
 
 function ekranDurum(a){ekranAcik=a;$('ekran').textContent=a?"Siyah ekranı gizle":"Siyah ekranı göster";$('ekran').classList.toggle('on',a);ciz()}
 const gecik=(f,ms=220)=>{let z;return()=>{clearTimeout(z);z=setTimeout(f,ms)}};
-const GRUP=["Tekli kurşun","Saplanmalar","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
+const GRUP=["Tekli kurşun","Saplanmalar","Uzuv kopmaları","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
 SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
 const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
 function hazirCiz(){
@@ -238,9 +238,9 @@ function hazirCiz(){
 }
 $('hf').oninput=gecik(hazirCiz);hazirCiz();
 const EKSIZ=new Set(["var","bir","iki","ile","icin","hasta","oldu","ama"]);
-function eslestir(q){
+function eslestir(q,filtre){
   const w=norm(q).split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
-  const H=SENARYOLAR.filter(s=>!s.sap).map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
+  const H=SENARYOLAR.filter(s=>!s.sap&&(!filtre||filtre(s))).map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
   const var_=(h,x)=>h.some(y=>y.startsWith(x.slice(0,5))||x.startsWith(y));
   const agirlik=w.map(x=>1/(1+H.filter(o=>var_(o.h,x)).length));
   let best=null,sk=0;
@@ -251,8 +251,15 @@ $('hazirBtn').onclick=()=>{
   if(ctl)return;
   const c=COKLU.coz($('vaka').value);
   const q=norm($('vaka').value),cisim=/sarapnel/.test(q)?"sarapnel":/bomba|patlama/.test(q)?"bomba":/demir/.test(q)?"demir":/bicak|bicagi|bicakla/.test(q)&&/sapla/.test(q)?"bicak":null;
+  if(!/arac|trafik|kursun|vurul/.test(q)&&/\bkop(tu|an|ma|mus|uk)|sikis|ampu|kesilen (bacak|kol|el|ayak)|(bacagi|kolu|eli|ayagi) kesil/.test(q)){
+    const w=x=>new RegExp("(^|\\W)("+x+")").test(q),sik=/sikis|ezil/.test(q),ust=w("kol|omuz|omzu|dirsek|el($|\\W)|eli");
+    const ad=w("parma")?"Parmak / uzuv kopması":/sahada|cikarilam/.test(q)?"Sıkışan bacak: sahada zorunlu ampütasyon":sik?(ust?"Sıkışan kol (makine / ezilme)":w("baca|uyluk|uylug|ayak|ayag|baldir")?"Sıkışan bacak (ezilme)":null):
+      /patlama|bomba/.test(q)&&w("baca")?"Patlamada kopan bacak":w("el($|\\W)|eli|bilek|bileg")?"Kopan el (bilekten)":w("kol|dirsek")?"Kopan kol: dirsek üstü":w("ayak|ayag")?"Kopan ayak":w("baca|uyluk|uylug|baldir|diz")?(/diz alt|baldir/.test(q)?"Kesilen bacak: diz altı":"Kesilen bacak: diz üstü"):null;
+    const s=ad?SENARYOLAR.find(s=>s.ad===ad):eslestir($('vaka').value,x=>x.g==="Uzuv kopmaları");
+    if(s){goster(s.ad,s.m);$('durum').textContent="Uzuv kopması / sıkışma senaryosu açıldı.";return}
+  }
   if(cisim&&!/body packer|paket/.test(q)){
-    const r=c.bolgeler.map(b=>b==="pelvis"?"karin":b).filter(b=>["gogus","karin","bacak","kol"].includes(b));
+    const r=c.bolgeler.map(b=>b==="pelvis"?"karin":b==="omuz"?"kol":b).filter(b=>["gogus","karin","bacak","kol"].includes(b));
     const v=/kirik|kirig/.test(q)?2:/kanama/.test(q)?1:0;
     const bol=r.length>2?"agir":r.length===2&&cisim!=="bicak"?"coklu":r[0];
     const s=bol&&SENARYOLAR.find(s=>s.sap&&s.sap[0]===cisim&&s.sap[1]===bol&&(bol==="agir"||bol==="coklu"||s.sap[2]===v));
@@ -261,7 +268,7 @@ $('hazirBtn').onclick=()=>{
     $('durum').textContent="Bölgeyi de yaz (göğüs, karın, bacak, kol) veya Saplanmalar listesinden seç.";return;
   }
   if(c.yar.length===1&&c.yar[0].b==="kol"&&c.yar[0].t==="kursun"&&/(^|\W)(el|eli|elin|elinden|elden|avuc\w*|parma\w*)(\W|$)/.test(norm($('vaka').value))){const s=SENARYOLAR.find(s=>s.ad==="Tek kurşun: el");goster(s.ad,s.m);$('durum').textContent="Elden kurşun senaryosu açıldı.";return}
-  const tekIc=c.yar.length===1&&c.yar[0].t==="kursun"&&norm($('vaka').value).includes("ic kanama")&&["bacak","kol","gogus","karin","pelvis"].includes(c.yar[0].b);
+  const tekIc=c.yar.length===1&&c.yar[0].t==="kursun"&&norm($('vaka').value).includes("ic kanama")&&["bacak","kol","omuz","gogus","karin","pelvis"].includes(c.yar[0].b);
   if(!tekIc&&(c.yar.length>1||c.yar.some(y=>y.t!=="darbe"))){goster($('vaka').value.trim(),COKLU.olustur(c.yar));$('durum').textContent="Ameliyat aşamalarıyla akış oluşturuldu: "+c.yar.map(y=>COKLU.B[y.b].ad+" ("+COKLU.TUR[y.t].toLowerCase()+")").join(", ")+".";return}
   const s=eslestir($('vaka').value);
   if(s){goster(s.ad,s.m.trim());$('durum').textContent="En yakın hazır senaryo açıldı. Vakana tam uymayan adımları kontrol et."}

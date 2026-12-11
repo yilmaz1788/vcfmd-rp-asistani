@@ -273,6 +273,41 @@ const V=`
 /me sağlam üst ve alt omurlara pedikül vidaları yerleştirip rodlarla bağlar.
 /me dren koyup kas, fasya ve cildi kapatır.
 
+@omuz|Omuz
+#saha
+/me gömleği keserek omzun önünü, arkasını ve koltuk altını açar.
+/me yaraya avucuyla sıkı bası yapar, turnike yeri olmadığı için hemostatik gazlı bezle tıkar.
+/me köprücük kemiği üstündeki çukura bastırarak subklavian akımı azaltır.
+/me radial nabzı, el sıkma gücünü ve parmak hissini iki tarafta karşılaştırır.
+/me yaralı tarafın akciğerini dinler, boyun venlerine bakar.
+/do Nefes darlığı, büyüyen şişlik veya kolda güç kaybı var mı?
+#kursun
+/me sırtta ve koltuk altında çıkış deliği arar, göğse yakın deliği valfli bantla kapatır.
+#bicak
+/me saplı cismi çıkarmadan ruloyla sabitler.
+#darbe
+/me çıkık veya kırık şüphesinde kolu askı ve gövde bandajıyla sabitler.
+#acil
+/me omuz, köprücük ve akciğer grafisi çektirir.
+/me BT anjiyografiyle subklavian ve aksiller damarları, muayeneyle brakiyal pleksusu değerlendirir.
+/do Kırık, damar yaralanması veya akciğerde hava var mı?
+/me Sefazolin ve tetanos aşısı uygulatır.
+#am Omuz: damar ve sinir onarımı | Damar cerrahı
+/me başı karşıya çevirip omuz altına destek koyar, boyun ve göğsü de boyar.
+/me köprücük kemiği altından omuz oluğuna uzanan kesi açar.
+/me pektoral kası ayırıp aksiller damar paketini bulur.
+/me yaralanmanın yukarısında subklavian arterden kontrol alır.
+/me brakiyal pleksus dallarını lastik bantla koruyup klempleri yerleştirir.
+/me arteri uç uca veya safen ven greftiyle onarır, veni diker veya bağlar.
+/me kesik pleksus dallarını işaretleyip temiz kesiyse 8-0 ile onarır.
+/do Radial nabız geri geldi mi?
+#am Omuz: kemik, eklem ve kapatma | Ortopedist
+/me eklemi bol serumla yıkayıp serbest kemik ve mermi parçalarını çıkarır.
+/me kırık humerus başını veya köprücüğü kilitli plakla sabitler; dağınıksa geçici spacer koyar.
+/me rotator manşet yırtığını dikişli ankorla onarır.
+/me dren koyup deltoid, cilt altı ve cildi kat kat kapatır.
+/me kolu omuz askısıyla abduksiyon yastığına alır.
+
 @kol|Kol / el
 #saha
 /me kolu açıp fışkıran kanama arar.
@@ -347,8 +382,8 @@ for(const l of V.split('\n')){
 }
 const TUR={kursun:"Kurşun",bicak:"Bıçak",darbe:"Darbe / kaza"};
 // Saha önceliği: büyük kanama, hava yolu, solunum, diğerleri
-const SAHA=["bacak","kol","boyun","yuz","gogus","pelvis","karin","kafa","sirt"];
-const CERRAHI=["boyun","gogus","karin","pelvis","kafa","sirt","yuz","bacak","kol"];
+const SAHA=["bacak","omuz","kol","boyun","yuz","gogus","pelvis","karin","kafa","sirt"];
+const CERRAHI=["boyun","omuz","gogus","karin","pelvis","kafa","sirt","yuz","bacak","kol"];
 function olustur(yar){
   const var_=id=>yar.find(y=>y.b===id),tur=new Set(yar.map(y=>y.t)),delici=tur.has("kursun")||tur.has("bicak"),o=[];
   const faz=(t,r,l)=>{if(l.length)o.push("## "+t+" | "+r,...l)};
@@ -408,7 +443,7 @@ function olustur(yar){
     "/me saatlik vital, idrar, dren ve bilinç takibi order eder.",
     "/me ağrı kesici, antibiyotik, mide koruyucu ve pıhtı önleme planını yazar.",
     var_("kafa")?"/me iki saatte bir göz bebeği ve Glasgow kontrolü ister, kontrol BT'si planlar.":"/me altı saat sonra kontrol hemogramı ve görüntüleme planlar.",
-    (var_("bacak")||var_("kol"))?"/me uzuvda nabız, renk, ısı ve kompartman gerginliğini saatlik kontrol ettirir.":"/me yara yeri ve ateşi enfeksiyon açısından izletir."]);
+    (var_("bacak")||var_("kol")||var_("omuz"))?"/me uzuvda nabız, renk, ısı ve kompartman gerginliğini saatlik kontrol ettirir.":"/me yara yeri ve ateşi enfeksiyon açısından izletir."]);
   faz("Adli işlem ve rapor","Doktor",delici?[
     "/me kıyafet, mermi veya cismi ayrı delil torbalarına koyup etiketler.",
     "/me delilleri VCPD memuruna imza karşılığı teslim eder.",
@@ -426,7 +461,8 @@ const BOLGE={
  karin:/\b(karin\w*|karn\w*|batin\w*|mide\w*|bagirsak\w*|karaciger\w*|dalak\w*|govde\w*)/,
  pelvis:/\b(pelvis\w*|kalca\w*|kasik\w*|kasig\w*)/,
  sirt:/\b(sirt\w*|omurga\w*|bel(i|in|inden|ine)\b)/,
- kol:/\b(kol(u|un|una|unu|unda|undan|dan|a|lar\w*)?|omuz\w*|omzu\w*|el(i|in|ine|inde|inden)|dirsek\w*|dirseg\w*|bilek\w*|bileg\w*)\b/,
+ omuz:/\b(omuz\w*|omzu\w*)/,
+ kol:/\b(kol(u|un|una|unu|unda|undan|dan|a|lar\w*)?|el(i|in|ine|inde|inden)|dirsek\w*|dirseg\w*|bilek\w*|bileg\w*)\b/,
  bacak:/\b(baca[kg]\w*|uyluk\w*|uylug\w*|baldir\w*|diz(i|in|inden|ine)?\b|ayak\w*|ayag\w*)/};
 const TURRE={kursun:/kursun|vurul|silah|mermi|ates edil|tarand/,bicak:/bicak|bicag|kesici|saplan|sislen/,darbe:/kaza|dus(t|me|en|mus|up)|yuksekten|darp|ezil|kiri[kg]|carp|patlama|dayak|travma/};
 function coz(metin){
@@ -442,7 +478,7 @@ window.COKLU={B,TUR,olustur,coz};
 const S=window.SENARYOLAR,ekle=(g,ad,k,t,...ids)=>S.push({g,ad,k,m:olustur(ids.map(b=>({b,t})))});
 for(const id in B)ekle("Ameliyatlı kurşun",B[id].ad+" kurşun yaralanması (ameliyatlı)",B[id].ad+" kursun ameliyatli",'kursun',id);
 const C="Çoklu yaralanma";
-const K=[["Göğüs + bacak",'gogus','bacak'],["Karın + bacak",'karin','bacak'],["Gövde (göğüs + karın) + bacak",'gogus','karin','bacak'],["Göğüs + karın",'gogus','karin'],["Kafa + göğüs",'kafa','gogus'],["Kafa + bacak",'kafa','bacak'],["Göğüs + kol",'gogus','kol'],["Karın + kol",'karin','kol'],["Boyun + göğüs",'boyun','gogus'],["Pelvis + bacak",'pelvis','bacak'],["Sırt + göğüs",'sirt','gogus'],["Kol + bacak",'kol','bacak'],["Kafa + göğüs + bacak",'kafa','gogus','bacak'],["Taranma: göğüs + karın + kol + bacak",'gogus','karin','kol','bacak']];
+const K=[["Göğüs + bacak",'gogus','bacak'],["Karın + bacak",'karin','bacak'],["Gövde (göğüs + karın) + bacak",'gogus','karin','bacak'],["Göğüs + karın",'gogus','karin'],["Kafa + göğüs",'kafa','gogus'],["Kafa + bacak",'kafa','bacak'],["Göğüs + kol",'gogus','kol'],["Karın + kol",'karin','kol'],["Boyun + göğüs",'boyun','gogus'],["Pelvis + bacak",'pelvis','bacak'],["Sırt + göğüs",'sirt','gogus'],["Kol + bacak",'kol','bacak'],["Kafa + göğüs + bacak",'kafa','gogus','bacak'],["Omuz + göğüs",'omuz','gogus'],["Omuz + karın",'omuz','karin'],["Omuz + bacak",'omuz','bacak'],["Boyun + omuz",'boyun','omuz'],["İki bölge: omuz + kol",'omuz','kol'],["Taranma: göğüs + karın + kol + bacak",'gogus','karin','kol','bacak']];
 for(const[ad,...i]of K)ekle(C,ad+" kurşun",ad+" kursun coklu",'kursun',...i);
 for(const[ad,...i]of [["Göğüs + karın",'gogus','karin'],["Boyun + kol",'boyun','kol'],["Karın + bacak",'karin','bacak']])ekle(C,ad+" bıçaklanma",ad+" bicak coklu",'bicak',...i);
 for(const[ad,...i]of [["Kafa + göğüs + bacak",'kafa','gogus','bacak'],["Pelvis + karın + bacak",'pelvis','karin','bacak'],["Göğüs + kol",'gogus','kol'],["Yüz + kafa",'yuz','kafa'],["Politravma: kafa + göğüs + karın + pelvis",'kafa','gogus','karin','pelvis']])ekle(C,ad+" (kaza)",ad+" kaza coklu",'darbe',...i);
