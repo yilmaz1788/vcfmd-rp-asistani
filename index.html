@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#c01d6b">
 <title>VCFMD RP Asistanı</title>
 <meta name="claude:search" content="SAMP roleplay için /me ve /do tedavi akışı üreten Türkçe araç. Vaka yazılır veya hazır senaryo seçilir; satırlar sırayla kopyalanır. Doktor, paramedik ve itfaiye rolleri, kitapçık araması.">
 <style>
@@ -30,10 +31,34 @@ label{font-size:13px;color:var(--dim);display:flex;gap:6px;align-items:center}
 #bar div{max-width:832px;margin:0 auto;display:flex;gap:8px;align-items:center}
 #bar .p{flex:1;padding:11px}
 pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
+.notlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px;margin-top:8px;align-items:start}
+.not{border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--bg)}
+.not summary{cursor:pointer;font-weight:600;color:var(--acc);padding:4px 0}
+.not ul{margin:4px 0;padding-left:18px;font-size:13.5px}
+summary{min-height:28px}
+button{touch-action:manipulation}
+.tabs{position:sticky;top:env(safe-area-inset-top,0);z-index:5;background:var(--bg);padding:8px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#bar{padding-bottom:calc(10px + env(safe-area-inset-bottom));z-index:6}
+#fazlar{max-height:132px;overflow:auto}
+@media(max-width:600px){
+main{padding:10px 10px calc(120px + env(safe-area-inset-bottom))}
+h1{font-size:20px}.card{padding:10px}
+textarea,input,select{font-size:16px}
+button{min-height:44px}
+input:not([type=checkbox]),select{min-height:44px}
+label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-width:0}
+.tabs button{padding:6px 4px;font-size:14px}
+#hazir .row button{flex:1 1 100%;text-align:left}
+#fazlar{flex-wrap:nowrap;overflow-x:auto;max-height:none}
+#fazlar button{flex:0 0 auto;max-width:75vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#chat{padding:6px;font-size:15px}.ln{padding:9px 8px;min-height:40px}
+.notlar{grid-template-columns:1fr}
+#sirada{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+}
 </style></head><body><main>
 <h1>VCFMD RP Asistanı</h1>
 <small>Doktor · Paramedik · İtfaiye için /me akışı. Yalnızca oyun içi roleplay içindir, gerçek tıbbi rehber değildir.</small>
-<div class="row"><button id="t1" class="on">Vaka</button><button id="t2">Kitapçıkta ara</button><button id="t3">Teşhis rehberi</button></div>
+<div class="tabs"><button id="t1" class="on">Vaka</button><button id="t2">Kitapçıkta ara</button><button id="t3">Teşhis rehberi</button></div>
 
 <section id="v">
 <div class="card">
@@ -55,11 +80,7 @@ pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
 <textarea id="yanit" rows="4" placeholder="Yapay zekânın verdiği yanıtın tamamını buraya yapıştır"></textarea>
 <div class="row"><button id="aktar">Yanıtı akışa çevir</button></div>
 </div>
-<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">Çoklu yaralanma oluşturucu</summary>
-<div class="row" id="bolgeler"></div>
-<div class="row"><button class="p" id="birlestir">Müdahale ve ameliyat akışını oluştur</button></div></details>
-<div class="row"><input id="hf" placeholder="Hazır senaryolarda ara" style="flex:1;min-width:180px"></div>
-<div id="hazir"></div>
+
 </div>
 
 <div class="card" id="sonuc" hidden>
@@ -73,6 +94,24 @@ pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
 <div class="row" id="fazlar"></div>
 <div id="chat"></div>
 <div class="row"><input id="gelisme" placeholder="Gelişme: karşı taraf /do yanıtı, örn. nabız 0'a düştü" style="flex:1;min-width:200px"><button id="devam">Devamını yaz</button></div>
+</div>
+<details class="card" id="hnot" open><summary style="cursor:pointer;font-weight:700">Hızlı notlar (aç / kapat)</summary>
+<div class="row" style="margin-top:8px"><button type="button" id="nac">Tümünü aç</button><button type="button" id="nkapa">Tümünü kapat</button></div>
+<div class="notlar">
+<details class="not" open><summary>Damar yolu açma</summary><ul><li>Turnike bağla, veni parmakla bul, antiseptikle sil</li><li>İğnenin kesik yüzü yukarıda, 15-30 derece gir</li><li>Kan gelince açıyı düşür, yalnız kanülü ilerlet</li><li>Turnikeyi çöz, iğneyi kesici atığa at, sabitle</li><li>14G ağır travma · 16-18G travma · 20G rutin · 22G çocuk/yaşlı · 24G bebek</li></ul></details>
+<details class="not" open><summary>Serum takma</summary><ul><li>Ad, son kullanma tarihi ve berraklığı kontrol et</li><li>Klemp kapalıyken seti torbaya sapla, damlalığı yarıla</li><li>Havayı boşalt, branüle vidala, hızı ayarla</li><li>İzotonik / Ringer: sıvı kaybı, yanık · Dekstroz: şeker düşüklüğü</li><li>Kalp krizi ve kafa travmasına bağlı nabız bozukluğunda bolus yok</li></ul></details>
+<details class="not" open><summary>Temel ilaçlar (yetişkin)</summary><ul><li>Ağrı: Parasetamol, Fentanil, Morfin</li><li>Adrenalin: arrest 1 mg IV · anafilaksi 0,5 mg IM</li><li>Atropin 0,5-1 mg: nabız düşüklüğü</li><li>Amiodaron (Cordarone): arrest 300 mg · ritim 150 mg</li><li>Traneksamik Asit 1 g: kanama · Sefazolin: antibiyotik</li><li>Aspirin 300 mg: kalp krizi · Nalokson: opioid · Midazolam: nöbet</li></ul></details>
+<details class="not" open><summary>Nabız düşük (60 altı)</summary><ul><li>Travma: izotonik bolus + Ringer + Atropin</li><li>Kalp krizi, uyanık: Atropin, yetmezse Dopamin (bolus yok)</li><li>Kalp krizi, baygın/şokta: pacing (TCP) + Atropin + Dopamin</li><li>Yarı uyanıksa pacing öncesi Midazolam</li><li>Nabız 0: CPR + Adrenalin</li></ul></details>
+<details class="not" open><summary>Nabız yüksek (100 üstü)</summary><ul><li>Travma: izotonik bolus + Ringer; kanamayı durdur</li><li>Kalp krizi 140-180: seruma Cordarone + IV Lidokain</li><li>Kalp krizi 180 üstü: SYNC 50J + Cordarone</li><li>Düzenli dar kompleks, stabil: vagal manevra, Adenozin 6 mg, sonra 12 mg</li><li>Nabız 0: CPR; VF/VT ise şok + Adrenalin</li></ul></details>
+<details class="not" open><summary>Entübasyon ve ilaçları</summary><ul><li><b>Hazırlık:</b> aspiratör, laringoskop, tüp, stile, kapnografi; 3 dk preoksijenasyon</li><li><b>1. Ön ilaç (IV):</b> Fentanil 1-2 mcg/kg (yaklaşık 100 mcg)</li><li><b>2. Uyutucu, birini seç:</b> Etomidat 0,3 mg/kg · Ketamin 1-2 mg/kg (travma, düşük tansiyon) · Propofol 1,5-2 mg/kg (tansiyonu düşürür) · uyanık hastada Midazolam</li><li><b>3. Kas gevşetici:</b> Roküronyum 1 mg/kg veya Süksinilkolin 1-1,5 mg/kg (yanık, ezilme, yüksek potasyumda verme)</li><li><b>4. Tüp:</b> 45-60 sn bekle; sol elde laringoskop, tüpü ses tellerinden geçir (erkek ~23, kadın ~21 cm), kafı şişir</li><li><b>5. Doğrula:</b> kapnografi + iki akciğer ve mideyi dinle, tüpü sabitle</li><li><b>6. İdame:</b> Midazolam veya Propofol + Fentanil; kas gevşeticiden sonra uyutucuyu ihmal etme</li><li>Her ilaçtan sonra damar yolunu serumla yıka · İlaç ve entübasyon Doktor/Paramedik yetkisinde</li></ul></details>
+<details class="not" open><summary>Solunum yönetimi</summary><ul><li>Hedef SpO2 94-98 · KOAH 88-92</li><li>Nazal kanül 2-6 L · basit maske 6-10 L · NRB 10-15 L</li><li>Solunum yetersizse BVM: 5-6 saniyede bir soluk</li><li>Baygın, öğürmeyen: OPA · NPA kafa tabanı kırığında yok</li><li>Göğüste delik: valfli bant · tansiyon pnömotoraks: iğne</li><li>Astım/KOAH: Salbutamol + İpratropium nebül</li></ul></details>
+</div></details>
+<div class="card"><strong>Hazır senaryolar</strong>
+<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">Çoklu yaralanma oluşturucu</summary>
+<div class="row" id="bolgeler"></div>
+<div class="row"><button class="p" id="birlestir">Müdahale ve ameliyat akışını oluştur</button></div></details>
+<div class="row"><input id="hf" placeholder="Hazır senaryolarda ara" style="flex:1;min-width:180px"></div>
+<div id="hazir"></div>
 </div>
 </section>
 
@@ -88,6 +127,7 @@ pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
 
 <script src="senaryo.js"></script>
 <script src="coklu.js"></script>
+<script src="detay.js"></script>
 <script src="teshis.js"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -153,7 +193,7 @@ async function kopyala(p,id){await pano(p);if(id){bitti.add(id);const n=isaretle
 function kaydet(){store.set('rp.son',{ham,ad,b:[...bitti],k:[...kapali]})}
 function goster(t,h){ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;ciz();kaydet()}
 
-const GRUP=["Çoklu yaralanma","Ameliyatlı kurşun","Travma","Ameliyat","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
+const GRUP=["Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
 SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
 const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
 function hazirCiz(){
@@ -162,14 +202,14 @@ function hazirCiz(){
     const l=SENARYOLAR.filter(s=>s.g===g&&(!q||q.split(/\s+/).every(w=>norm(s.ad+" "+s.k).includes(w))));
     if(!l.length)continue;
     const d=document.createElement('details'),m=document.createElement('summary'),r=document.createElement('div');
-    d.open=!!q||g==="Travma";m.textContent=g+" ("+l.length+")";m.style.cssText="cursor:pointer;margin-top:10px;font-weight:600";r.className='row';
+    d.open=!!q;m.textContent=g+" ("+l.length+")";m.style.cssText="cursor:pointer;margin-top:10px;font-weight:600";r.className='row';
     for(const s of l){const b=document.createElement('button');b.textContent=s.ad;b.onclick=()=>ac(s);r.append(b)}
     d.append(m,r);o.append(d);
   }
   if(!o.firstChild)o.textContent="Eşleşen hazır senaryo yok.";
 }
 $('hf').oninput=hazirCiz;hazirCiz();
-const EKSIZ=new Set(["var","bir","iki","ile","icin","hasta","oldu","ama","cok"]);
+const EKSIZ=new Set(["var","bir","iki","ile","icin","hasta","oldu","ama"]);
 function eslestir(q){
   const w=norm(q).split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
   const H=SENARYOLAR.map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
@@ -386,6 +426,9 @@ function ara(){
 }
 $('q').oninput=ara;
 
+const nd=store.get('rp.not')||{};document.querySelectorAll('.not').forEach((d,i)=>{if(nd[i]===false)d.open=false;d.addEventListener('toggle',()=>{nd[i]=d.open;store.set('rp.not',nd)})});
+if(store.get('rp.hnot')===false)$('hnot').open=false;$('hnot').addEventListener('toggle',()=>store.set('rp.hnot',$('hnot').open));
+for(const[id,v]of[['nac',true],['nkapa',false]])$(id).onclick=()=>document.querySelectorAll('.not').forEach(d=>d.open=v);
 const ay=store.get('rp.ayar');if(ay){$('limit').value=ay.l;$('sade').checked=ay.s}
 const son=store.get('rp.son');
 if(son&&son.ham){goster(son.ad,son.ham);bitti=new Set(son.b);kapali=new Set(son.k);ciz();kaydet()}

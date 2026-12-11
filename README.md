@@ -18,12 +18,13 @@ API anahtarını bu depoya asla yazma.
 - Çoklu yaralanma oluşturucu: bölge ve yaralanma türü seçerek akış kurar.
 - Teşhis rehberi: şikâyete göre hangi tetkikin neden kullanılacağı.
 - Kitapçık araması.
+- Ana ekranda hızlı notlar, kırık ve madde krizi senaryoları, dikiş rehberi; telefona uyumlu.
 
 ## Dosyalar
 - `index.html` — uygulama
-- `senaryo.js`, `coklu.js` — hazır ve çoklu yaralanma senaryoları
+- `senaryo.js`, `coklu.js`, `detay.js` — hazır ve çoklu yaralanma senaryoları
 - `teshis.js` — teşhis rehberi
 - `kitap.json` — sunucu kitapçık metinleri
 - `ek-rehber.json` — yapay zekâ ile eklenen bölümler
 
-Önceki sürüm `yedek-2026-12-11` dalındadır.
+Önceki sürüm `yedek-2026-12-11-2` dalındadır.
