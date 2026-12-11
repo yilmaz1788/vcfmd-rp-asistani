@@ -289,6 +289,7 @@ $('hazirBtn').onclick=()=>{
   const icK=q.includes("ic kanama");
   let hz=null;
   if(icK&&c.yar.length<2&&(!c.yar[0]||c.yar[0].b==="kol")&&/(^|\W)(el|eli|elin|elinde|elinden|elde|elden|avuc\w*)(\W|$)/.test(q))hz=/kursun|vur/.test(q)?"Elden kurşun + iç kanama":"Elde iç kanama (darbe, kurşunsuz)";
+  else if(icK&&/kursun|vur/.test(q)&&/(^|\W)(iki|2) bacag?k?/.test(q)&&String(c.yar.map(y=>y.b))==="bacak")hz="İki bacaktan kurşun + iç kanama";
   else if(icK&&/kursun|vur/.test(q)&&!/(^|\W)(iki|2|cift)(\W|$)/.test(q)){hz={"bacak":"Bacaktan kurşun + iç kanama","karin":"Karından kurşun + iç kanama","karin,omuz":"Omuz + karından kurşun + iç kanama","gogus,karin,omuz":"Omuz + gövdeden (göğüs + karın) kurşun + iç kanama"}[c.yar.map(y=>y.b).sort()]}
   if(hz){const s=SENARYOLAR.find(s=>s.ad===hz);goster(s.ad,s.m);$('durum').textContent="Hazır iç kanama senaryosu açıldı.";return}
   if((!c.yar[0]&&/kursun|vur/.test(q)||c.yar.length===1&&c.yar[0].b==="kol"&&c.yar[0].t==="kursun")&&/(^|\W)(elde|el|eli|elin|elinden|elden|avuc\w*|parma\w*)(\W|$)/.test(norm($('vaka').value))){const s=SENARYOLAR.find(s=>s.ad==="Tek kurşun: el");goster(s.ad,s.m);$('durum').textContent="Elden kurşun senaryosu açıldı.";return}
