@@ -55,6 +55,8 @@ label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-wid
 .notlar{grid-template-columns:1fr}
 #sirada{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
 }
+#chat{max-height:55vh;overflow:auto;-webkit-overflow-scrolling:touch}
+#chat .ln{content-visibility:auto;contain-intrinsic-size:auto 44px}
 </style></head><body><main>
 <h1>VCFMD RP Asistanı</h1>
 <small>Doktor · Paramedik · İtfaiye için /me akışı. Yalnızca oyun içi roleplay içindir, gerçek tıbbi rehber değildir.</small>
@@ -83,12 +85,20 @@ label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-wid
 
 </div>
 
+<div class="card"><strong>Vaka seç (hazır senaryolar)</strong>
+<div class="row" id="sonrow" hidden><button type="button" id="sonac"></button></div>
+<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">Çoklu yaralanma oluşturucu</summary>
+<div class="row" id="bolgeler"></div>
+<div class="row"><button class="p" id="birlestir">Müdahale ve ameliyat akışını oluştur</button></div></details>
+<div class="row"><input id="hf" placeholder="Hazır senaryolarda ara" style="flex:1;min-width:180px"></div>
+<div id="hazir"></div>
+</div>
 <div class="card" id="sonuc" hidden>
 <strong id="baslik"></strong>
 <div class="row">
 <label>Satır sınırı <input id="limit" type="number" min="60" max="144" value="120" style="width:72px"></label>
 <label><input id="sade" type="checkbox"> Türkçe harfleri sadeleştir</label>
-<button id="tum">Tümünü kopyala</button><button id="sifirla">Baştan başla</button>
+<button id="ekran" type="button" class="on">Siyah ekranı gizle</button><button id="vkapat" type="button">✕ Vakayı kapat</button><button id="tum">Tümünü kopyala</button><button id="sifirla">Baştan başla</button>
 </div>
 <details id="tpanel" hidden style="margin-top:8px"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Bu vakada hangi teşhis kullanılır?</summary><div id="tplan"></div></details>
 <div class="row" id="fazlar"></div>
@@ -106,13 +116,6 @@ label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-wid
 <details class="not" open><summary>Entübasyon ve ilaçları</summary><ul><li><b>Hazırlık:</b> aspiratör, laringoskop, tüp, stile, kapnografi; 3 dk preoksijenasyon</li><li><b>1. Ön ilaç (IV):</b> Fentanil 1-2 mcg/kg (yaklaşık 100 mcg)</li><li><b>2. Uyutucu, birini seç:</b> Etomidat 0,3 mg/kg · Ketamin 1-2 mg/kg (travma, düşük tansiyon) · Propofol 1,5-2 mg/kg (tansiyonu düşürür) · uyanık hastada Midazolam</li><li><b>3. Kas gevşetici:</b> Roküronyum 1 mg/kg veya Süksinilkolin 1-1,5 mg/kg (yanık, ezilme, yüksek potasyumda verme)</li><li><b>4. Tüp:</b> 45-60 sn bekle; sol elde laringoskop, tüpü ses tellerinden geçir (erkek ~23, kadın ~21 cm), kafı şişir</li><li><b>5. Doğrula:</b> kapnografi + iki akciğer ve mideyi dinle, tüpü sabitle</li><li><b>6. İdame:</b> Midazolam veya Propofol + Fentanil; kas gevşeticiden sonra uyutucuyu ihmal etme</li><li>Her ilaçtan sonra damar yolunu serumla yıka · İlaç ve entübasyon Doktor/Paramedik yetkisinde</li></ul></details>
 <details class="not" open><summary>Solunum yönetimi</summary><ul><li>Hedef SpO2 94-98 · KOAH 88-92</li><li>Nazal kanül 2-6 L · basit maske 6-10 L · NRB 10-15 L</li><li>Solunum yetersizse BVM: 5-6 saniyede bir soluk</li><li>Baygın, öğürmeyen: OPA · NPA kafa tabanı kırığında yok</li><li>Göğüste delik: valfli bant · tansiyon pnömotoraks: iğne</li><li>Astım/KOAH: Salbutamol + İpratropium nebül</li></ul></details>
 </div></details>
-<div class="card"><strong>Hazır senaryolar</strong>
-<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">Çoklu yaralanma oluşturucu</summary>
-<div class="row" id="bolgeler"></div>
-<div class="row"><button class="p" id="birlestir">Müdahale ve ameliyat akışını oluştur</button></div></details>
-<div class="row"><input id="hf" placeholder="Hazır senaryolarda ara" style="flex:1;min-width:180px"></div>
-<div id="hazir"></div>
-</div>
 </section>
 
 <section id="a" hidden><div class="card">
@@ -132,7 +135,7 @@ label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-wid
 <script>
 const $=id=>document.getElementById(id);
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let ham="",ad="",bitti=new Set(),kapali=new Set(),satirlar=[],KITAP=[],sample=null,ctl=null;
+let ekranAcik=true,ham="",ad="",bitti=new Set(),kapali=new Set(),satirlar=[],KITAP=[],sample=null,ctl=null;
 const norm=s=>s.toLocaleLowerCase('tr').replace(/[çğıöşü]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u'}[c]));
 const duz=s=>s.replace(/[çğıöşüÇĞİÖŞÜ]/g,c=>"cgiosuCGIOSU"["çğıöşüÇĞİÖŞÜ".indexOf(c)]);
 
@@ -160,26 +163,27 @@ function parcala(){
 }
 function ciz(){
   const fz=parcala(),max=Math.min(144,Math.max(60,+$('limit').value||120)),sade=$('sade').checked;
-  const chat=$('chat'),chips=$('fazlar');chat.textContent="";chips.textContent="";satirlar=[];
+  const chat=$('chat'),chips=$('fazlar'),frag=document.createDocumentFragment();chat.textContent="";chat.hidden=!ekranAcik;chips.textContent="";satirlar=[];
   fz.forEach((f,i)=>{
     const c=document.createElement('button');c.textContent=f.t;c.className=kapali.has(i)?'':'on';
     c.setAttribute('aria-pressed',!kapali.has(i));
     c.onclick=()=>{kapali.has(i)?kapali.delete(i):kapali.add(i);ciz()};chips.append(c);
     if(kapali.has(i))return;
-    const h=document.createElement('h3');h.textContent=f.t;chat.append(h);
+    const h=document.createElement('h3');h.textContent=f.t;if(ekranAcik)frag.append(h);
     f.l.forEach((l,j)=>{
       bol(sade?duz(l):l,max).forEach((p,n)=>{
-        const id=i+'.'+j+'.'+n,b=document.createElement('button');b.className='ln';b.textContent=p;
-        b.onclick=()=>kopyala(p,id);chat.append(b);satirlar.push({id,p,b});
+        const id=i+'.'+j+'.'+n;let b=null;
+        if(ekranAcik){b=document.createElement('button');b.className='ln';b.textContent=p;b.onclick=()=>kopyala(p,id);frag.append(b)}
+        satirlar.push({id,p,b});
       });
     });
   });
-  isaretle();
+  chat.append(frag);isaretle();
 }
 function isaretle(){
   let n=null,k=0;
-  for(const s of satirlar){const d=bitti.has(s.id);if(d)k++;s.b.classList.toggle('done',d);s.b.classList.remove('next');if(!d&&!n)n=s}
-  if(n)n.b.classList.add('next');
+  for(const s of satirlar){const d=bitti.has(s.id);if(d)k++;if(s.b){s.b.classList.toggle('done',d);s.b.classList.remove('next')}if(!d&&!n)n=s}
+  if(n&&n.b)n.b.classList.add('next');
   $('say').textContent=k+" / "+satirlar.length;
   $('sirada').textContent=n?"Sıradakini kopyala: "+n.p.slice(0,34)+"…":"Akış tamamlandı";
   $('bar').hidden=!satirlar.length||$('v').hidden;
@@ -189,10 +193,12 @@ async function pano(t){
   try{await navigator.clipboard.writeText(t);$('yedek').hidden=true;return true}
   catch(e){const y=$('yedek');y.hidden=false;y.value=t;y.select();return false}
 }
-async function kopyala(p,id){await pano(p);if(id){bitti.add(id);const n=isaretle();n&&n.b.scrollIntoView({block:'nearest'})}kaydet()}
-function kaydet(){store.set('rp.son',{ham,ad,b:[...bitti],k:[...kapali]})}
-function goster(t,h){ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;ciz();kaydet()}
+async function kopyala(p,id){await pano(p);if(id){bitti.add(id);const n=isaretle();if(n&&n.b){const c=$('chat');c.scrollTop+=n.b.getBoundingClientRect().top-c.getBoundingClientRect().top-c.clientHeight/3}}kaydet()}
+function kaydet(){if(ham)store.set('rp.son',{ham,ad,b:[...bitti],k:[...kapali]})}
+function goster(t,h){ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;$('sonrow').hidden=true;ekranDurum(true);$('chat').scrollTop=0;kaydet()}
 
+function ekranDurum(a){ekranAcik=a;$('ekran').textContent=a?"Siyah ekranı gizle":"Siyah ekranı göster";$('ekran').classList.toggle('on',a);ciz()}
+const gecik=(f,ms=220)=>{let z;return()=>{clearTimeout(z);z=setTimeout(f,ms)}};
 const GRUP=["Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
 SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
 const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
@@ -203,12 +209,13 @@ function hazirCiz(){
     if(!l.length)continue;
     const d=document.createElement('details'),m=document.createElement('summary'),r=document.createElement('div');
     d.open=!!q;m.textContent=g+" ("+l.length+")";m.style.cssText="cursor:pointer;margin-top:10px;font-weight:600";r.className='row';
-    for(const s of l){const b=document.createElement('button');b.textContent=s.ad;b.onclick=()=>ac(s);r.append(b)}
+    const doldur=()=>{if(r.firstChild)return;for(const s of l){const b=document.createElement('button');b.textContent=s.ad;b.onclick=()=>ac(s);r.append(b)}};
+    d.addEventListener('toggle',()=>{if(d.open)doldur()});if(d.open)doldur();
     d.append(m,r);o.append(d);
   }
   if(!o.firstChild)o.textContent="Eşleşen hazır senaryo yok.";
 }
-$('hf').oninput=hazirCiz;hazirCiz();
+$('hf').oninput=gecik(hazirCiz);hazirCiz();
 const EKSIZ=new Set(["var","bir","iki","ile","icin","hasta","oldu","ama"]);
 function eslestir(q){
   const w=norm(q).split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
@@ -303,7 +310,7 @@ async function apiSor(p,signal){
   if(!text.trim())throw{code:"bos"};
   return{text,truncated:kesik};
 }
-let bekleyen=null;
+let bekleyen=null,cizZ=0;
 async function sor(ek){
   if(ctl)return;
   const vaka=$('vaka').value.trim()||ad;
@@ -322,7 +329,7 @@ async function sor(ek){
   ctl=new AbortController();$('dur').hidden=false;$('uret').disabled=$('devam').disabled=$('ai').disabled=true;
   $('durum').textContent="Düşünüyor… yanıt bir iki dakikayı bulabilir.";
   const p=istem(vaka,ek,45000);let ilk=true;
-  const al=t=>{if(ilk){ilk=false;if(!ek){goster(vaka,"")}$('durum').textContent="Yazılıyor…"}ham=once+t;ciz()};
+  const al=t=>{if(ilk){ilk=false;if(!ek){goster(vaka,"")}$('durum').textContent="Yazılıyor…"}ham=once+t;if(!cizZ)cizZ=setTimeout(()=>{cizZ=0;ciz()},700)};
   try{
     let r;
     if(y==="sayfa")r=await sample(p,{signal:ctl.signal,cache:false,onText:({text})=>al(text)});
@@ -333,6 +340,7 @@ async function sor(ek){
     if(e.code==="refused"&&!ilk){ham=once;ciz()}
     $('durum').textContent=e.code==="cancelled"||e.name==="AbortError"?"Durduruldu.":HATA[e.code]||"Bağlantı hatası, tekrar dene. "+(e.mesaj||"");
   }
+  clearTimeout(cizZ);cizZ=0;if(!ilk)ciz();
   ctl=null;$('dur').hidden=true;$('uret').disabled=$('devam').disabled=$('ai').disabled=false;kaydet();
 }
 $('aktar').onclick=()=>{
@@ -353,7 +361,7 @@ $('sifirla').onclick=()=>{bitti=new Set();isaretle();kaydet()};
 $('limit').onchange=$('sade').onchange=()=>{bitti=new Set();ciz();store.set('rp.ayar',{l:$('limit').value,s:$('sade').checked})};
 
 function sekme(n){['v','a','c'].forEach((id,i)=>$(id).hidden=i!==n);['t1','t2','t3'].forEach((id,i)=>$(id).classList.toggle('on',i===n));isaretle()}
-$('t1').onclick=()=>sekme(0);$('t2').onclick=()=>sekme(1);$('t3').onclick=()=>sekme(2);
+$('t1').onclick=()=>sekme(0);$('t2').onclick=()=>sekme(1);$('t3').onclick=()=>{sekme(2);if(!$('ts').firstChild)teshisCiz()};
 const el=(t,x,stil)=>{const e=document.createElement(t);if(x)e.textContent=x;if(stil)e.style.cssText=stil;return e};
 function durumKarti(d,acik){
   const k=el('details'),o=el('ol',"","padding-left:20px;margin:6px 0");k.open=acik;
@@ -365,8 +373,8 @@ function durumKarti(d,acik){
   k.append(o,el('div',"Alarm bulguları: "+d.uyari,"margin:4px 0 8px;color:var(--acc)"),b);return k;
 }
 function teshisPanel(metin){
-  const l=TESHIS.bul(metin.replace(/ teşhisi$/,'')),o=$('tplan');o.textContent="";$('tpanel').hidden=!l.length;
-  l.forEach((d,i)=>o.append(durumKarti(d,i===0)));
+  const l=TESHIS.bul(metin.replace(/ teşhisi$/,'')),o=$('tplan'),p=$('tpanel');o.textContent="";p.open=false;p.hidden=!l.length;
+  p.ontoggle=()=>{if(p.open&&!o.firstChild)l.forEach((d,i)=>o.append(durumKarti(d,i===0)))};
 }
 function teshisCiz(){
   const q=$('tq').value.trim(),o=$('ts');o.textContent="";
@@ -379,7 +387,7 @@ function teshisCiz(){
   for(const t of Object.values(TESHIS.T)){const x=el('details');x.append(el('summary',t.ad,"cursor:pointer;padding:3px 0"),el('div',"Gösterir: "+t.gosterir+". Dikkat: "+t.dikkat+".","font-size:13px"),el('pre',t.m.join('\n')));y.append(x)}
   o.append(y);
 }
-$('tq').oninput=teshisCiz;teshisCiz();
+$('tq').oninput=gecik(teshisCiz);
 for(const[id,b]of Object.entries(COKLU.B)){
   const l=el('label',b.ad+" "),x=el('select');x.dataset.b=id;
   for(const[v,t]of [["","yok"],...Object.entries(COKLU.TUR)]){const o=el('option',t);o.value=v;x.append(o)}
@@ -424,14 +432,18 @@ function ara(){
   o.append(kart(r[0],true));
   if(r.length>1){const h=document.createElement('div');h.textContent="Diğer ilgili bölümler";h.style.margin="14px 0 4px";o.append(h);r.slice(1).forEach(c=>o.append(kart(c,false)))}
 }
-$('q').oninput=ara;
+$('q').oninput=gecik(ara);
 
 const nd=store.get('rp.not')||{};document.querySelectorAll('.not').forEach((d,i)=>{if(nd[i]===false)d.open=false;d.addEventListener('toggle',()=>{nd[i]=d.open;store.set('rp.not',nd)})});
 if(store.get('rp.hnot')===false)$('hnot').open=false;$('hnot').addEventListener('toggle',()=>store.set('rp.hnot',$('hnot').open));
 for(const[id,v]of[['nac',true],['nkapa',false]])$(id).onclick=()=>document.querySelectorAll('.not').forEach(d=>d.open=v);
 const ay=store.get('rp.ayar');if(ay){$('limit').value=ay.l;$('sade').checked=ay.s}
 const son=store.get('rp.son');
-if(son&&son.ham){goster(son.ad,son.ham);bitti=new Set(son.b);kapali=new Set(son.k);ciz();kaydet()}
+function sonDugme(v){$('sonrow').hidden=!(v&&v.ham);if(v&&v.ham)$('sonac').textContent="↩ Son vakaya devam et: "+v.ad}
+sonDugme(son);
+$('sonac').onclick=()=>{const v=store.get('rp.son')||son;if(!v||!v.ham)return;goster(v.ad,v.ham);bitti=new Set(v.b);kapali=new Set(v.k);ciz();kaydet();$('sonuc').scrollIntoView({block:'start'})};
+$('ekran').onclick=()=>ekranDurum(!ekranAcik);
+$('vkapat').onclick=()=>{if(ctl)ctl.abort();const v={ham,ad,b:[...bitti],k:[...kapali]};kaydet();ham="";satirlar=[];$('chat').textContent="";$('fazlar').textContent="";$('sonuc').hidden=true;$('bar').hidden=true;$('vaka').value="";$('durum').textContent="";sonDugme(v)};
 Promise.all(['kitap.json','ek-rehber.json'].map(f=>fetch(f).then(r=>r.json()).catch(()=>[]))).then(([a,b])=>{KITAP=[...a,...b].map(c=>({...c,ek:c.k.startsWith('Ek Rehber'),n:norm(c.b+" "+c.t),nb:norm(c.b)}));ara()}).catch(()=>ara());
 if(claudeIcinde)claude.use('sample').then(s=>{sample=s});
 </script>
