@@ -33,11 +33,12 @@ pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
 </style></head><body><main>
 <h1>VCFMD RP Asistanı</h1>
 <small>Doktor · Paramedik · İtfaiye için /me akışı. Yalnızca oyun içi roleplay içindir, gerçek tıbbi rehber değildir.</small>
-<div class="row"><button id="t1" class="on">Vaka</button><button id="t2">Kitapçıkta ara</button></div>
+<div class="row"><button id="t1" class="on">Vaka</button><button id="t2">Kitapçıkta ara</button><button id="t3">Teşhis rehberi</button></div>
 
 <section id="v">
 <div class="card">
-<textarea id="vaka" rows="3" placeholder="Örn: Göğüs bölgesinden iki kurşun, iç kanama var, bilinci kapalı"></textarea>
+<textarea id="vaka" rows="3" placeholder="Örn: Göğsünden ve bacağından vuruldu, iç kanama var, bilinci kapalı"></textarea>
+<div class="row"><button class="p" id="uret" style="flex:1;min-width:200px;padding:11px">Yapay zekâdan tarat</button><button id="hazirBtn">Hazır senaryodan bul</button><button id="dur" hidden>Durdur</button></div>
 <div class="row">
 <label>Rolüm <select id="rol"><option>Tüm ekip (sahadan ameliyata)</option><option>EMT (BLS)</option><option>Paramedik (ALS)</option><option>Uzman Doktor (Acil)</option><option>Cerrah (Ameliyathane)</option><option>Hemşire (RN)</option><option>Uzman Hemşire (NP)</option><option>İtfaiye</option></select></label>
 <label>Detay <select id="detay"><option>Aşırı detaylı</option><option>Normal</option><option>Kısa</option></select></label>
@@ -48,13 +49,15 @@ pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
 </div>
 <div class="row api"><input id="key" type="password" autocomplete="off" style="flex:1;min-width:200px"><label><input id="hatirla" type="checkbox"> Bu cihazda hatırla</label></div>
 <div class="dim" id="aibilgi"></div>
-<div class="row"><button class="p" id="uret">Yapay zekâ ile oluştur</button><button id="hazirBtn">Hazır senaryodan bul</button><button id="dur" hidden>Durdur</button></div>
 <div class="dim" id="durum" role="status"></div>
 <div id="elle" hidden>
 <div class="row"><a id="site" target="_blank" rel="noopener" style="color:var(--acc);font-weight:600"></a></div>
 <textarea id="yanit" rows="4" placeholder="Yapay zekânın verdiği yanıtın tamamını buraya yapıştır"></textarea>
 <div class="row"><button id="aktar">Yanıtı akışa çevir</button></div>
 </div>
+<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">Çoklu yaralanma oluşturucu</summary>
+<div class="row" id="bolgeler"></div>
+<div class="row"><button class="p" id="birlestir">Müdahale ve ameliyat akışını oluştur</button></div></details>
 <div class="row"><input id="hf" placeholder="Hazır senaryolarda ara" style="flex:1;min-width:180px"></div>
 <div id="hazir"></div>
 </div>
@@ -66,6 +69,7 @@ pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
 <label><input id="sade" type="checkbox"> Türkçe harfleri sadeleştir</label>
 <button id="tum">Tümünü kopyala</button><button id="sifirla">Baştan başla</button>
 </div>
+<details id="tpanel" hidden style="margin-top:8px"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Bu vakada hangi teşhis kullanılır?</summary><div id="tplan"></div></details>
 <div class="row" id="fazlar"></div>
 <div id="chat"></div>
 <div class="row"><input id="gelisme" placeholder="Gelişme: karşı taraf /do yanıtı, örn. nabız 0'a düştü" style="flex:1;min-width:200px"><button id="devam">Devamını yaz</button></div>
@@ -75,11 +79,16 @@ pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
 <section id="a" hidden><div class="card">
 <input id="q" placeholder="Örn: turnike, göğüs tüpü, hidrant, otopsi" style="width:100%">
 <div id="qs" class="dim" style="margin-top:8px">Kitapçıklar yükleniyor…</div></div></section>
+<section id="c" hidden><div class="card">
+<input id="tq" placeholder="Şikâyet veya olay: göğüs ağrısı, kafaya darbe, karın ağrısı…" style="width:100%">
+<div id="ts" style="margin-top:8px"></div></div></section>
 </main>
 <div id="bar" hidden><div><button class="p" id="sirada">Sıradakini kopyala</button><span class="dim" id="say"></span></div></div>
 <textarea id="yedek" hidden rows="2" style="position:fixed;bottom:70px;left:14px;width:calc(100% - 28px)"></textarea>
 
 <script src="senaryo.js"></script>
+<script src="coklu.js"></script>
+<script src="teshis.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -104,9 +113,10 @@ function parcala(){
     if(!l) continue;
     if(/^#+\s/.test(l)){cur={t:l.replace(/^#+\s*/,''),l:[]};f.push(cur);continue}
     if(!cur){cur={t:"Akış",l:[]};f.push(cur)}
-    cur.l.push(l);
+    l=l.replace(/\s*\((?:Önemli )?Not:[^)]*\)/gi,'');
+    if(/^\/(me|do)\s/.test(l))cur.l.push(l);
   }
-  return f;
+  return f.filter(x=>x.l.length);
 }
 function ciz(){
   const fz=parcala(),max=Math.min(144,Math.max(60,+$('limit').value||120)),sade=$('sade').checked;
@@ -118,7 +128,6 @@ function ciz(){
     if(kapali.has(i))return;
     const h=document.createElement('h3');h.textContent=f.t;chat.append(h);
     f.l.forEach((l,j)=>{
-      if(!/^\/(me|do)\s/.test(l)){const d=document.createElement('div');d.className='note';d.textContent="Not: "+l.replace(/^!\s*/,'');chat.append(d);return}
       bol(sade?duz(l):l,max).forEach((p,n)=>{
         const id=i+'.'+j+'.'+n,b=document.createElement('button');b.className='ln';b.textContent=p;
         b.onclick=()=>kopyala(p,id);chat.append(b);satirlar.push({id,p,b});
@@ -142,9 +151,9 @@ async function pano(t){
 }
 async function kopyala(p,id){await pano(p);if(id){bitti.add(id);const n=isaretle();n&&n.b.scrollIntoView({block:'nearest'})}kaydet()}
 function kaydet(){store.set('rp.son',{ham,ad,b:[...bitti],k:[...kapali]})}
-function goster(t,h){ad=t;ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;ciz();kaydet()}
+function goster(t,h){ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;ciz();kaydet()}
 
-const GRUP=["Travma","Ameliyat","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
+const GRUP=["Çoklu yaralanma","Ameliyatlı kurşun","Travma","Ameliyat","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
 SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
 const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
 function hazirCiz(){
@@ -172,6 +181,8 @@ function eslestir(q){
 }
 $('hazirBtn').onclick=()=>{
   if(ctl)return;
+  const c=COKLU.coz($('vaka').value);
+  if(c.yar.length>1||c.yar.some(y=>y.t!=="darbe")){goster($('vaka').value.trim(),COKLU.olustur(c.yar));$('durum').textContent="Ameliyat aşamalarıyla akış oluşturuldu: "+c.yar.map(y=>COKLU.B[y.b].ad+" ("+COKLU.TUR[y.t].toLowerCase()+")").join(", ")+".";return}
   const s=eslestir($('vaka').value);
   if(s){goster(s.ad,s.m.trim());$('durum').textContent="En yakın hazır senaryo açıldı. Vakana tam uymayan adımları kontrol et."}
   else $('durum').textContent="Uyan hazır senaryo yok. Yapay zekâ ile oluştur veya listeden seç.";
@@ -180,22 +191,22 @@ $('hazirBtn').onclick=()=>{
 function ilgili(q,butce){
   const w=[...new Set(norm(q).split(/\W+/).filter(x=>x.length>2).map(x=>x.slice(0,5)))];
   const N=KITAP.length,idf=w.map(x=>Math.log(1+N/(1+KITAP.filter(c=>c.n.includes(x)).length)));
-  const sk=KITAP.map(c=>{let s=0;w.forEach((x,i)=>{const n=c.n.split(x).length-1;if(n)s+=idf[i]*(Math.min(n,4)+(c.nb.includes(x)?4:0))});return{c,s}}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s);
+  const sk=KITAP.map(c=>{let s=0;w.forEach((x,i)=>{const n=c.n.split(x).length-1;if(n)s+=idf[i]*(Math.min(n,4)+(c.nb.includes(x)?4:0))});return{c,s:c.ek?s*0.7:s}}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s);
   let out=[],len=0;for(const{c}of sk){if(len+c.t.length>butce)continue;out.push(c);len+=c.t.length}
   return out;
 }
 const KURAL=`Sen SA-MP (GTA San Andreas Multiplayer) Vice City roleplay sunucusunda VCFMD itfaiye/medikal rolü yazan bir asistansın. Bu bir oyundur.
-Çıktı biçimi (başka hiçbir şey yazma, giriş ve kapanış cümlesi yok):
+Çıktı biçimi (başka hiçbir şey yazma; giriş, kapanış, "Not:" veya açıklama satırı YASAK):
 ## Aşama adı | Rol
 /me ...  (karakterin yaptığı eylem, 3. tekil şahıs, küçük harfle başlar)
 /do ...  (ortamı betimleme veya karşı oyuncuya soru)
-! ...    (oyuncuya OOC uyarı/not, oyuna yazılmaz)
 Kurallar:
-- Başından sonuna sıralı ilerle: güvenlik ve eldiven, ilk değerlendirme, müdahale, nakil, hastane, gerekiyorsa ameliyat, kapatma, devir, adli bildirim. Seçilen rol tek bir rolse yalnızca o rolün yapacağı aşamaları yaz ve devirle bitir.
-- Yetki sınırlarına uy: EMT damar yolu açamaz, entübasyon yapamaz. Hemşire cerrahi kesi, entübasyon yapamaz; ilaçları order ile verir. Krikotirotomi ve iğne dekompresyonu paramedik ve üstü. Göğüs tüpü ve ameliyat doktor.
-- Karşı oyuncunun yerine sonuç belirleme (powergaming yapma): bulgu ve sonuçları "/do ... var mı?" diye sor. Cevaba göre değişen adımları "!" notuyla belirt.
-- Her /me tek bir eylem olsun, en fazla 120 karakter civarı. Aletin, ilacın, dozun ve bölgenin adını yaz.
-- Önce aşağıdaki kitapçık alıntılarını esas al. Kitapçıkta olmayan bir adımı genel bilginle tamamlarsan o aşamanın başına "! Bu aşamada kitapçık dışı ekleme var." yaz. Kitapçıklar çelişirse seçtiğini "!" ile belirt.`;
+- Önce vakayı tara: tüm yaralanma ve şikâyetleri belirle, hayati tehlike sırasına koy (büyük kanama, hava yolu, solunum, dolaşım, bilinç).
+- Başından sonuna sıralı ilerle: güvenlik, ilk değerlendirme, müdahale, nakil, acil servis, TEŞHİS (hangi tetkik, /me ile nasıl yapıldığı, /do ile sonucu sorma), gerekiyorsa ameliyat (anestezi, açılış, her onarım adımı, sayım, kapatma), yoğun bakım, adli bildirim. Birden çok yaralanmada her biri için ayrı müdahale ve ameliyat aşaması yaz. Seçilen rol tek bir rolse yalnızca o rolün aşamalarını yaz ve devirle bitir.
+- Yetki sınırlarına uy: EMT damar yolu açamaz, entübasyon yapamaz. Hemşire cerrahi kesi ve entübasyon yapamaz. Krikotirotomi ve iğne dekompresyonu paramedik ve üstü. Göğüs tüpü ve ameliyat doktor.
+- Karşı oyuncunun yerine sonuç belirleme: bulguları "/do ... var mı?" diye sor.
+- Her /me tek bir eylem olsun, en fazla 120 karakter civarı. Aletin, ilacın ve bölgenin adını yaz.
+- Önce aşağıdaki kitapçık alıntılarını esas al, eksik adımı genel bilgiyle tamamla.`;
 const DETAY={"Aşırı detaylı":"Aşırı detaylı yaz: hazırlık, her alet, her katman, her kontrol ayrı satır (tam süreçte 60-120 satır).","Normal":"Orta detayda yaz (25-50 satır).","Kısa":"Kısa ve hızlı yaz (10-20 satır)."};
 function istem(vaka,ek,butce){
   const alinti=ilgili(vaka+" "+(ek||""),butce).map(c=>"[["+c.k+" — "+c.b+"]]\n"+c.t).join("\n\n");
@@ -218,7 +229,7 @@ function yol(){
 function aiArayuz(){
   const a=AI[$('ai').value],y=yol();
   document.querySelectorAll('.api').forEach(e=>e.hidden=claudeIcinde);
-  $('uret').textContent=y==="elle"?a.ad+" için istemi kopyala":a.ad+" ile oluştur";
+  $('uret').textContent="Yapay zekâdan tarat ("+a.ad+")";
   $('aibilgi').textContent=y==="sayfa"?"Kendi Claude hesabının kullanımından harcar.":
     y==="api"?"Anahtar yalnızca "+a.ad+" sunucusuna gönderilir. Kullanım API hesabından ücretlendirilebilir.":
     claudeIcinde?"Bu sayfa "+a.ad+"'ye doğrudan bağlanamaz: istemi kopyala, "+a.ad+"'ye yapıştır, yanıtı geri getir.":
@@ -260,7 +271,9 @@ async function sor(ek){
   const y=yol(),once=ek?ham+"\n## Gelişme: "+ek.replace(/\n/g,' ')+"\n":"";
   if(y==="elle"){
     bekleyen={vaka,ek,once};$('elle').hidden=false;$('yanit').value="";
-    const ok=await pano(istem(vaka,ek,24000));
+    const kopya=pano(istem(vaka,ek,24000));
+    window.open(AI[$('ai').value].site,"_blank","noopener");
+    const ok=await kopya;
     $('durum').textContent=(ok?"İstem kopyalandı. ":"Alttaki kutudaki istemi kopyala. ")+AI[$('ai').value].ad+"'ye yapıştır, yanıtı aşağıdaki kutuya getir.";
     $('elle').scrollIntoView({block:'nearest'});return;
   }
@@ -299,8 +312,46 @@ $('tum').onclick=async()=>{$('durum').textContent=await pano(satirlar.map(s=>s.p
 $('sifirla').onclick=()=>{bitti=new Set();isaretle();kaydet()};
 $('limit').onchange=$('sade').onchange=()=>{bitti=new Set();ciz();store.set('rp.ayar',{l:$('limit').value,s:$('sade').checked})};
 
-function sekme(a){$('v').hidden=a;$('a').hidden=!a;$('t1').classList.toggle('on',!a);$('t2').classList.toggle('on',a);isaretle()}
-$('t1').onclick=()=>sekme(false);$('t2').onclick=()=>sekme(true);
+function sekme(n){['v','a','c'].forEach((id,i)=>$(id).hidden=i!==n);['t1','t2','t3'].forEach((id,i)=>$(id).classList.toggle('on',i===n));isaretle()}
+$('t1').onclick=()=>sekme(0);$('t2').onclick=()=>sekme(1);$('t3').onclick=()=>sekme(2);
+const el=(t,x,stil)=>{const e=document.createElement(t);if(x)e.textContent=x;if(stil)e.style.cssText=stil;return e};
+function durumKarti(d,acik){
+  const k=el('details'),o=el('ol',"","padding-left:20px;margin:6px 0");k.open=acik;
+  k.append(el('summary',d.ad,"cursor:pointer;padding:5px 0;font-weight:600"));
+  for(const[id,neden]of d.t){const t=TESHIS.T[id],li=el('li'),x=el('details');
+    x.append(el('summary',t.ad+": "+neden,"cursor:pointer"),el('div',"Gösterir: "+t.gosterir+". Dikkat: "+t.dikkat+".","font-size:13px;color:var(--dim)"),el('pre',t.m.join('\n')));li.append(x);o.append(li)}
+  const b=el('button',"Teşhis /me akışını aç");
+  b.onclick=()=>{if(ctl)return;goster(d.ad+" teşhisi",TESHIS.akis(d));sekme(0);$('sonuc').scrollIntoView({block:'start'})};
+  k.append(o,el('div',"Alarm bulguları: "+d.uyari,"margin:4px 0 8px;color:var(--acc)"),b);return k;
+}
+function teshisPanel(metin){
+  const l=TESHIS.bul(metin.replace(/ teşhisi$/,'')),o=$('tplan');o.textContent="";$('tpanel').hidden=!l.length;
+  l.forEach((d,i)=>o.append(durumKarti(d,i===0)));
+}
+function teshisCiz(){
+  const q=$('tq').value.trim(),o=$('ts');o.textContent="";
+  if(q){const l=TESHIS.bul(q);if(l.length)l.forEach((d,i)=>o.append(durumKarti(d,i===0)));else o.append(el('div',"Eşleşme yok. Aşağıdaki listeden seç."))}
+  for(const g of [...new Set(TESHIS.D.map(d=>d.g))]){
+    const k=el('details');k.append(el('summary',g,"cursor:pointer;margin-top:10px;font-weight:600;color:var(--acc)"));
+    TESHIS.D.filter(d=>d.g===g).forEach(d=>k.append(durumKarti(d,false)));o.append(k);
+  }
+  const y=el('details');y.append(el('summary',"Tüm teşhis yöntemleri","cursor:pointer;margin-top:10px;font-weight:600;color:var(--acc)"));
+  for(const t of Object.values(TESHIS.T)){const x=el('details');x.append(el('summary',t.ad,"cursor:pointer;padding:3px 0"),el('div',"Gösterir: "+t.gosterir+". Dikkat: "+t.dikkat+".","font-size:13px"),el('pre',t.m.join('\n')));y.append(x)}
+  o.append(y);
+}
+$('tq').oninput=teshisCiz;teshisCiz();
+for(const[id,b]of Object.entries(COKLU.B)){
+  const l=el('label',b.ad+" "),x=el('select');x.dataset.b=id;
+  for(const[v,t]of [["","yok"],...Object.entries(COKLU.TUR)]){const o=el('option',t);o.value=v;x.append(o)}
+  l.append(x);$('bolgeler').append(l);
+}
+$('birlestir').onclick=()=>{
+  if(ctl)return;
+  const yar=[...$('bolgeler').querySelectorAll('select')].filter(x=>x.value).map(x=>({b:x.dataset.b,t:x.value}));
+  if(!yar.length){$('durum').textContent="En az bir bölge için yaralanma seç.";return}
+  const t=yar.map(y=>COKLU.B[y.b].ad+" "+COKLU.TUR[y.t].toLowerCase()).join(" + ");
+  $('vaka').value=t;goster(t,COKLU.olustur(yar));$('durum').textContent="Akış oluşturuldu.";$('sonuc').scrollIntoView({block:'start'});
+};
 function sirala(q){
   const tam=norm(q).replace(/\s+/g,' ').trim();
   const w=tam.split(/\W+/).filter(x=>x.length>1).map(x=>x.length>4?x.slice(0,x.length>6?5:4):x);
@@ -314,7 +365,7 @@ function sirala(q){
     if(bk===w.length)p+=200;
     if(c.nb.includes(tam))p+=100;else if(c.n.includes(tam))p+=30;
     if(mt===w.length)p+=50;
-    return{c,p};
+    return{c,p:c.ek?p*0.8:p};
   }).filter(Boolean).sort((a,b)=>b.p-a.p).map(x=>x.c);
 }
 function kart(c,acik){
@@ -322,7 +373,7 @@ function kart(c,acik){
   d.open=acik;s.textContent=c.k+" — "+c.b;s.style.cssText="cursor:pointer;padding:4px 0"+(acik?";font-weight:600;color:var(--acc)":"");
   p.textContent=c.t;d.append(s,p);
   const me=c.t.split('\n').map(x=>x.trim()).filter(x=>/^\/(me|do)\s/.test(x));
-  if(me.length){const b=document.createElement('button');b.textContent="Bu bölümün /me satırlarını akışa al";b.onclick=()=>{if(ctl)return;goster(c.b,"## "+c.b.replace(/\n/g,' ')+"\n"+me.join('\n'));sekme(false);$('sonuc').scrollIntoView({block:'start'})};d.append(b)}
+  if(me.length){const b=document.createElement('button');b.textContent="Bu bölümün /me satırlarını akışa al";b.onclick=()=>{if(ctl)return;goster(c.b,"## "+c.b.replace(/\n/g,' ')+"\n"+me.join('\n'));sekme(0);$('sonuc').scrollIntoView({block:'start'})};d.append(b)}
   return d;
 }
 function ara(){
@@ -338,7 +389,7 @@ $('q').oninput=ara;
 const ay=store.get('rp.ayar');if(ay){$('limit').value=ay.l;$('sade').checked=ay.s}
 const son=store.get('rp.son');
 if(son&&son.ham){goster(son.ad,son.ham);bitti=new Set(son.b);kapali=new Set(son.k);ciz();kaydet()}
-fetch('kitap.json').then(r=>r.json()).then(j=>{KITAP=j.map(c=>({...c,n:norm(c.b+" "+c.t),nb:norm(c.b)}));ara()}).catch(()=>ara());
+Promise.all(['kitap.json','ek-rehber.json'].map(f=>fetch(f).then(r=>r.json()).catch(()=>[]))).then(([a,b])=>{KITAP=[...a,...b].map(c=>({...c,ek:c.k.startsWith('Ek Rehber'),n:norm(c.b+" "+c.t),nb:norm(c.b)}));ara()}).catch(()=>ara());
 if(claudeIcinde)claude.use('sample').then(s=>{sample=s});
 </script>
 </body></html>

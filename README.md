@@ -9,10 +9,21 @@ Claude, ChatGPT veya Gemini seçilebilir.
 - **API anahtarıyla:** anahtarını gir, akış sayfada oluşur. Anahtar yalnızca seçilen sağlayıcıya gönderilir.
 - **Anahtarsız:** istemi kopyala, yapay zekâ sitesine yapıştır, yanıtı sayfaya geri getir.
 - Hazır senaryolar yapay zekâ olmadan çalışır.
+- Anahtarsız taramada yapay zekâ sitesi yeni sekmede açılır; istem panodadır.
 
 API anahtarını bu depoya asla yazma.
 
+## Özellikler
+- Yapay zekâdan tarat: vakayı analiz edip müdahale, teşhis ve ameliyat akışı yazdırır.
+- Çoklu yaralanma oluşturucu: bölge ve yaralanma türü seçerek akış kurar.
+- Teşhis rehberi: şikâyete göre hangi tetkikin neden kullanılacağı.
+- Kitapçık araması.
+
 ## Dosyalar
 - `index.html` — uygulama
-- `senaryo.js` — hazır senaryolar
-- `kitap.json` — kitapçık metinleri (arama ve yapay zekâya kaynak; "Ek Rehber" bölümleri yapay zekâ ile eklenmiştir)
+- `senaryo.js`, `coklu.js` — hazır ve çoklu yaralanma senaryoları
+- `teshis.js` — teşhis rehberi
+- `kitap.json` — sunucu kitapçık metinleri
+- `ek-rehber.json` — yapay zekâ ile eklenen bölümler
+
+Önceki sürüm `yedek-2026-12-11` dalındadır.
