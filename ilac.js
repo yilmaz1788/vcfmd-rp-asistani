@@ -12,7 +12,7 @@ function kart(x){
     k.append(el('div',"Rx: "+x[0].split(' (')[0]+" "+x[2]+"  "+x[4]),el('div',"S: "+x[3],'color:var(--dim)'));
     r.append(kd("Reçeteyi kopyala","/me reçeteye "+x[0].split(' (')[0]+" "+x[2]+" "+x[4]+" yazar."),kd("Kullanımı kopyala","/do Reçetede: "+x[3]+"."));
   }else{
-    k.append(el('div',"Doz: "+x[2]),el('div',[x[3],x[4]&&"Dikkat: "+x[4]].filter(Boolean).join(' · '),'color:var(--dim)'));
+    k.append(el('div',"Doz: "+x[2]),el('div',[x[3],x[4]&&"Dikkat: "+x[4]].filter(Boolean).join(' · '),'color:var(--dim)'),x[5]&&el('div',"Vermeden önce: "+x[5],'margin-top:2px'));
     const yol=/nebül/.test(x[2])?"nebülden":/IM/.test(x[2])&&!/IV/.test(x[2])?"kas içine":/infüzyon|saat|\/dk|ünite|torba|bolus|ml/.test(x[2])&&!/IV/.test(x[2])?"damar yolundan serumla":"damar yolundan";
     r.append(kd("/me kopyala","/me "+yol+" "+x[0].split(' (')[0]+" ("+x[2].replace(/ (IV\/IO|IV|IM|nebül)\b/g,'').replace(/arrestte |hızlı /,'')+") uygular."));
   }

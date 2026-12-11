@@ -284,6 +284,41 @@ B12 (Siyanokobalamin)|B12 eksikliği|1000 mcg tablet|günde 1|#30
 Potasyum klorür (Klor-Con)|potasyum eksikliği|20 mEq tablet|günde 1, yemekle|#14
 Magnezyum oksit|magnezyum eksikliği|400 mg tablet|günde 1|#30
 Çok vitamin|genel destek|tablet|günde 1|#30
+@R HIV / AIDS
+Bictegravir/Emtricitabine/Tenofovir (Biktarvy)|HIV tedavisi (tek tablet)|50/200/25 mg tablet|günde 1 tablet, her gün aynı saatte|#30
+Dolutegravir (Tivicay)|HIV tedavisi, maruziyet sonrası|50 mg tablet|günde 1 tablet|#30
+Dolutegravir/Lamivudine (Dovato)|HIV tedavisi (2 ilaçlı)|50/300 mg tablet|günde 1 tablet|#30
+Emtricitabine/Tenofovir (Truvada)|HIV önleme (PrEP) veya tedavi eşlikçisi|200/300 mg tablet|günde 1 tablet; 28 gün maruziyet sonrası|#30
+Emtricitabine/Tenofovir alafenamide (Descovy)|HIV önleme veya tedavi|200/25 mg tablet|günde 1 tablet|#30
+Darunavir/Cobicistat (Prezcobix)|HIV tedavisi (direnç durumunda)|800/150 mg tablet|günde 1 tablet, yemekle|#30
+Raltegravir (Isentress)|HIV maruziyeti sonrası (PEP)|400 mg tablet|12 saatte bir 1 tablet, 28 gün|#56
+Sulfamethoxazole/Trimethoprim DS (AIDS zatürre önleme)|AIDS'te zatürre (PJP) önleme|800/160 mg tablet|günde 1 tablet; CD4 200 altı|#30
+Sulfamethoxazole/Trimethoprim DS (AIDS zatürre tedavisi)|AIDS zatürresi (PJP) tedavisi|800/160 mg tablet|8 saatte bir 2 tablet, 21 gün|#126
+Azithromycin 1200 (MAC önleme)|AIDS'te MAC önleme (CD4 50 altı)|600 mg tablet|haftada 1 kez 2 tablet|#8
+Valganciclovir (Valcyte)|CMV enfeksiyonu (AIDS'te göz, bağırsak)|450 mg tablet|günde 2 kez 2 tablet, yemekle; kan sayımı|#120
+Dapsone|zatürre önleme (sülfa alerjisinde)|100 mg tablet|günde 1 tablet; G6PD bak|#30
+@R Kanser destek tedavisi
+Dexamethasone (Decadron)|kemoterapi bulantısı, ödem, ağrı, iştah|4 mg tablet|sabah 1 tablet, tok|#14
+Prochlorperazine (Compazine)|kemoterapi bulantısı|10 mg tablet|6-8 saatte bir 1 tablet|#30
+Morphine ER (MS Contin)|sürekli kanser ağrısı (kontrollü opioid)|15 mg tablet|12 saatte bir 1 tablet, ezme|#28
+Morphine kısa etkili (IR)|ani atak ağrısı (kontrollü opioid)|15 mg tablet|4 saatte bir 1 tablet, gerekirse|#30
+Fentanyl yama (Duragesic)|sürekli şiddetli ağrı (opioid kullanan hasta)|25 mcg/saat yama|72 saatte bir yenile; opioid kullanmamışa verme|#10
+Megestrol (Megace)|iştah kaybı, kilo kaybı|400 mg/10 ml süspansiyon|günde 1 kez 10 ml|1 şişe
+Tamoxifen|meme kanseri, tekrar önleme|20 mg tablet|günde 1 tablet|#30
+Anastrozole (Arimidex)|menopoz sonrası meme kanseri|1 mg tablet|günde 1 tablet|#30
+Letrozole (Femara)|menopoz sonrası meme kanseri|2,5 mg tablet|günde 1 tablet|#30
+Mukozit gargarası (magic mouthwash)|kemoterapi sonrası ağız yaraları|difenhidramin + lidokain + antasit|15 ml ağızda çalkala, yut, günde 4 kez|1 şişe
+@R Grip, ishal, baş ağrısı (ek)
+Baloxavir (Xofluza)|grip (ilk 48 saat), tek doz|40 mg tablet|tek doz 2 tablet (80 kg üstü 3)|#2
+Acetaminophen/Dextromethorphan/Guaifenesin (Mucinex)|gribal öksürük, ateş|kombine tablet|6 saatte bir 1 tablet|#20
+Bismuth subsalicylate (Pepto-Bismol)|ishal, mide bulantısı|262 mg tablet|saatte bir 2 tablet, günde en çok 8|#24
+Rifaximin (Xifaxan)|seyahat ishali|200 mg tablet|günde 3 kez 1 tablet, 3 gün|#9
+Fidaxomicin (Dificid)|C. difficile ishali|200 mg tablet|12 saatte bir 1 tablet, 10 gün|#20
+Probiyotik (Lactobacillus)|antibiyotik veya viral ishal|1 kapsül|günde 2 kez|#14
+Butalbital/Acetaminophen/Caffeine (Fioricet)|gerilim baş ağrısı (kontrollü)|50/325/40 mg tablet|6 saatte bir 1 tablet, en çok 4/gün|#12
+Aspirin/Acetaminophen/Caffeine (Excedrin)|migren, baş ağrısı|250/250/65 mg tablet|6 saatte bir 2 tablet|#20
+Ubrogepant (Ubrelvy)|migren atağı|50 mg tablet|atak başında 1 tablet, 2 saat sonra tekrar|#10
+Prochlorperazine (migren bulantısı)|migren bulantısı|10 mg tablet|8 saatte bir 1 tablet|#15
 @P Kurşun yaralanması / ameliyat sonrası
 Amoxicillin/Clavulanate,Acetaminophen,Oxycodone,Docusate,Pantoprazole,Enoxaparin
 @P Bıçak / saplanma sonrası
@@ -340,102 +375,171 @@ Amoxicillin/Clavulanate,Azithromycin,Acetaminophen,Guaifenesin
 Nitrofurantoin,Phenazopyridine
 @P Mide-bağırsak (kusma, ishal)
 Ondansetron,Oral rehidratasyon tuzu,Loperamide
+@P Kanser: kemoterapi sonrası bulantı, ağrı
+Ondansetron,Dexamethasone,Prochlorperazine,Acetaminophen,Senna,Polyethylene glycol,Mukozit gargarası
+@P Kanser: ileri evre ağrı (palyatif)
+Morphine ER,Morphine kısa etkili,Fentanyl yama,Dexamethasone,Gabapentin,Senna,Polyethylene glycol,Ondansetron,Megestrol
+@P Kanser: meme hormon tedavisi
+Tamoxifen,Anastrozole,Kalsiyum + D,Acetaminophen
+@P AIDS / HIV: yeni tanı, tedavi başlangıcı
+Bictegravir,Sulfamethoxazole/Trimethoprim DS (AIDS zatürre önleme),Çok vitamin
+@P AIDS: fırsatçı enfeksiyon önleme (CD4 düşük)
+Bictegravir,Sulfamethoxazole/Trimethoprim DS (AIDS zatürre önleme),Azithromycin 1200,Fluconazole,Valganciclovir
+@P AIDS + zatürre (PJP) sonrası
+Sulfamethoxazole/Trimethoprim DS (AIDS zatürre tedavisi),Prednisone,Biktarvy,Acetaminophen,Albuterol inhaler
+@P HIV maruziyeti sonrası (iğne batması)
+Emtricitabine/Tenofovir (Truvada),Raltegravir,Ondansetron
+@P İç kanama + kokain / metamfetamin sonrası
+Acetaminophen,Gabapentin,Pantoprazole,Docusate,Demir sülfat,Hydroxyzine,Naloxone burun spreyi
+@P İç kanama + opioid bağımlılığı sonrası
+Buprenorphine/Naloxone,Naloxone burun spreyi,Acetaminophen,Pantoprazole,Demir sülfat,Clonidine,Hydroxyzine
+@P İç kanama + alkol (varis, karaciğer)
+Pantoprazole,Propranolol,Tiamin,Folik asit,Lactulose,Demir sülfat,Çok vitamin
+@P Opioid yoksunluğu (taburcu)
+Buprenorphine/Naloxone,Clonidine,Loperamide,Ondansetron,Hydroxyzine,Naloxone burun spreyi,Ibuprofen
+@P Kokain / uyarıcı sonrası göğüs ağrısı
+Aspirin,Amlodipine,Hydroxyzine,Nitroglycerin dilaltı
+@P Grip (influenza)
+Oseltamivir,Acetaminophen,Dextromethorphan,Guaifenesin,Oral rehidratasyon tuzu,Çinko
+@P Gribal enfeksiyon + öksürük
+Acetaminophen,Ibuprofen,Benzonatate,Guaifenesin,Pseudoephedrine,Fluticasone burun spreyi,Cetirizine
+@P Gribal enfeksiyon, riskli hasta (yaşlı, astım, kalp)
+Oseltamivir,Acetaminophen,Albuterol inhaler,Azithromycin,Benzonatate
+@P İshal (hafif, virüs)
+Oral rehidratasyon tuzu,Loperamide,Ondansetron,Probiyotik,Simethicone
+@P İshal (bakteriyel / seyahat)
+Azithromycin,Oral rehidratasyon tuzu,Ondansetron,Probiyotik,Rifaximin
+@P İshal (antibiyotik sonrası, C. difficile)
+Vancomycin oral,Oral rehidratasyon tuzu,Acetaminophen
+@P Baş ağrısı (gerilim)
+Acetaminophen,Ibuprofen,Naproxen,Cyclobenzaprine,Magnezyum oksit
+@P Migren atağı
+Sumatriptan,Rizatriptan,Ondansetron,Metoclopramide,Naproxen,Ubrogepant
+@P Migren: sık atak, önleme
+Topiramate,Propranolol,Amitriptyline,Magnezyum oksit,Rizatriptan
+@P Küme baş ağrısı
+Sumatriptan,Verapamil ER,Prednisone
+@P Sinüs baş ağrısı
+Fluticasone burun spreyi,Pseudoephedrine,Amoxicillin/Clavulanate,Acetaminophen,Oxymetazoline
 @I Sıvılar ve kan
-%0,9 SF (serum fizyolojik)|sıvı kaybı, ilaç sulandırma|500 ml bolus|şoktaysa 250-500 ml bolus, her seferinde yeniden ölç|kalp yetmezliğinde dikkat
-Ringer Laktat|travma, yanık|500 ml bolus|yanıkta saatlik hıza göre|kan ile aynı hatta verme
-%5 Dekstroz (D5W)|ilaç sulandırma, şeker desteği|100 ml/saat|amiodaron bunda hazırlanır|kafa travmasında verme
-%3 hipertonik salin|kafa içi basınç, ağır sodyum düşüklüğü|250 ml, 20 dk|geniş damardan|sodyum takibi
-Eritrosit süspansiyonu|ağır kan kaybı|1 ünite|kan filtresi ve ısıtıcıyla, yalnız SF ile|kimlik-grup çift kontrol
-Taze donmuş plazma|pıhtılaşma desteği|1 ünite|eritrositle 1:1|reaksiyon takibi
-Trombosit|masif kanama|1 aferez|ayrı setten|ısıtıcıdan geçirme
+%0,9 SF (serum fizyolojik)|sıvı kaybı, ilaç sulandırma|500 ml bolus|şoktaysa 250-500 ml bolus, her seferinde yeniden ölç|kalp yetmezliğinde dikkat|nabız, tansiyon, kapiller dolum ve akciğer sesine bak; kanama varsa önce kanamayı durdur; şok bulgusu varsa ver
+Ringer Laktat|travma, yanık|500 ml bolus|yanıkta saatlik hıza göre|kan ile aynı hatta verme|kanama, yanık veya dehidratasyon bulgusu; potasyum yüksekliği ve karaciğer yetmezliğinde dikkat
+%5 Dekstroz (D5W)|ilaç sulandırma, şeker desteği|100 ml/saat|amiodaron bunda hazırlanır|kafa travmasında verme|yalnız ilaç sulandırma veya şeker düşüklüğü; şekeri ölç
+%3 hipertonik salin|kafa içi basınç, ağır sodyum düşüklüğü|250 ml, 20 dk|geniş damardan|sodyum takibi|herni bulgusu (tek taraf büyük göz bebeği, bilinç düşüşü) veya sodyum 120 altı; sodyum ve BT
+Eritrosit süspansiyonu|ağır kan kaybı|1 ünite|kan filtresi ve ısıtıcıyla, yalnız SF ile|kimlik-grup çift kontrol|kan gazı + Hb; grup ve çapraz uyum; Hb 7 altı veya aktif kanama + şok
+Taze donmuş plazma|pıhtılaşma desteği|1 ünite|eritrositle 1:1|reaksiyon takibi|INR / aPTT; ya da masif transfüzyon protokolü
+Trombosit|masif kanama|1 aferez|ayrı setten|ısıtıcıdan geçirme|trombosit sayısı (kanamada 50 bin, kafada 100 bin altı)
 @I Ağrı
-Fentanyl|güçlü ağrı kesici|50 mcg IV|25-100 mcg, 1-2 dk'da; 5-10 dk'da titre|solunum takibi
-Morphine|güçlü ağrı kesici|4 mg IV|2-4 mg, yavaş|tansiyon düşükse verme
-Hydromorphone (Dilaudid)|çok güçlü ağrı kesici|0,5 mg IV|0,2-1 mg yavaş|solunum takibi
-Ketamine|ağrı, şokta güvenli seçenek|0,2 mg/kg IV|100 ml SF'de 15 dk|halüsinasyon yapabilir
-Acetaminophen IV (Ofirmev)|ağrı, ateş|1 g IV|15 dk'da; 6 saatte bir|günde en çok 4 g
-Ketorolac|böbrek taşı, kas-kemik ağrısı|15 mg IV|yavaş IV|kanama ve kafa travmasında verme
+Fentanyl|güçlü ağrı kesici|50 mcg IV|25-100 mcg, 1-2 dk'da; 5-10 dk'da titre|solunum takibi|ağrı skoru, tansiyon 90 üstü, solunum; monitör ve Nalokson hazır
+Morphine|güçlü ağrı kesici|4 mg IV|2-4 mg, yavaş|tansiyon düşükse verme|tansiyon 100 üstü, solunum 12 üstü; böbrek yetmezliği ve kafa travmasında verme
+Hydromorphone (Dilaudid)|çok güçlü ağrı kesici|0,5 mg IV|0,2-1 mg yavaş|solunum takibi|tansiyon ve solunum; daha önce opioid kullanımını sor
+Ketamine|ağrı, şokta güvenli seçenek|0,2 mg/kg IV|100 ml SF'de 15 dk|halüsinasyon yapabilir|tansiyon, kafa içi basınç şüphesi yok; şokta tercih
+Acetaminophen IV (Ofirmev)|ağrı, ateş|1 g IV|15 dk'da; 6 saatte bir|günde en çok 4 g|karaciğer testi, alkol ve parasetamol kullanımı; son 6 saatte aldı mı sor
+Ketorolac|böbrek taşı, kas-kemik ağrısı|15 mg IV|yavaş IV|kanama ve kafa travmasında verme|kanama, böbrek yetmezliği, gebelik ve ülser yok; kreatinin
 @I Bulantı, mide, alerji
-Ondansetron (Zofran)|bulantı|4 mg IV|2-5 dk'da|QT uzamasına dikkat
-Metoclopramide|bulantı, migren|10 mg IV|100 ml SF'de 15 dk|istemsiz kasılma
-Famotidine|mide koruma, alerji|20 mg IV|yavaş IV|böbrekte doz azalt
-Pantoprazole|mide kanaması|80 mg IV bolus|sonra 8 mg/saat infüzyon|
-Octreotide|varis kanaması|50 mcg IV bolus|sonra 50 mcg/saat|şeker takibi
-Diphenhydramine|alerji|50 mg IV|yavaş IV|uyku yapar
-Methylprednisolone (Solu-Medrol)|alerji, astım|125 mg IV|yavaş IV|adrenalinin yerini tutmaz
-Dexamethasone|ödem, hava yolu şişmesi|10 mg IV|yavaş IV|şeker yükseltir
-Hydrocortisone IV|böbrek üstü krizi, dirençli şok|100 mg IV|sonra 6 saatte bir 50 mg|
+Ondansetron (Zofran)|bulantı|4 mg IV|2-5 dk'da|QT uzamasına dikkat|EKG (QT uzaması), potasyum ve magnezyum
+Metoclopramide|bulantı, migren|10 mg IV|100 ml SF'de 15 dk|istemsiz kasılma|bağırsak tıkanıklığı ve kanama yok; karın muayenesi
+Famotidine|mide koruma, alerji|20 mg IV|yavaş IV|böbrekte doz azalt|böbrek fonksiyonu; mide şikayeti veya alerji
+Pantoprazole|mide kanaması|80 mg IV bolus|sonra 8 mg/saat infüzyon||kusmukta kan veya kahve telvesi, siyah dışkı; Hb ve tansiyon
+Octreotide|varis kanaması|50 mcg IV bolus|sonra 50 mcg/saat|şeker takibi|siroz + varis kanaması şüphesi; karaciğer öyküsü, endoskopi
+Diphenhydramine|alerji|50 mg IV|yavaş IV|uyku yapar|ürtiker, kaşıntı veya alerji bulgusu; glokom, idrar tutukluğu sor
+Methylprednisolone (Solu-Medrol)|alerji, astım|125 mg IV|yavaş IV|adrenalinin yerini tutmaz|hışıltı, hava yolu şişmesi veya alerji; adrenalini geciktirme; şekeri ölç
+Dexamethasone|ödem, hava yolu şişmesi|10 mg IV|yavaş IV|şeker yükseltir|ödem, hava yolu şişmesi veya kanser ödemi; şekeri ölç
+Hydrocortisone IV|böbrek üstü krizi, dirençli şok|100 mg IV|sonra 6 saatte bir 50 mg||dirençli şok veya böbrek üstü yetmezliği öyküsü; şeker, sodyum
 @I Antibiyotik (seruma)
-Cefazolin (Ancef)|kurşun, açık kırık, ameliyat öncesi|2 g IV|100 ml SF'de 30 dk; 8 saatte bir|penisilin anafilaksisi sor
-Ceftriaxone (Rocephin)|zatürre, menenjit, karın|2 g IV|100 ml SF'de 30 dk|kalsiyumlu serumla karıştırma
-Piperacillin/Tazobactam (Zosyn)|karın delinmesi, sepsis|4,5 g IV|100 ml SF'de 30 dk; 6-8 saatte bir|penisilin alerjisinde verme
-Ampicillin/Sulbactam (Unasyn)|ısırık, yüz-boyun yarası|3 g IV|100 ml SF'de 30 dk; 6 saatte bir|penisilin alerjisi
-Meropenem|ağır sepsis|1 g IV|100 ml SF'de 30 dk; 8 saatte bir|
-Vancomycin|MRSA, ağır yara/kemik|15-20 mg/kg IV|250-500 ml SF'de en az 60 dk|hızlı giderse kızarma
-Metronidazole IV|karın içi, anaerop|500 mg IV|hazır 100 ml torba, 30 dk|
-Clindamycin IV|nekrotizan enfeksiyon, alerjik hasta|900 mg IV|100 ml SF'de 30 dk; 8 saatte bir|
-Gentamicin|kirli açık kırık|5 mg/kg IV|100 ml SF'de 30-60 dk, günde 1|böbrek takibi
+Cefazolin (Ancef)|kurşun, açık kırık, ameliyat öncesi|2 g IV|100 ml SF'de 30 dk; 8 saatte bir|penisilin anafilaksisi sor|alerji sorgusu (penisilin anafilaksisi); mümkünse kültür; açık kırık, kurşun veya ameliyat
+Ceftriaxone (Rocephin)|zatürre, menenjit, karın|2 g IV|100 ml SF'de 30 dk|kalsiyumlu serumla karıştırma|alerji sorgusu; kan kültürü ve ateş kaynağı; menenjitte önce LP veya BT
+Piperacillin/Tazobactam (Zosyn)|karın delinmesi, sepsis|4,5 g IV|100 ml SF'de 30 dk; 6-8 saatte bir|penisilin alerjisinde verme|alerji, kan kültürü, karın bulgusu veya sepsis; böbrek fonksiyonu
+Ampicillin/Sulbactam (Unasyn)|ısırık, yüz-boyun yarası|3 g IV|100 ml SF'de 30 dk; 6 saatte bir|penisilin alerjisi|ısırık veya yüz-boyun enfeksiyonu; penisilin alerjisi yok
+Meropenem|ağır sepsis|1 g IV|100 ml SF'de 30 dk; 8 saatte bir||ağır enfeksiyonda; kan kültürü, böbrek, valproat kullanımı sor
+Vancomycin|MRSA, ağır yara/kemik|15-20 mg/kg IV|250-500 ml SF'de en az 60 dk|hızlı giderse kızarma|kan kültürü, MRSA riski (damar içi kullanıcı, kateter), kreatinin; yavaş ver
+Metronidazole IV|karın içi, anaerop|500 mg IV|hazır 100 ml torba, 30 dk||karın veya anaerop enfeksiyon; alkol öyküsü
+Clindamycin IV|nekrotizan enfeksiyon, alerjik hasta|900 mg IV|100 ml SF'de 30 dk; 8 saatte bir||cilt ve yumuşak doku, toksik şok; ishal öyküsü sor
+Gentamicin|kirli açık kırık|5 mg/kg IV|100 ml SF'de 30-60 dk, günde 1|böbrek takibi|kreatinin ve işitme öyküsü; açık kırık, sepsis
 @I Kanama ve pıhtı
-Traneksamik Asit (TXA)|travma kanaması (ilk 3 saat)|1 g IV|100 ml SF'de 10 dk, sonra 1 g 8 saatte|3 saatten sonra başlama
-Kalsiyum glukonat %10|masif transfüzyon, potasyum yüksekliği|1-3 g IV|yavaş; potasyumda 3 g|kan hattından verme
-Kalsiyum klorür|arrest, masif transfüzyon|1 g IV|geniş/santral damar|damar dışına kaçarsa doku hasarı
-Vitamin K|warfarin kanaması|10 mg IV|50 ml'de 30 dk|
-PCC (Kcentra)|kan sulandırıcı kanaması|25-50 ünite/kg|INR ve kiloya göre|pıhtı riski
-Protamine|heparin tersine çevirme|100 ünite heparine 1 mg|10 dk'da yavaş; en çok 50 mg|tansiyon düşebilir
-Heparin|kalp krizi, pıhtı|60 ünite/kg IV|en çok 4000; sonra 12 ünite/kg/saat|kanamada verme
-Alteplase (tPA)|iskemik inme|0,9 mg/kg IV|%10 bolus, kalanı 60 dk; en çok 90 mg|önce BT ile kanamayı dışla
+Traneksamik Asit (TXA)|travma kanaması (ilk 3 saat)|1 g IV|100 ml SF'de 10 dk, sonra 1 g 8 saatte|3 saatten sonra başlama|kanama başlangıcı 3 saat içinde; aktif pıhtı (inme, emboli) yok
+Kalsiyum glukonat %10|masif transfüzyon, potasyum yüksekliği|1-3 g IV|yavaş; potasyumda 3 g|kan hattından verme|iyonize kalsiyum ve EKG (yüksek potasyum, kısa QT); masif transfüzyon
+Kalsiyum klorür|arrest, masif transfüzyon|1 g IV|geniş/santral damar|damar dışına kaçarsa doku hasarı|arrestte veya ağır kalsiyum düşüklüğünde; geniş damar şart
+Vitamin K|warfarin kanaması|10 mg IV|50 ml'de 30 dk||INR yüksek ve warfarin kullanımı; kanama veya INR çok yüksek
+PCC (Kcentra)|kan sulandırıcı kanaması|25-50 ünite/kg|INR ve kiloya göre|pıhtı riski|warfarin / apiksaban kanaması + INR; hayatı tehdit eden kanama
+Protamine|heparin tersine çevirme|100 ünite heparine 1 mg|10 dk'da yavaş; en çok 50 mg|tansiyon düşebilir|heparin verilme zamanı ve aPTT; yavaş ver
+Heparin|kalp krizi, pıhtı|60 ünite/kg IV|en çok 4000; sonra 12 ünite/kg/saat|kanamada verme|EKG ve troponin (kalp krizi); kanama, kafa travması ve BT yok
+Alteplase (tPA)|iskemik inme|0,9 mg/kg IV|%10 bolus, kalanı 60 dk; en çok 90 mg|önce BT ile kanamayı dışla|BT ile kanama dışlandı, belirti 4,5 saat içinde, tansiyon 185/110 altı, şeker normal
 @I Kalp ve tansiyon
-Adrenalin (arrest)|kalp durması|1 mg IV/IO|3-5 dk'da bir, 20 ml SF ile yıka|
-Adrenalin (anafilaksi)|ağır alerji|0,5 mg IM|uyluk dış yanına; 5-15 dk'da tekrar|IV bolus yapma
-Atropin|yavaş nabız|1 mg IV|3-5 dk'da bir, toplam 3 mg|
-Amiodaron (Cordarone)|ventrikül ritim bozukluğu|arrestte 300 mg IV|nabızlıda 150 mg 100 ml D5W'de 10 dk|tansiyon takibi
-Lidocaine IV|ventrikül ritim bozukluğu|1-1,5 mg/kg IV|tekrar yarı doz|
-Adenozin|SVT|6 mg hızlı IV|hemen SF yıka; olmazsa 12 mg|hastayı uyar
-Diltiazem IV|atriyal fibrilasyon hızı|0,25 mg/kg IV|2 dk'da; sonra 5-15 mg/saat|kalp yetmezliğinde verme
-Metoprolol IV|hızlı nabız, aort|5 mg IV|5 dk arayla en çok 3 kez|astım ve şokta verme
-Labetalol|hipertansif acil|20 mg IV|2 dk'da; 10 dk'da bir artır|astımda dikkat
-Nicardipine|hipertansif acil, inme|5 mg/saat|2,5 artırarak en çok 15 mg/saat|
-Nitrogliserin IV|göğüs ağrısı, akciğer ödemi|10 mcg/dk|cevaba göre artır|tansiyon düşükse, Viagra alanda verme
-Noradrenalin (Levophed)|şok|0,05-0,1 mcg/kg/dk|4 mg 250 ml'de; MAP 65 hedef|önce sıvı/kan
-Dopamin|nabız ve tansiyon düşüklüğü|5-20 mcg/kg/dk|infüzyon pompasıyla|çarpıntı
-Dobutamin|kalp pompa yetmezliği|2-20 mcg/kg/dk|infüzyon|tansiyon takibi
-Vazopressin|dirençli şok|0,03 ünite/dk|sabit hız|
-Furosemide IV|akciğer ödemi|40 mg IV|yavaş IV|potasyum takibi
+Adrenalin (arrest)|kalp durması|1 mg IV/IO|3-5 dk'da bir, 20 ml SF ile yıka||nabız yok; ritim kontrolü (VF/VT veya asistoli)
+Adrenalin (anafilaksi)|ağır alerji|0,5 mg IM|uyluk dış yanına; 5-15 dk'da tekrar|IV bolus yapma|çoklu sistem alerjisi: hışıltı, dil/yüz şişmesi, düşük tansiyon; hemen kas içine
+Atropin|yavaş nabız|1 mg IV|3-5 dk'da bir, toplam 3 mg||EKG ile bradikardi doğrula; belirtili olmalı (düşük tansiyon, bilinç, ağrı)
+Amiodaron (Cordarone)|ventrikül ritim bozukluğu|arrestte 300 mg IV|nabızlıda 150 mg 100 ml D5W'de 10 dk|tansiyon takibi|ritim EKG ile doğrulanmış (VF/VT veya geniş kompleks); QT
+Lidocaine IV|ventrikül ritim bozukluğu|1-1,5 mg/kg IV|tekrar yarı doz||ventrikül ritmi EKG ile doğrulanmış; amiodaron yoksa
+Adenozin|SVT|6 mg hızlı IV|hemen SF yıka; olmazsa 12 mg|hastayı uyar|EKG: düzenli, dar kompleks, 150 üstü; hızlı IV + serum yıkama; astımda verme
+Diltiazem IV|atriyal fibrilasyon hızı|0,25 mg/kg IV|2 dk'da; sonra 5-15 mg/saat|kalp yetmezliğinde verme|EKG: atriyal fibrilasyon / flutter hızlı; kalp yetmezliği ve tansiyon düşüklüğü yok
+Metoprolol IV|hızlı nabız, aort|5 mg IV|5 dk arayla en çok 3 kez|astım ve şokta verme|nabız 60 üstü, tansiyon yeterli; astım, kalp bloğu ve kokain yok
+Labetalol|hipertansif acil|20 mg IV|2 dk'da; 10 dk'da bir artır|astımda dikkat|tansiyon ve nabız (60 üstü); astım, kalp bloğu yok; kokainde dikkat
+Nicardipine|hipertansif acil, inme|5 mg/saat|2,5 artırarak en çok 15 mg/saat||tansiyon hedefi belli; inme ve ensefalopatide tansiyon takibi; aort darlığı yok
+Nitrogliserin IV|göğüs ağrısı, akciğer ödemi|10 mcg/dk|cevaba göre artır|tansiyon düşükse, Viagra alanda verme|tansiyon 90 üstü; sağ ventrikül krizi yok, Viagra türü ilaç almadı
+Noradrenalin (Levophed)|şok|0,05-0,1 mcg/kg/dk|4 mg 250 ml'de; MAP 65 hedef|önce sıvı/kan|sıvı yüklemesi sonrası hâlâ tansiyon düşük; geniş damar veya santral hat
+Dopamin|nabız ve tansiyon düşüklüğü|5-20 mcg/kg/dk|infüzyon pompasıyla|çarpıntı|EKG ve tansiyon; sıvı sonrası düşük nabız veya düşük tansiyon
+Dobutamin|kalp pompa yetmezliği|2-20 mcg/kg/dk|infüzyon|tansiyon takibi|kalp pompa yetmezliği; tansiyon yeterli, EKO ile EF düşük
+Vazopressin|dirençli şok|0,03 ünite/dk|sabit hız||noradrenalin yetersiz kalan septik şok; periferik iskemi riski
+Furosemide IV|akciğer ödemi|40 mg IV|yavaş IV|potasyum takibi|akciğerde ral, ödem, hipervolemi bulgusu; tansiyon yeterli, potasyum
 @I Solunum ve elektrolit
-Magnezyum sülfat|ağır astım, torsades, eklampsi|2 g IV|100 ml SF'de 20 dk; eklampside 4-6 g|refleks ve solunum takibi
-Salbutamol nebül|bronş açıcı|2,5-5 mg nebül|20 dk'da bir 3 kez|çarpıntı
-Ipratropium nebül|astım/KOAH|0,5 mg nebül|salbutamole eklenir|
-Potasyum klorür (KCl)|potasyum düşüklüğü|20 mEq infüzyon|çevresel damardan saatte en çok 10 mEq|ASLA direkt IV itme
-Sodyum bikarbonat|asidoz, ezilme, trisiklik zehirlenmesi|1 mEq/kg IV|yavaş IV|kalsiyumla aynı hatta verme
-Dekstroz %50|şeker düşmesi|25 g (50 ml) IV|geniş damardan|damar dışına kaçırma
-Dekstroz %10|şeker düşmesi (daha güvenli)|100-250 ml|şekeri tekrar ölç|
-Regüler insülin|ketoasidoz, potasyum yüksekliği|0,1 ünite/kg/saat|50 ünite 50 ml SF'de|potasyum ve şeker takibi
-Mannitol|kafa içi basınç|0,5-1 g/kg IV|filtreli setle 15-20 dk|tansiyon düşükse verme
+Magnezyum sülfat|ağır astım, torsades, eklampsi|2 g IV|100 ml SF'de 20 dk; eklampside 4-6 g|refleks ve solunum takibi|ağır astım, torsades veya eklampsi; solunum, refleks ve böbrek
+Salbutamol nebül|bronş açıcı|2,5-5 mg nebül|20 dk'da bir 3 kez|çarpıntı|hışıltı, solunum zorluğu; nabız ve potasyum
+Ipratropium nebül|astım/KOAH|0,5 mg nebül|salbutamole eklenir||astım/KOAH atağı; salbutamolla birlikte
+Potasyum klorür (KCl)|potasyum düşüklüğü|20 mEq infüzyon|çevresel damardan saatte en çok 10 mEq|ASLA direkt IV itme|potasyum 3,5 altı ve EKG; böbrek çalışıyor; asla bolus verme, yavaş infüzyon
+Sodyum bikarbonat|asidoz, ezilme, trisiklik zehirlenmesi|1 mEq/kg IV|yavaş IV|kalsiyumla aynı hatta verme|kan gazı pH 7,1 altı veya geniş QRS (trisiklik, kokain, hiperkalemi)
+Dekstroz %50|şeker düşmesi|25 g (50 ml) IV|geniş damardan|damar dışına kaçırma|şeker 70 altı (parmak ucu veya laboratuvar); alkolde önce tiamin
+Dekstroz %10|şeker düşmesi (daha güvenli)|100-250 ml|şekeri tekrar ölç||şeker 70 altı; daha az doku zararı
+Regüler insülin|ketoasidoz, potasyum yüksekliği|0,1 ünite/kg/saat|50 ünite 50 ml SF'de|potasyum ve şeker takibi|şeker 250 üstü + keton / pH düşük (ketoasidoz); önce potasyum 3,3 üstü olmalı
+Mannitol|kafa içi basınç|0,5-1 g/kg IV|filtreli setle 15-20 dk|tansiyon düşükse verme|herni bulgusu veya kafa içi basınç; tansiyon yeterli, sodyum ve ozmolalite
 @I Nöbet, sedasyon, entübasyon
-Midazolam|nöbet, sedasyon|2 mg IV|nöbette 10 mg IM|solunum takibi
-Lorazepam IV|nöbet|4 mg IV|2 dk'da; bir kez tekrar|
-Diazepam IV|nöbet, uyarıcı madde, alkol krizi|5-10 mg IV|yavaş IV|
-Levetiracetam IV|status, nöbet önleme|60 mg/kg IV|100 ml SF'de 10 dk; en çok 4,5 g|
-Fosphenytoin|status|20 PE/kg IV|SF'de yavaş|EKG ve tansiyon
-Etomidat|entübasyon uyutucu|0,3 mg/kg IV|tek bolus|
-Ketamine (indüksiyon)|şokta entübasyon|1-2 mg/kg IV|1 dk'da|
-Propofol|uyutma, sedasyon|1,5 mg/kg IV|infüzyon 5-50 mcg/kg/dk|tansiyon düşürür
-Rocuronium|kas gevşetici|1,2 mg/kg IV|önce uyutucu ver|hasta bilinci kapalı olmalı
-Süksinilkolin|hızlı kas gevşetici|1,5 mg/kg IV|önce uyutucu ver|yanık-ezilmede (geç dönem) verme
-Sugammadex|rocuronium tersine çevirme|2-4 mg/kg IV|hızlı bolus|
-Haloperidol|ağır ajitasyon|5 mg IM|midazolamla birlikte olabilir|QT takibi
+Midazolam|nöbet, sedasyon|2 mg IV|nöbette 10 mg IM|solunum takibi|nöbet veya ajitasyon; solunum ve tansiyon takibi, BVM hazır
+Lorazepam IV|nöbet|4 mg IV|2 dk'da; bir kez tekrar||nöbet (5 dakikadan uzun); şeker ölç, hava yolu hazır
+Diazepam IV|nöbet, uyarıcı madde, alkol krizi|5-10 mg IV|yavaş IV||nöbet, uyarıcı madde veya alkol yoksunluğu; solunum, tansiyon
+Levetiracetam IV|status, nöbet önleme|60 mg/kg IV|100 ml SF'de 10 dk; en çok 4,5 g||nöbet sonrası önleme veya status; böbrek
+Fosphenytoin|status|20 PE/kg IV|SF'de yavaş|EKG ve tansiyon|EKG ve tansiyon sürekli; kalp bloğu yok
+Etomidat|entübasyon uyutucu|0,3 mg/kg IV|tek bolus||entübasyon kararı; tansiyon, sepsiste dikkat
+Ketamine (indüksiyon)|şokta entübasyon|1-2 mg/kg IV|1 dk'da||şokta entübasyon; kafa içi basınç şüphesi yok
+Propofol|uyutma, sedasyon|1,5 mg/kg IV|infüzyon 5-50 mcg/kg/dk|tansiyon düşürür|tansiyon yeterli; entübe veya hava yolu güvende
+Rocuronium|kas gevşetici|1,2 mg/kg IV|önce uyutucu ver|hasta bilinci kapalı olmalı|hava yolu ve aspirasyon hazır; zor entübasyon planı
+Süksinilkolin|hızlı kas gevşetici|1,5 mg/kg IV|önce uyutucu ver|yanık-ezilmede (geç dönem) verme|potasyum yüksek değil; yanık, ezilme, nöromüsküler hastalık yok
+Sugammadex|rocuronium tersine çevirme|2-4 mg/kg IV|hızlı bolus||rocuronium verilmiş ve etki geçmeli; solunum kasları
+Haloperidol|ağır ajitasyon|5 mg IM|midazolamla birlikte olabilir|QT takibi|EKG (QT 450 altı); ajitasyonun nedeni (şeker, hipoksi) dışlandı
 @I Panzehir, vitamin, diğer
-Naloxone|opioid aşırı dozu|0,4 mg IV|solunum düzelene kadar titre; IM/burun olur|yoksunluk ve ajitasyon
-Flumazenil|benzodiazepin tersine çevirme|0,2 mg IV|15 sn'de|bağımlıda nöbet yapar
-N-asetilsistein|parasetamol zehirlenmesi|150 mg/kg IV|1 saatte; sonra 50 (4 sa), 100 (16 sa)|alerjik reaksiyon takibi
-Hidroksokobalamin (Cyanokit)|duman/siyanür|5 g IV|15 dk'da|idrar kırmızı olur
-Pralidoksim|organofosfat zehirlenmesi|1-2 g IV|100 ml SF'de 30 dk, atropinle|
-Lipid emülsiyon %20|lokal anestezik zehirlenmesi|1,5 ml/kg IV|sonra infüzyon|
-Glukagon|şeker düşmesi, beta bloker zehirlenmesi|1 mg IM/IV|damar yoksa IM|kusturabilir
-Tiamin IV|alkolik hasta|100 mg IV|glukozdan önce|
-Oksitosin|doğum sonrası kanama|10 ünite IM|veya 20-40 ünite 1000 ml'de|
-Tetanos aşısı (Tdap)|kirli yara, kurşun|0,5 ml IM|omuza; son aşı 5 yıldan eskiyse|
-Tetanos immünglobulin|aşısız kirli yara|250 ünite IM|aşıdan farklı kola|
+Naloxone|opioid aşırı dozu|0,4 mg IV|solunum düzelene kadar titre; IM/burun olur|yoksunluk ve ajitasyon|solunum 10 altı, iğne ucu göz bebeği, opioid şüphesi
+Flumazenil|benzodiazepin tersine çevirme|0,2 mg IV|15 sn'de|bağımlıda nöbet yapar|yalnız saf benzodiazepin komasında; nöbet, sürekli kullanım veya karışık hap yok
+N-asetilsistein|parasetamol zehirlenmesi|150 mg/kg IV|1 saatte; sonra 50 (4 sa), 100 (16 sa)|alerjik reaksiyon takibi|parasetamol düzeyi ve alım saati (4. saat); karaciğer testi
+Hidroksokobalamin (Cyanokit)|duman/siyanür|5 g IV|15 dk'da|idrar kırmızı olur|kapalı alan dumanı + bilinç düşük veya laktat yüksek
+Pralidoksim|organofosfat zehirlenmesi|1-2 g IV|100 ml SF'de 30 dk, atropinle||kolinerjik belirtiler (tükürük, terleme, küçük göz bebeği, kusma, ishal); önce atropin
+Lipid emülsiyon %20|lokal anestezik zehirlenmesi|1,5 ml/kg IV|sonra infüzyon||lokal anestezik sonrası nöbet veya arrest
+Glukagon|şeker düşmesi, beta bloker zehirlenmesi|1 mg IM/IV|damar yoksa IM|kusturabilir|şeker düşük + damar yolu yok; beta bloker zehirlenmesinde nabız ve tansiyon düşük
+Tiamin IV|alkolik hasta|100 mg IV|glukozdan önce||alkol öyküsü veya kötü beslenme; dekstrozdan önce ver
+Oksitosin|doğum sonrası kanama|10 ünite IM|veya 20-40 ünite 1000 ml'de||doğum sonrası kanama, rahim yumuşak; ilaç sulandırılmış infüzyon
+Tetanos aşısı (Tdap)|kirli yara, kurşun|0,5 ml IM|omuza; son aşı 5 yıldan eskiyse||kirli yara, kurşun veya son aşı 5-10 yıldan eski
+Tetanos immünglobulin|aşısız kirli yara|250 ünite IM|aşıdan farklı kola||aşı geçmişi yok veya bilinmiyor + kirli yara
+@I Enfeksiyon, grip, AIDS (seruma)
+Cefepime|nötropenik ateş, hastane zatürresi|2 g IV|100 ml SF'de 30 dk; 8 saatte bir|nöbet riski, böbrekte doz azalt|kan kültürü, nötrofil sayısı (500 altı) ve ateş 38,3 üstü; önce kültür, sonra antibiyotik
+Azithromycin IV|zatürre, atipik enfeksiyon|500 mg IV|250 ml SF'de 60 dk; günde 1|QT uzaması|akciğer filmi, SpO2 ve EKG (QT)
+Levofloxacin IV|zatürre, idrar yolu, karın|750 mg IV|150 ml torba, 90 dk|tendon, QT, nöbet|alerji sorgusu, kreatinin, EKG
+Linezolid IV|MRSA zatürresi, vankomisin alternatifi|600 mg IV|hazır torba, 30-120 dk; 12 saatte bir|serotonin sendromu, kan sayımı|balgam veya kan kültürü, antidepresan kullanımı sor
+Doxycycline IV|riketsiya, zatürre, kene|100 mg IV|250 ml SF'de 1-4 saat; 12 saatte bir|ışığa duyarlılık, gebelik|ateş + kene öyküsü veya zatürre bulgusu
+Acyclovir IV|ensefalit, herpes, zona|10 mg/kg IV|100 ml SF'de 60 dk; 8 saatte bir|böbrek, bol sıvı ver|ateş + bilinç değişikliği veya nöbet; BT ve LP, sonucu beklemeden başla
+Fluconazole IV|kandida, AIDS'te mantar menenjiti|400 mg IV|200 ml hazır torba, 2 saat|karaciğer, QT|AIDS + baş ağrısı / boyun sertliği veya kandida kültürü; LP, kriptokok antijeni
+Sulfamethoxazole/Trimethoprim IV|AIDS zatürresi (PJP)|15-20 mg/kg/gün IV|3-4 doza böl; 500 ml %5 Dekstroz'da 90 dk|potasyum yükselmesi, döküntü, sülfa alerjisi|HIV pozitif + kuru öksürük + SpO2 düşüklüğü + akciğer filminde yaygın gölge; LDH, CD4, balgam/BAL
+Peramivir (Rapivab)|ağır grip (IV)|600 mg IV|100 ml SF'de 15-30 dk; tek doz|böbrekte doz azalt|hızlı grip testi veya salgın + ateş, öksürük, kas ağrısı; belirtinin ilk 48 saati
+@I Kalp ve tansiyon (ek)
+Esmolol|aort diseksiyonu, çok hızlı nabız|500 mcg/kg bolus, 50-100 mcg/kg/dk infüzyon|infüzyon pompası|astım, kalp yetmezliği, kokain|tansiyon, nabız ve EKG; kokain veya met kullanımı yok; aort için göğüs-sırt ağrısı
+Hydralazine IV|gebelikte ağır tansiyon|10 mg IV|yavaş IV; 20 dk'da tekrar|refleks nabız artışı|tansiyon 160/110 üstü ve gebelik; tansiyonu 5 dakikada bir ölç
+@I Bulantı, baş ağrısı, sedasyon (ek)
+Prochlorperazine|bulantı, migren|10 mg IV|50 ml SF'de 15 dk|huzursuzluk (akatizi), QT|nörolojik muayene normal, ani şiddetli baş ağrısı değil; EKG
+Dimenhydrinate|bulantı, baş dönmesi|50 mg IV|50 ml SF'de 20 dk|uyku, idrar tutukluğu|nörolojik muayene normal; kulak veya iç kulak kaynaklı baş dönmesi
+Ibuprofen IV (Caldolor)|ağrı, ateş, baş ağrısı|800 mg IV|100 ml SF'de 30 dk|kanama, böbrek, mide ülseri|kanama ve böbrek yetmezliği yok; kreatinin
+Valproate IV|status, migren, uzun süren baş ağrısı|20-40 mg/kg IV|100 ml SF'de 10-15 dk|karaciğer, gebelik, pankreatit|gebelik testi, karaciğer testi, kan sayımı
+Phenobarbital|alkol yoksunluğu, dirençli nöbet|10 mg/kg IV|100 ml SF'de 30 dk|solunum depresyonu|solunum ve tansiyon; benzodiazepin yetersizse; hava yolu hazır
+Dexmedetomidine|sedasyon, yoksunluk|0,2-0,7 mcg/kg/saat IV|infüzyon pompası|nabız düşmesi, tansiyon düşmesi|nabız 60 üstü, tansiyon yeterli, monitör; entübe veya hava yolu güvende
+Dantrolene|çok yüksek ateş, malign hipertermi|2,5 mg/kg IV|hızlı bolus, 20 mg'ı 60 ml steril suda|karaciğer, kas güçsüzlüğü|ateş 40 üstü + kas sertliği, met/ekstazi sonrası; kas yıkımı (CK) ve potasyum
+Albumin %5|şok, siroz, büyük hacim kaybı|500 ml IV|1-2 saatte|aşırı yüklenme|tansiyon düşük + sirozda sıvı kaybı; kafa travmasında verme
+Terbutaline|ağır astım|0,25 mg SC|ciltaltına; 20 dk'da tekrar|çarpıntı, titreme|ağır hışıltı ve nebül yetersiz; nabız 140 altı, potasyum
 @D Kurşun / delici yaralanma
 Traneksamik Asit (TXA),Fentanyl,Cefazolin,Tetanos aşısı,Ringer Laktat,Ondansetron
 @D İç kanama / hemorajik şok
@@ -474,3 +578,41 @@ Diazepam IV,Midazolam,Tiamin IV,Haloperidol,%0,9 SF
 %0,9 SF,Piperacillin/Tazobactam,Vancomycin,Noradrenalin,Acetaminophen IV
 @D Doğum / eklampsi
 Oksitosin,Magnezyum sülfat,Labetalol
+@D Kanser: ateşli (nötropenik)
+%0,9 SF,Cefepime,Vancomycin,Acetaminophen IV,Ondansetron
+@D Kanser: ağır ağrı krizi
+Morphine,Fentanyl,Hydromorphone,Ketamine,Dexamethasone,Ondansetron
+@D Kanser: kemoterapi bulantısı / dehidratasyon
+%0,9 SF,Ondansetron,Dexamethasone,Prochlorperazine,Famotidine,Potasyum klorür
+@D AIDS: zatürre (PJP)
+Sulfamethoxazole/Trimethoprim IV,Methylprednisolone,Ceftriaxone,Azithromycin IV,%0,9 SF,Acetaminophen IV
+@D AIDS: beyin enfeksiyonu / bilinç bozukluğu
+Ceftriaxone,Vancomycin,Acyclovir IV,Fluconazole IV,Dexamethasone,Levetiracetam IV
+@D İç kanama + kokain / metamfetamin
+Traneksamik Asit,Eritrosit süspansiyonu,Taze donmuş plazma,Kalsiyum glukonat,Midazolam,Diazepam IV,Nicardipine
+@D İç kanama + opioid bağımlısı
+Traneksamik Asit,Eritrosit süspansiyonu,Naloxone,Ketamine,Fentanyl,Dexmedetomidine
+@D İç kanama + alkol (varis kanaması)
+Pantoprazole,Octreotide,Ceftriaxone,Eritrosit süspansiyonu,Taze donmuş plazma,Tiamin IV,Vitamin K
+@D Grip: ağır (zatürre, hipoksi)
+Peramivir,Ceftriaxone,Azithromycin IV,Acetaminophen IV,%0,9 SF
+@D Ağır ishal / dehidratasyon
+Ringer Laktat,%0,9 SF,Ondansetron,Potasyum klorür,Metronidazole IV,Ceftriaxone
+@D Baş ağrısı: migren atağı
+%0,9 SF,Prochlorperazine,Metoclopramide,Diphenhydramine,Ketorolac,Dexamethasone,Valproate IV,Magnezyum sülfat
+@D Baş ağrısı: ani çok şiddetli (kanama / menenjit)
+Nicardipine,Labetalol,Ondansetron,Fentanyl,Ceftriaxone,Vancomycin,Acyclovir IV,Levetiracetam IV
+@D Kokain / uyarıcı göğüs ağrısı
+Diazepam IV,Midazolam,Nitrogliserin IV,Heparin,Nicardipine,Sodyum bikarbonat
+@D Alkol yoksunluğu (deliryum)
+Diazepam IV,Lorazepam IV,Phenobarbital,Dexmedetomidine,Tiamin IV,Magnezyum sülfat,Dekstroz %10,Haloperidol
+@D Met / ekstazi: aşırı ateş
+Midazolam,Diazepam IV,%0,9 SF,Dantrolene,Sodyum bikarbonat,Kalsiyum glukonat
+@D Atriyal fibrilasyon (hızlı)
+Diltiazem IV,Metoprolol IV,Esmolol,Amiodaron,Heparin
+@D Hipertansif acil
+Labetalol,Nicardipine,Esmolol,Hydralazine IV,Nitrogliserin IV
+@D Akciğer ödemi
+Furosemide IV,Nitrogliserin IV,Nicardipine
+@D Hiperkalemi / ezilme
+Kalsiyum glukonat,Regüler insülin,Dekstroz %50,Salbutamol nebül,Sodyum bikarbonat
