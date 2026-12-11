@@ -411,7 +411,7 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <input id="q" placeholder="Örn: turnike, göğüs tüpü, hidrant, otopsi" style="width:100%">
 <div id="qs" class="dim" style="margin-top:8px">Kitapçıklar yükleniyor…</div></div></section>
 <section id="c" hidden><div class="card">
-<input id="tq" placeholder="Şikâyet veya olay: göğüs ağrısı, kafaya darbe, karın ağrısı…" style="width:100%">
+<input id="tq" placeholder="Şikâyet, hastalık veya değer: göğüs ağrısı, HIV, potasyum düşük…" style="width:100%">
 <div id="ts" style="margin-top:8px"></div></div></section>
 <section id="ib" hidden><div class="card">
 <small>Yalnızca oyun (RP) içindir, gerçek tedavide kullanılmaz. Yetişkin dozları; yapay zekâ derlemesidir.</small>
@@ -686,7 +686,7 @@ $('sifirla').onclick=()=>{bitti=new Set();isaretle();kaydet()};
 $('limit').onchange=$('sade').onchange=()=>{bitti=new Set();ciz();store.set('rp.ayar',{l:$('limit').value,s:$('sade').checked})};
 
 function sekme(n){['v','a','c','ib'].forEach((id,i)=>$(id).hidden=i!==n);['t1','t2','t3','t4'].forEach((id,i)=>$(id).classList.toggle('on',i===n));isaretle()}
-$('t1').onclick=()=>sekme(0);$('t2').onclick=()=>sekme(1);$('t3').onclick=()=>{sekme(2);if(!$('ts').firstChild)teshisCiz()};
+$('t1').onclick=()=>sekme(0);$('t2').onclick=()=>sekme(1);$('t3').onclick=()=>{sekme(2);if(TESHIS.V){if(!$('ts').firstChild)teshisCiz();return}const j=document.createElement('script');j.src='teshis2.js';j.onload=()=>teshisCiz();j.onerror=()=>{j.remove();if(!$('ts').firstChild)teshisCiz()};document.body.append(j)};
 $('t4').onclick=()=>{sekme(3);if(window.ilacAc)return ilacAc();const s=document.createElement('script');s.src='ilac.js';s.onload=()=>ilacAc();s.onerror=()=>{s.remove();$('iliste').textContent="İlaç rehberi yüklenemedi. Sekmeye tekrar dokun."};document.body.append(s)};
 const el=(t,x,stil)=>{const e=document.createElement(t);if(x)e.textContent=x;if(stil)e.style.cssText=stil;return e};
 function durumKarti(d,acik){
@@ -702,12 +702,22 @@ function teshisPanel(metin){
   const l=TESHIS.bul(metin.replace(/ teşhisi$/,'')),o=$('tplan'),p=$('tpanel');o.textContent="";p.open=false;p.hidden=!l.length;
   p.ontoggle=()=>{if(p.open&&!o.firstChild)l.forEach((d,i)=>o.append(durumKarti(d,i===0)))};
 }
+function degerKarti(v,acik){
+  const k=el('details');k.open=acik;k.append(el('summary',v.ad+" (normal: "+v.n+")","cursor:pointer;padding:5px 0;font-weight:600"));
+  const d=el('div',"","margin:2px 0 6px;font-size:14px");d.append(el('b',"Düşükse: "),document.createTextNode(v.d));
+  const y=el('div',"","margin:2px 0 8px;font-size:14px");y.append(el('b',"Yüksekse: "),document.createTextNode(v.y));k.append(d,y);return k;
+}
 function teshisCiz(){
   const q=$('tq').value.trim(),o=$('ts');o.textContent="";
   if(q){const l=TESHIS.bul(q);if(l.length)l.forEach((d,i)=>o.append(durumKarti(d,i===0)));else o.append(el('div',"Eşleşme yok. Aşağıdaki listeden seç."))}
   for(const g of [...new Set(TESHIS.D.map(d=>d.g))]){
     const k=el('details');k.append(el('summary',g,"cursor:pointer;margin-top:10px;font-weight:600;color:var(--acc)"));
     TESHIS.D.filter(d=>d.g===g).forEach(d=>k.append(durumKarti(d,false)));o.append(k);
+  }
+  if(TESHIS.V){
+    const nq=q&&norm(q);if(q){const e=TESHIS.V.filter(v=>nq.split(/\s+/).every(w=>norm(v.ad+' '+v.k+' '+v.g).includes(w)));if(e.length){const h=el('div',"Değer yorumlama","font-weight:600;margin-top:8px;color:var(--acc)");o.append(h);e.forEach((v,i)=>o.append(degerKarti(v,i===0)))}}
+    const dv=el('details');dv.append(el('summary',"Değer yorumlama: düşükse / yüksekse ne olabilir ("+TESHIS.V.length+")","cursor:pointer;margin-top:10px;font-weight:600;color:var(--acc)"));
+    let yuk=false;dv.ontoggle=()=>{if(!dv.open||yuk)return;yuk=true;for(const g of [...new Set(TESHIS.V.map(v=>v.g))]){const gg=el('details');gg.append(el('summary',g,"cursor:pointer;padding:3px 0;font-weight:600"));TESHIS.V.filter(v=>v.g===g).forEach(v=>gg.append(degerKarti(v,false)));dv.append(gg)}};o.append(dv);
   }
   const y=el('details');y.append(el('summary',"Tüm teşhis yöntemleri","cursor:pointer;margin-top:10px;font-weight:600;color:var(--acc)"));
   for(const t of Object.values(TESHIS.T)){const x=el('details');x.append(el('summary',t.ad,"cursor:pointer;padding:3px 0"),el('div',"Gösterir: "+t.gosterir+". Dikkat: "+t.dikkat+".","font-size:13px"),el('pre',t.m.join('\n')));y.append(x)}
