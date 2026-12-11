@@ -475,7 +475,8 @@ function coz(metin){
   return{yar:Object.entries(out).filter(([,t])=>t).map(([b,t])=>({b,t})),bolgeler:Object.keys(out)};
 }
 window.COKLU={B,TUR,olustur,coz};
-const S=window.SENARYOLAR,ekle=(g,ad,k,t,...ids)=>S.push({g,ad,k,m:olustur(ids.map(b=>({b,t})))});
+const S=window.SENARYOLAR,tembel=window.TEMBEL=(s,f)=>Object.defineProperty(s,'m',{configurable:true,enumerable:true,get(){const v=f();Object.defineProperty(this,'m',{value:v,writable:true});return v}}),
+ ekle=(g,ad,k,t,...ids)=>S.push(tembel({g,ad,k},()=>olustur(ids.map(b=>({b,t})))));
 for(const id in B)ekle("Ameliyatlı kurşun",B[id].ad+" kurşun yaralanması (ameliyatlı)",B[id].ad+" kursun ameliyatli",'kursun',id);
 const C="Çoklu yaralanma";
 const K=[["Göğüs + bacak",'gogus','bacak'],["Karın + bacak",'karin','bacak'],["Gövde (göğüs + karın) + bacak",'gogus','karin','bacak'],["Göğüs + karın",'gogus','karin'],["Kafa + göğüs",'kafa','gogus'],["Kafa + bacak",'kafa','bacak'],["Göğüs + kol",'gogus','kol'],["Karın + kol",'karin','kol'],["Boyun + göğüs",'boyun','gogus'],["Pelvis + bacak",'pelvis','bacak'],["Sırt + göğüs",'sirt','gogus'],["Kol + bacak",'kol','bacak'],["Kafa + göğüs + bacak",'kafa','gogus','bacak'],["Omuz + göğüs",'omuz','gogus'],["Omuz + karın",'omuz','karin'],["Omuz + bacak",'omuz','bacak'],["Boyun + omuz",'boyun','omuz'],["İki bölge: omuz + kol",'omuz','kol'],["Taranma: göğüs + karın + kol + bacak",'gogus','karin','kol','bacak']];
