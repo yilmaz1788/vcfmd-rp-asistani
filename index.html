@@ -261,32 +261,50 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <li><b>Uyarı:</b> morarma, uyuşma, artan ağrı → alçıyı hemen kes</li>
 </ul></details>
 <details class="not"><summary>Kan nakli: hangisi, ne zaman</summary><ul>
-<li><b>Hangisi, ne zaman</b></li>
-<li><b>Eritrosit:</b> ağır kan kaybı; kanama yoksa Hb 7 altı (kalp hastası 8)</li>
-<li><b>Plazma:</b> masif kanama veya kanama + INR 1,5 üstü</li>
-<li><b>Trombosit:</b> kanamada 50 bin altı (kafa/göz 100 bin), kanamasız 10 bin altı</li>
-<li><b>Kriyopresipitat:</b> kanama + fibrinojen 150-200 mg/dL altı</li>
-<li><b>Grup bilinmiyorsa:</b> eritrosit 0 negatif, plazma AB</li>
-<li><b>Aşamalar</b></li>
-<li><b>Sahada:</b> kanamayı durdur, ilk 3 saatte Traneksamik Asit, varsa 0 neg kan</li>
-<li><b>Acilde:</b> eritrosit, grup + kan gazı örneği</li>
-<li><b>Masif kanama:</b> eritrosit : plazma : trombosit 1:1:1, kalsiyum takibi</li>
-<li><b>Ameliyatta:</b> test sonucuna göre; temiz sahada cell saver</li>
-<li><b>Nasıl verilir</b></li>
-<li>/me grup ve çapraz uyum örneği alır. <b>(barkodlu tüp)</b></li>
-<li>/me 16-18G damar yolunu ve yaşam bulgularını kontrol eder. <b>(monitör)</b></li>
-<li>/me torbayı bileklikle iki kişi doğrular. <b>(barkod okuyucu)</b></li>
-<li>/me kan setini SF ile doldurup torbaya takar. <b>(filtreli set)</b></li>
-<li>/me nakli yavaş başlatıp 15 dakika başında bekler. <b>(infüzyon pompası)</b></li>
+<li><b>— Her nakilden önce —</b></li>
+<li>/me grup uyumunu ve torbayı hasta bilekliğiyle iki kişi doğrular. (barkod okuyucu, filtreli kan seti)</li>
+<li><b>— 1. Eritrosit —</b></li>
+<li><b>Vaka:</b> kurşun veya bıçak yarasında ağır kan kaybı, mide kanaması, Hb 7 altı (kalp hastası 8)</li>
+<li><b>Cihaz:</b> kan ısıtıcı, monitör, acilse basınç manşeti</li>
+<li>/me eritrositi kan ısıtıcıdan geçirip 16-18G damar yolundan başlatır.</li>
+<li><b>— 2. Taze donmuş plazma —</b></li>
+<li><b>Vaka:</b> kan sulandırıcı (varfarin) kanaması ve acil ilaç yoksa, karaciğer hastasında kanama, yaygın damar içi pıhtılaşma</li>
+<li><b>Cihaz:</b> plazma çözdürücü, monitör</li>
+<li>/me plazmayı 37 derecede çözdürüp bekletmeden damar yolundan verir.</li>
+<li><b>— 3. Trombosit —</b></li>
+<li><b>Vaka:</b> trombosit 50 bin altında kanama, kafa içi kanamada 100 bin altı, kanamasız 10 bin altı</li>
+<li><b>Cihaz:</b> trombosit ajitatörü, ayrı filtreli set (ısıtıcı yok)</li>
+<li>/me trombositi ajitatörden alıp ayrı setle 30-60 dakikada verir.</li>
+<li><b>— 4. Kriyopresipitat —</b></li>
+<li><b>Vaka:</b> fibrinojen 150-200 mg/dL altında kanama (doğum sonrası kanama, ağır travma)</li>
+<li><b>Cihaz:</b> kriyo çözdürücü, monitör</li>
+<li>/me kriyoyu çözdürüp filtreli setle damar yolundan verir.</li>
+<li><b>— 5. Tam kan —</b></li>
+<li><b>Vaka:</b> sahada veya acilde travma şoku (varsa)</li>
+<li><b>Cihaz:</b> taşınabilir kan ısıtıcı, monitör</li>
+<li>/me 0 grubu tam kanı ısıtıcıdan geçirip hızla başlatır.</li>
+<li><b>— 6. Kendi kanı (otolog) —</b></li>
+<li><b>Vaka:</b> dalak veya damar ameliyatında temiz sahada yoğun kanama</li>
+<li><b>Cihaz:</b> cell saver</li>
+<li>/me sahadaki kanı cell saver ile toplayıp yıkar, hastaya geri verir.</li>
+<li><b>— Birden fazlası: masif travma —</b></li>
+<li><b>Vaka:</b> durmayan kanama + şok (çoklu kurşun, pelvis kırığı, trafik kazası)</li>
+<li><b>Verilen:</b> eritrosit : plazma : trombosit 1:1:1, gerekirse kriyo</li>
+<li><b>Cihaz:</b> hızlı infüzyon cihazı, TEG / ROTEM, kan gazı cihazı</li>
+<li>/me masif transfüzyon protokolünü başlatır, ilk 3 saatteyse Traneksamik Asit verir.</li>
+<li>/me eritrosit ve plazmayı hızlı infüzyon cihazıyla sırayla verir.</li>
+<li>/me ardından trombositi ayrı hattan verir, kalsiyumu kontrol eder.</li>
+<li><b>— Birden fazlası: doğum sonrası kanama —</b></li>
+<li><b>Verilen:</b> eritrosit + plazma + kriyo, trombosit düşükse trombosit</li>
+<li>/me eritrositi başlatır, fibrinojen düşük gelince kriyoyu ekler.</li>
+<li><b>— Birden fazlası: karaciğer hastasında kanama —</b></li>
+<li><b>Verilen:</b> eritrosit + gerekirse plazma, trombosit</li>
+<li>/me eritrositi verir, tahlile göre plazma ve trombositi ekler.</li>
+<li><b>— Reaksiyonda —</b></li>
 <li>/do Ateş, titreme, kaşıntı veya nefes darlığı var mı?</li>
-<li>/me sorun yoksa hızlandırır. <b>(acilse kan ısıtıcı, hızlı infüzyon cihazı)</b></li>
-<li>/me bitince hattı SF ile yıkayıp kaydeder.</li>
-<li><b>Reaksiyonda</b></li>
-<li>/me nakli durdurur, yeni setle SF takar, doktora haber verir.</li>
-<li>/me torbayı ve seti kan bankasına yollar.</li>
-<li><b>Unutma</b></li>
-<li>Eritrosit 4 saat içinde biter · Plazma 37 derecede çözülür (çözdürücü)</li>
-<li>Trombosit ısıtılmaz, ajitatörde bekler, 30-60 dakikada verilir</li>
+<li>/me nakli durdurur, yeni setle SF takar, torbayı kan bankasına yollar.</li>
+<li><b>— Unutma —</b></li>
+<li>Grup bilinmiyorsa eritrosit 0 negatif, plazma AB</li>
 <li>Kan hattından ilaç, Ringer veya dekstroz verilmez</li>
 </ul></details>
 <details class="not"><summary>Dikişler: nerede, hangi ip, kaç numara</summary><ul>
