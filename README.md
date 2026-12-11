@@ -18,7 +18,7 @@ API anahtarını bu depoya asla yazma.
 - Çoklu yaralanma oluşturucu: bölge ve yaralanma türü seçerek akış kurar.
 - Teşhis rehberi: şikâyete göre hangi tetkikin neden kullanılacağı.
 - Kitapçık araması.
-- Ana ekranda hızlı notlar, kırık ve madde krizi senaryoları, dikiş rehberi; telefona uyumlu.
+- Ana ekranda hızlı notlar, kırık ve madde krizi senaryoları, dikiş rehberi; telefona uyumlu; ana ekrana eklenebilir ve bir kez açıldıktan sonra çevrimdışı çalışır.
 
 ## Dosyalar
 - `index.html` — uygulama
@@ -27,4 +27,4 @@ API anahtarını bu depoya asla yazma.
 - `kitap.json` — sunucu kitapçık metinleri
 - `ek-rehber.json` — yapay zekâ ile eklenen bölümler
 
-Önceki sürüm `yedek-2026-12-11-6` dalındadır.
+Önceki sürüm `yedek-2026-12-11-7` dalındadır.

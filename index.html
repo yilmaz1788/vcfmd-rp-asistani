@@ -3,6 +3,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c01d6b">
 <title>VCFMD RP Asistanı</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikon-192.png">
+<link rel="icon" href="ikon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="claude:search" content="SAMP roleplay için /me ve /do tedavi akışı üreten Türkçe araç. Vaka yazılır veya hazır senaryo seçilir; satırlar sırayla kopyalanır. Doktor, paramedik ve itfaiye rolleri, kitapçık araması.">
 <style>
 :root{--bg:#eef0f5;--card:#fff;--ink:#171a24;--dim:#5d6477;--line:#d5d9e4;--acc:#c01d6b;--accink:#fff}
@@ -57,6 +62,19 @@ label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-wid
 }
 #chat{max-height:55vh;overflow:auto;-webkit-overflow-scrolling:touch}
 #chat .ln{content-visibility:auto;contain-intrinsic-size:auto 44px}
+.ayar{margin-top:8px}.ayar>summary{cursor:pointer;color:var(--dim);font-size:14px;padding:6px 0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,summary{-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.98);filter:brightness(1.15)}
+#chat{overscroll-behavior:contain}
+@media(max-width:600px){
+.dugmeler{display:grid;grid-template-columns:1fr 1fr}
+#hazirBtn,#sonac,#birlestir{flex:1 1 100%}
+summary{padding-top:8px;padding-bottom:8px}
+#hazir .row{gap:6px}
+h1+small{font-size:12px;display:block;line-height:1.35}
+}
+@media(max-height:500px){.tabs{position:static}#chat{max-height:45vh}}
 </style></head><body><main>
 <h1>VCFMD RP Asistanı</h1>
 <small>Doktor · Paramedik · İtfaiye için /me akışı. Yalnızca oyun içi roleplay içindir, gerçek tıbbi rehber değildir.</small>
@@ -66,6 +84,7 @@ label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-wid
 <div class="card">
 <textarea id="vaka" rows="3" placeholder="Örn: Göğsünden ve bacağından vuruldu, iç kanama var, bilinci kapalı"></textarea>
 <div class="row"><button class="p" id="uret" style="flex:1;min-width:200px;padding:11px">Yapay zekâdan tarat</button><button id="hazirBtn">Hazır senaryodan bul</button><button id="dur" hidden>Durdur</button></div>
+<details id="ayarlar" class="ayar"><summary>⚙ Ayarlar (rol, detay, yapay zekâ)</summary>
 <div class="row">
 <label>Rolüm <select id="rol"><option>Tüm ekip (sahadan ameliyata)</option><option>EMT (BLS)</option><option>Paramedik (ALS)</option><option>Uzman Doktor (Acil)</option><option>Cerrah (Ameliyathane)</option><option>Hemşire (RN)</option><option>Uzman Hemşire (NP)</option><option>İtfaiye</option></select></label>
 <label>Detay <select id="detay"><option>Aşırı detaylı</option><option>Normal</option><option>Kısa</option></select></label>
@@ -76,6 +95,7 @@ label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-wid
 </div>
 <div class="row api"><input id="key" type="password" autocomplete="off" style="flex:1;min-width:200px"><label><input id="hatirla" type="checkbox"> Bu cihazda hatırla</label></div>
 <div class="dim" id="aibilgi"></div>
+</details>
 <div class="dim" id="durum" role="status"></div>
 <div id="elle" hidden>
 <div class="row"><a id="site" target="_blank" rel="noopener" style="color:var(--acc);font-weight:600"></a></div>
@@ -90,14 +110,15 @@ label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-wid
 <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">Çoklu yaralanma oluşturucu</summary>
 <div class="row" id="bolgeler"></div>
 <div class="row"><button class="p" id="birlestir">Müdahale ve ameliyat akışını oluştur</button></div></details>
-<div class="row"><input id="hf" placeholder="Hazır senaryolarda ara" style="flex:1;min-width:180px"></div>
+<div class="row"><input id="hf" type="search" enterkeyhint="search" autocomplete="off" placeholder="Hazır senaryolarda ara" style="flex:1;min-width:180px"></div>
 <div id="hazir"></div>
 </div>
 <div class="card" id="sonuc" hidden>
 <strong id="baslik"></strong>
-<div class="row">
+<details class="ayar"><summary>⚙ Görünüm (satır sınırı, harfler)</summary><div class="row">
 <label>Satır sınırı <input id="limit" type="number" min="60" max="144" value="120" style="width:72px"></label>
-<label><input id="sade" type="checkbox"> Türkçe harfleri sadeleştir</label>
+<label><input id="sade" type="checkbox"> Türkçe harfleri sadeleştir</label></div></details>
+<div class="row dugmeler">
 <button id="ekran" type="button" class="on">Siyah ekranı gizle</button><button id="vkapat" type="button">✕ Vakayı kapat</button><button id="tum">Tümünü kopyala</button><button id="sifirla">Baştan başla</button>
 </div>
 <details id="tpanel" hidden style="margin-top:8px"><summary style="cursor:pointer;font-weight:600;color:var(--acc)">Bu vakada hangi teşhis kullanılır?</summary><div id="tplan"></div></details>
@@ -193,9 +214,9 @@ async function pano(t){
   try{await navigator.clipboard.writeText(t);$('yedek').hidden=true;return true}
   catch(e){const y=$('yedek');y.hidden=false;y.value=t;y.select();return false}
 }
-async function kopyala(p,id){await pano(p);if(id){bitti.add(id);const n=isaretle();if(n&&n.b){const c=$('chat');c.scrollTop+=n.b.getBoundingClientRect().top-c.getBoundingClientRect().top-c.clientHeight/3}}kaydet()}
+async function kopyala(p,id){await pano(p);if(navigator.vibrate)navigator.vibrate(15);if(id){bitti.add(id);const n=isaretle();if(n&&n.b){const c=$('chat');c.scrollTop+=n.b.getBoundingClientRect().top-c.getBoundingClientRect().top-c.clientHeight/3}}kaydet()}
 function kaydet(){if(ham)store.set('rp.son',{ham,ad,b:[...bitti],k:[...kapali]})}
-function goster(t,h){ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;$('sonrow').hidden=true;ekranDurum(true);$('chat').scrollTop=0;kaydet()}
+function goster(t,h){ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;setTimeout(()=>yukle(),600);$('sonrow').hidden=true;ekranDurum(true);$('chat').scrollTop=0;kaydet()}
 
 function ekranDurum(a){ekranAcik=a;$('ekran').textContent=a?"Siyah ekranı gizle":"Siyah ekranı göster";$('ekran').classList.toggle('on',a);ciz()}
 const gecik=(f,ms=220)=>{let z;return()=>{clearTimeout(z);z=setTimeout(f,ms)}};
@@ -328,6 +349,9 @@ async function sor(ek){
   const vaka=$('vaka').value.trim()||ad;
   if(!vaka){$('durum').textContent="Önce vakayı yaz.";return}
   const y=yol(),once=ek?ham+"\n## Gelişme: "+ek.replace(/\n/g,' ')+"\n":"";
+  if(y==="elle"&&!kitapHazir){yukle();$('durum').textContent="Kitapçık yükleniyor, bir saniye sonra tekrar bas.";return}
+  if(y!=="elle"&&!kitapHazir){$('durum').textContent="Kitapçık yükleniyor…";await yukle()}
+  if(ctl)return;
   if(y==="elle"){
     bekleyen={vaka,ek,once};$('elle').hidden=false;$('yanit').value="";
     const kopya=pano(istem(vaka,ek,24000));
@@ -456,14 +480,16 @@ sonDugme(son);
 $('sonac').onclick=()=>{const v=store.get('rp.son')||son;if(!v||!v.ham)return;goster(v.ad,v.ham);bitti=new Set(v.b);kapali=new Set(v.k);ciz();kaydet();$('sonuc').scrollIntoView({block:'start'})};
 $('ekran').onclick=()=>ekranDurum(!ekranAcik);
 $('vkapat').onclick=()=>{if(ctl)ctl.abort();const v={ham,ad,b:[...bitti],k:[...kapali]};kaydet();ham="";satirlar=[];$('chat').textContent="";$('fazlar').textContent="";$('sonuc').hidden=true;$('bar').hidden=true;$('vaka').value="";$('durum').textContent="";sonDugme(v)};
-let yukleniyor=false;
+let yukSoz=null,kitapHazir=false;
 function yukle(){
-  if(yukleniyor)return;yukleniyor=true;
-  Promise.all(['kitap.json','ek-rehber.json'].map(f=>fetch(f).then(r=>r.json()).catch(()=>[]))).then(([a,b])=>{
+  if(yukSoz)return yukSoz;
+  return yukSoz=Promise.all(['kitap.json','ek-rehber.json'].map(f=>fetch(f).then(r=>r.json()).catch(()=>[]))).then(([a,b])=>{
     const K="Ek Rehber (yapay zekâ eklemesi)",akis=SENARYOLAR.filter(s=>!["Kırıklar","Dikiş rehberi","Çoklu yaralanma","Ameliyatlı kurşun","Saplanmalar"].includes(s.g)).map(s=>{const bas=("Senaryo akışı: "+s.ad).toLocaleUpperCase('tr');return{k:K,b:bas,t:bas+"\n"+s.m.replace(/^## /gm,'')}});
-    KITAP=[...a,...b,...akis].map(c=>({...c,ek:c.k.startsWith('Ek Rehber'),n:norm(c.b+" "+c.t),nb:norm(c.b)}));ara()}).catch(()=>ara());
+    KITAP=[...a,...b,...akis].map(c=>({...c,ek:c.k.startsWith('Ek Rehber'),n:norm(c.b+" "+c.t),nb:norm(c.b)}));kitapHazir=true;ara()}).catch(()=>{kitapHazir=true;ara()});
 }
-setTimeout(yukle,2500);$('vaka').addEventListener('focus',yukle);$('q').addEventListener('focus',yukle);$('t2').addEventListener('click',yukle);
+$('uret').addEventListener('pointerdown',yukle);$('vaka').addEventListener('focus',yukle);$('q').addEventListener('focus',yukle);$('t2').addEventListener('click',yukle);
+// telefonda hızlı tekrar açılış ve çevrimdışı kullanım (yalnızca web sitesinde)
+if(!claudeIcinde&&'serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 if(claudeIcinde)claude.use('sample').then(s=>{sample=s});
 </script>
 </body></html>
