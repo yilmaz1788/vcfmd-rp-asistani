@@ -413,7 +413,7 @@ function olustur(yar){
     "/me travma ekibini toplar, görevleri sesli dağıtır.",
     "/me hava yolu, solunum, dolaşım, bilinç ve tüm vücut bakısını sırayla tekrarlar.",
     "/me kan grubu, çapraz karşılaştırma, hemogram, pıhtılaşma ve kan gazı için kan alır.",
-    "/me şok bulgusunda Masif Transfüzyon Protokolü başlatır, kan, plazma ve trombositi ısıtarak verir.",
+    "/me şok bulgusunda Masif Transfüzyon Protokolü başlatır, ısıtılmış kan ve plazma ile oda sıcaklığındaki trombositi verir.",
     "/me Kalsiyum glukonat uygular, ikinci Traneksamik Asit dozunu planlar."]);
   for(const id of SAHA){const y=var_(id);if(y)faz("Acil servis ve teşhis: "+B[id].ad,"Uzman Doktor",B[id].acil)}
   const am=CERRAHI.filter(var_);

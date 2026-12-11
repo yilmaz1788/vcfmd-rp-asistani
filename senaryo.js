@@ -42,7 +42,7 @@ window.SENARYOLAR = [
 /do Göğüs boşluğunda veya kalp zarında serbest kan görülüyor mu?
 /me portatif röntgenle akciğer grafisi çektirir.
 /do Kurşunlar nerede? Organ veya büyük damara yakın mı? Akciğer sönmüş mü?
-/me "Masif Transfüzyon Protokolü başlatın!" der, O negatif kan, TDP ve trombositi ısıtıcıdan geçirerek verir.
+/me "Masif Transfüzyon Protokolü başlatın!" der, O negatif kan ve TDP'yi ısıtıcıdan, trombositi ise ısıtmadan ayrı setten verir.
 ## 6. Göğüs tüpü | Doktor
 /me IV yoldan Fentanil ve Midazolam uygular, yaralı taraftaki kolu başın üzerine sabitler.
 /me güvenli üçgende 5. interkostal aralığı belirler, Batikonla üç kez siler ve delikli örtüyü serer.
