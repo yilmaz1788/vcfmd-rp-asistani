@@ -1,0 +1,476 @@
+@R Ağrı ve ateş
+Acetaminophen (Tylenol)|ağrı kesici, ateş düşürücü|500 mg tablet|6 saatte bir 1-2 tablet; günde en fazla 3 g|#30
+Ibuprofen (Advil, Motrin)|ağrı, iltihap, ateş|600 mg tablet|8 saatte bir 1 tablet, tok karnına|#15
+Naproxen (Aleve, Naprosyn)|kas-eklem ağrısı, iltihap|500 mg tablet|12 saatte bir 1 tablet, tok|#14
+Meloxicam (Mobic)|eklem ağrısı, kireçlenme|15 mg tablet|günde 1 tablet, tok|#14
+Diclofenac (Voltaren)|ağrı ve iltihap|75 mg tablet|12 saatte bir 1 tablet, tok|#14
+Diclofenac jel (Voltaren Gel)|bölgesel eklem ağrısı|%1 jel|günde 4 kez ağrılı bölgeye|1 tüp
+Celecoxib (Celebrex)|mideyi daha az yoran ağrı kesici|200 mg kapsül|günde 1 kapsül|#14
+Ketorolac (Toradol)|kısa süreli güçlü ağrı kesici|10 mg tablet|6 saatte bir 1 tablet, en çok 5 gün; kanamada verme|#20
+Tramadol (Ultram)|orta-şiddetli ağrı (kontrollü)|50 mg tablet|6 saatte bir 1 tablet, gerekirse|#12
+Hydrocodone/Acetaminophen (Norco)|şiddetli ağrı (kontrollü opioid)|5/325 mg tablet|6 saatte bir 1 tablet, gerekirse; araç kullanma|#12
+Oxycodone (Roxicodone)|şiddetli ağrı (kontrollü opioid)|5 mg tablet|6 saatte bir 1 tablet, gerekirse; araç kullanma|#12
+Oxycodone/Acetaminophen (Percocet)|şiddetli ağrı (kontrollü opioid)|5/325 mg tablet|6 saatte bir 1 tablet, gerekirse|#12
+Lidocaine yama (Lidoderm)|yüzeysel sinir ve kas ağrısı|%5 yama|günde 12 saat ağrılı yere 1 yama|#10
+Capsaicin krem|sinir ve eklem ağrısı|%0,025 krem|günde 3 kez ince tabaka|1 tüp
+@R Sinir ağrısı ve kas gevşetici
+Gabapentin (Neurontin)|sinir ağrısı, nöbet|300 mg kapsül|ilk gün 1, sonra 8 saatte bir 1 kapsül|#90
+Pregabalin (Lyrica)|sinir ağrısı, fibromiyalji (kontrollü)|75 mg kapsül|12 saatte bir 1 kapsül|#60
+Cyclobenzaprine (Flexeril)|kas spazmı|5 mg tablet|8 saatte bir 1 tablet; uyku yapar|#15
+Methocarbamol (Robaxin)|kas spazmı|750 mg tablet|8 saatte bir 1 tablet|#21
+Tizanidine (Zanaflex)|kas sertliği|2 mg tablet|8 saatte bir 1 tablet, gerekirse|#15
+Baclofen (Lioresal)|kas kasılması (spastisite)|10 mg tablet|8 saatte bir 1 tablet; birden kesme|#30
+Sumatriptan (Imitrex)|migren atağı|50 mg tablet|atak başında 1; 2 saat sonra tekrar edilebilir|#9
+Rizatriptan (Maxalt)|migren atağı|10 mg tablet|atak başında 1 tablet|#9
+Topiramate (Topamax)|migren önleme, nöbet|25 mg tablet|akşam 1 tablet|#30
+@R Antibiyotik
+Amoxicillin (Amoxil)|kulak, boğaz, diş enfeksiyonu|500 mg kapsül|8 saatte bir 1 kapsül, 7 gün|#21
+Amoxicillin/Clavulanate (Augmentin)|ısırık, kirli yara, sinüzit, akciğer|875/125 mg tablet|12 saatte bir 1 tablet, tok, 7 gün|#14
+Cephalexin (Keflex)|cilt ve yara enfeksiyonu|500 mg kapsül|6 saatte bir 1 kapsül, 5-7 gün|#28
+Cefadroxil (Duricef)|cilt, boğaz enfeksiyonu|500 mg kapsül|12 saatte bir 1 kapsül, 7 gün|#14
+Cefuroxime (Ceftin)|solunum yolu enfeksiyonu|500 mg tablet|12 saatte bir 1 tablet, 7 gün|#14
+Cefdinir (Omnicef)|sinüs, akciğer, cilt|300 mg kapsül|12 saatte bir 1 kapsül, 7 gün|#14
+Cefpodoxime (Vantin)|solunum ve idrar yolu|200 mg tablet|12 saatte bir 1 tablet, 7 gün|#14
+Azithromycin (Zithromax)|zatürre, boğaz (penisilin alerjisinde)|250 mg tablet|ilk gün 2, sonra 4 gün 1 tablet|#6
+Clarithromycin (Biaxin)|solunum yolu, mide mikrobu|500 mg tablet|12 saatte bir 1 tablet, 7-14 gün|#14
+Doxycycline (Vibramycin)|cilt (MRSA), akciğer, kene|100 mg kapsül|12 saatte bir 1, bol suyla, 7 gün|#14
+Minocycline (Minocin)|akne, cilt|100 mg kapsül|12 saatte bir 1 kapsül|#14
+Clindamycin (Cleocin)|diş ve derin cilt enfeksiyonu|300 mg kapsül|8 saatte bir 1 kapsül, 7 gün; ishalde dön|#21
+Sulfamethoxazole/Trimethoprim (Bactrim DS)|cilt (MRSA), idrar yolu|800/160 mg tablet|12 saatte bir 1 tablet, 5-7 gün|#14
+Ciprofloxacin (Cipro)|idrar, karın, kemik enfeksiyonu|500 mg tablet|12 saatte bir 1 tablet, 7 gün; tendon riski|#14
+Levofloxacin (Levaquin)|zatürre, idrar yolu|750 mg tablet|günde 1 tablet, 5 gün; tendon riski|#5
+Moxifloxacin (Avelox)|akciğer, sinüs|400 mg tablet|günde 1 tablet, 7 gün|#7
+Metronidazole (Flagyl)|karın içi, diş, bağırsak mikrobu|500 mg tablet|8 saatte bir 1; alkol yasak, 7 gün|#21
+Nitrofurantoin (Macrobid)|idrar yolu enfeksiyonu|100 mg kapsül|12 saatte bir 1 kapsül, tok, 5 gün|#10
+Fosfomycin (Monurol)|basit sistit|3 g toz|tek doz suda eritip iç|#1
+Penicillin V (Pen VK)|boğaz enfeksiyonu|500 mg tablet|12 saatte bir 1 tablet, 10 gün|#20
+Dicloxacillin|stafilokok cilt enfeksiyonu|500 mg kapsül|6 saatte bir 1, aç karnına, 7 gün|#28
+Vancomycin oral (Vancocin)|C. difficile ishali|125 mg kapsül|6 saatte bir 1 kapsül, 10 gün|#40
+@R Mantar, virüs, parazit
+Fluconazole (Diflucan)|mantar enfeksiyonu|150 mg tablet|tek doz|#1
+Nystatin süspansiyon|ağızda pamukçuk|100.000 ünite/ml|günde 4 kez 5 ml gargara-yut|1 şişe
+Terbinafine (Lamisil)|tırnak ve cilt mantarı|250 mg tablet|günde 1 tablet|#30
+Clotrimazole krem (Lotrimin)|cilt mantarı|%1 krem|günde 2 kez sür|1 tüp
+Ketoconazole şampuan (Nizoral)|saçlı deri mantarı, kepek|%2 şampuan|haftada 2 kez|1 şişe
+Valacyclovir (Valtrex)|uçuk, zona|1 g tablet|zonada 8 saatte bir 1 tablet, 7 gün|#21
+Acyclovir (Zovirax)|uçuk, suçiçeği|400 mg tablet|8 saatte bir 1 tablet, 7 gün|#21
+Oseltamivir (Tamiflu)|grip (ilk 48 saat)|75 mg kapsül|12 saatte bir 1 kapsül, 5 gün|#10
+Nirmatrelvir/Ritonavir (Paxlovid)|COVID-19 (riskli hasta)|300/100 mg|12 saatte bir, 5 gün; ilaç etkileşimine bak|1 kutu
+Permethrin (Elimite)|uyuz|%5 krem|boyundan aşağı sür, 8-14 saat sonra yıka|1 tüp
+Albendazole (Albenza)|bağırsak kurdu|400 mg tablet|tek doz, 2 hafta sonra tekrar|#2
+@R Mide ve bağırsak
+Omeprazole (Prilosec)|mide asidi, reflü, ülser|20 mg kapsül|sabah aç karnına 1 kapsül|#30
+Pantoprazole (Protonix)|mide koruyucu|40 mg tablet|sabah aç 1 tablet|#30
+Esomeprazole (Nexium)|reflü|40 mg kapsül|sabah aç 1 kapsül|#30
+Lansoprazole (Prevacid)|reflü, ülser|30 mg kapsül|sabah aç 1 kapsül|#30
+Famotidine (Pepcid)|mide yanması|20 mg tablet|12 saatte bir 1 tablet|#30
+Sucralfate (Carafate)|ülser yarasını kaplar|1 g tablet|günde 4 kez aç karnına|#56
+Kalsiyum karbonat (Tums)|anlık mide ekşimesi|500 mg çiğneme|gerektiğinde 1-2 tablet|#60
+Ondansetron (Zofran)|bulantı, kusma|4 mg dilaltı tablet|8 saatte bir 1, gerekirse|#12
+Promethazine (Phenergan)|bulantı; uyku yapar|25 mg tablet|8 saatte bir 1, gerekirse|#12
+Metoclopramide (Reglan)|bulantı, mide boşalması|10 mg tablet|yemeklerden önce günde 3, kısa süre|#15
+Meclizine (Antivert)|baş dönmesi, araç tutması|25 mg tablet|8 saatte bir 1, gerekirse|#15
+Docusate (Colace)|dışkı yumuşatıcı (opioid ile)|100 mg kapsül|12 saatte bir 1 kapsül|#20
+Senna (Senokot)|kabızlık|8,6 mg tablet|yatarken 2 tablet|#20
+Polyethylene glycol (MiraLAX)|kabızlık|17 g toz|günde 1 ölçek, 240 ml suda|1 kutu
+Lactulose|kabızlık, karaciğer koması önleme|10 g/15 ml şurup|günde 15-30 ml|1 şişe
+Loperamide (Imodium)|ishal|2 mg kapsül|ilk 2, sonra her ishalde 1; günde en çok 8|#12
+Dicyclomine (Bentyl)|bağırsak krampı|20 mg tablet|günde 4 kez, gerekirse|#20
+Simethicone (Gas-X)|gaz|125 mg çiğneme|yemek sonrası 1|#30
+Oral rehidratasyon tuzu|sıvı kaybı|poşet|1 poşet 1 litre suda, yudum yudum|#6
+Hydrocortisone fitil (Anusol-HC)|basur|25 mg fitil|12 saatte bir 1|#12
+Mesalamine (Lialda)|ülseratif kolit|1,2 g tablet|günde 2 tablet, yemekle|#60
+Pancrelipase (Creon)|pankreas enzim eksikliği|kapsül|her yemekle|#100
+@R Alerji, solunum, öksürük
+Cetirizine (Zyrtec)|alerji|10 mg tablet|günde 1 tablet|#30
+Loratadine (Claritin)|alerji, uyku yapmaz|10 mg tablet|günde 1 tablet|#30
+Fexofenadine (Allegra)|alerji|180 mg tablet|günde 1 tablet|#30
+Levocetirizine (Xyzal)|alerji|5 mg tablet|akşam 1 tablet|#30
+Diphenhydramine (Benadryl)|kaşıntı, alerji; uyku yapar|25 mg kapsül|6 saatte bir 1, gerekirse|#20
+Hydroxyzine (Atarax)|kaşıntı, kaygı|25 mg tablet|8 saatte bir 1, gerekirse|#20
+Epinephrine oto-enjektör (EpiPen)|ağır alerjide hayat kurtarır|0,3 mg|krizde uyluğa uygula, 112/911 ara|2 kalem
+Albuterol inhaler (Ventolin, ProAir)|nefes açıcı|90 mcg/puff|4-6 saatte bir 2 puff, gerekirse|1 inhaler
+Ipratropium/Albuterol nebül (DuoNeb)|KOAH, astım atağı sonrası|3 ml nebül|6 saatte bir, gerekirse|#30
+Tiotropium (Spiriva)|KOAH idame|18 mcg kapsül|günde 1 inhalasyon|#30
+Fluticasone inhaler (Flovent)|astım koruyucu|110 mcg/puff|günde 2×2 puff, sonra ağız çalkala|1 inhaler
+Budesonide/Formoterol (Symbicort)|astım, KOAH|160/4,5 mcg|günde 2×2 puff|1 inhaler
+Fluticasone/Salmeterol (Advair)|astım, KOAH|250/50 mcg|12 saatte bir 1 inhalasyon|1 disk
+Fluticasone/Vilanterol (Breo)|KOAH, astım|100/25 mcg|günde 1 inhalasyon|1 cihaz
+Fluticasone/Umeclidinium/Vilanterol (Trelegy)|ağır KOAH|100/62,5/25 mcg|günde 1 inhalasyon|1 cihaz
+Montelukast (Singulair)|astım, alerjik nezle|10 mg tablet|akşam 1 tablet|#30
+Fluticasone burun spreyi (Flonase)|burun alerjisi|50 mcg/sprey|her deliğe günde 1-2 sıkım|1 şişe
+Oxymetazoline (Afrin)|burun tıkanıklığı, burun kanaması|%0,05 sprey|12 saatte bir, en çok 3 gün|1 şişe
+Prednisone (Deltasone)|alerji, astım alevlenmesi|20 mg tablet|sabah 2 tablet, 5 gün|#10
+Methylprednisolone paketi (Medrol)|iltihap, alerji|4 mg paket|paketteki azalan şemayla|1 paket
+Benzonatate (Tessalon)|kuru öksürük|100 mg kapsül|8 saatte bir 1, çiğneme|#20
+Guaifenesin (Mucinex)|balgam söktürücü|600 mg tablet|12 saatte bir 1-2 tablet|#20
+Dextromethorphan (Delsym)|öksürük|30 mg/5 ml|12 saatte bir 10 ml|1 şişe
+Pseudoephedrine (Sudafed)|burun tıkanıklığı; tansiyonlu içmesin|30 mg tablet|6 saatte bir 2 tablet|#24
+@R Tansiyon ve kalp
+Lisinopril (Zestril)|tansiyon, kalp yetmezliği|10 mg tablet|günde 1 tablet|#30
+Enalapril (Vasotec)|tansiyon|10 mg tablet|günde 1 tablet|#30
+Benazepril (Lotensin)|tansiyon|10 mg tablet|günde 1 tablet|#30
+Ramipril (Altace)|tansiyon, kalp koruma|5 mg kapsül|günde 1 kapsül|#30
+Losartan (Cozaar)|tansiyon, böbrek koruma|50 mg tablet|günde 1 tablet|#30
+Valsartan (Diovan)|tansiyon|80 mg tablet|günde 1 tablet|#30
+Olmesartan (Benicar)|tansiyon|20 mg tablet|günde 1 tablet|#30
+Irbesartan (Avapro)|tansiyon|150 mg tablet|günde 1 tablet|#30
+Sacubitril/Valsartan (Entresto)|kalp yetmezliği|49/51 mg tablet|12 saatte bir 1|#60
+Amlodipine (Norvasc)|tansiyon, göğüs ağrısı|5 mg tablet|günde 1 tablet|#30
+Nifedipine ER (Procardia XL)|tansiyon|30 mg tablet|günde 1, bölmeden|#30
+Diltiazem ER (Cardizem CD)|tansiyon, çarpıntı|120 mg kapsül|günde 1 kapsül|#30
+Verapamil ER (Calan SR)|çarpıntı, tansiyon|120 mg tablet|günde 1 tablet|#30
+Metoprolol succinate (Toprol XL)|tansiyon, kalp, nabız düşürücü|50 mg tablet|günde 1 tablet; birden kesme|#30
+Metoprolol tartrate (Lopressor)|kalp krizi sonrası, çarpıntı|25 mg tablet|12 saatte bir 1|#60
+Atenolol (Tenormin)|tansiyon|50 mg tablet|günde 1 tablet|#30
+Carvedilol (Coreg)|kalp yetmezliği|6,25 mg tablet|12 saatte bir 1, yemekle|#60
+Propranolol (Inderal)|çarpıntı, titreme, kaygı|20 mg tablet|12 saatte bir 1|#60
+Bisoprolol (Zebeta)|tansiyon, kalp|5 mg tablet|günde 1 tablet|#30
+Nebivolol (Bystolic)|tansiyon|5 mg tablet|günde 1 tablet|#30
+Hydrochlorothiazide (Microzide)|idrar söktürücü, tansiyon|25 mg tablet|sabah 1 tablet|#30
+Chlorthalidone|tansiyon|25 mg tablet|sabah 1 tablet|#30
+Furosemide (Lasix)|ödem, kalp yetmezliği|40 mg tablet|sabah 1 tablet|#30
+Torsemide (Demadex)|ödem|20 mg tablet|sabah 1 tablet|#30
+Spironolactone (Aldactone)|kalp yetmezliği, potasyum korur|25 mg tablet|günde 1 tablet|#30
+Triamterene/HCTZ (Maxzide)|tansiyon, ödem|37,5/25 mg|sabah 1 tablet|#30
+Lisinopril/HCTZ (Zestoretic)|tansiyon (ikili)|20/12,5 mg|sabah 1 tablet|#30
+Losartan/HCTZ (Hyzaar)|tansiyon (ikili)|50/12,5 mg|sabah 1 tablet|#30
+Hydralazine|dirençli tansiyon|25 mg tablet|8 saatte bir 1|#90
+Clonidine (Catapres)|tansiyon, yoksunluk|0,1 mg tablet|12 saatte bir 1; birden kesme|#60
+Isosorbide mononitrate (Imdur)|göğüs ağrısı önleme|30 mg tablet|sabah 1 tablet|#30
+Nitroglycerin dilaltı (Nitrostat)|göğüs ağrısı krizi|0,4 mg tablet|ağrıda dilaltı 1; 5 dk geçmezse 911|#25
+Amiodarone (Pacerone)|ritim bozukluğu|200 mg tablet|günde 1 tablet|#30
+Digoxin (Lanoxin)|atriyal fibrilasyon, yetmezlik|0,125 mg tablet|günde 1 tablet|#30
+Midodrine|düşük tansiyon|5 mg tablet|günde 3 kez, yatmadan önce değil|#90
+@R Kan sulandırıcı ve kolesterol
+Aspirin (Ecotrin)|kalp-damar koruma|81 mg tablet|günde 1 tablet|#30
+Clopidogrel (Plavix)|stent ve inme sonrası|75 mg tablet|günde 1 tablet|#30
+Ticagrelor (Brilinta)|kalp krizi sonrası|90 mg tablet|12 saatte bir 1|#60
+Prasugrel (Effient)|stent sonrası|10 mg tablet|günde 1 tablet|#30
+Apixaban (Eliquis)|pıhtı önleme/tedavi|5 mg tablet|12 saatte bir 1; kanamada dön|#60
+Rivaroxaban (Xarelto)|pıhtı önleme/tedavi|20 mg tablet|akşam yemeğiyle 1|#30
+Dabigatran (Pradaxa)|ritim bozukluğunda inme önleme|150 mg kapsül|12 saatte bir 1|#60
+Warfarin (Coumadin)|kan sulandırıcı; INR takibi|5 mg tablet|akşam 1, doz INR'ye göre|#30
+Enoxaparin (Lovenox)|ameliyat sonrası pıhtı önleme|40 mg şırınga|günde 1 kez cilt altı|#10
+Atorvastatin (Lipitor)|kolesterol|40 mg tablet|günde 1 tablet|#30
+Rosuvastatin (Crestor)|kolesterol|10 mg tablet|günde 1 tablet|#30
+Simvastatin (Zocor)|kolesterol|20 mg tablet|akşam 1 tablet|#30
+Pravastatin (Pravachol)|kolesterol|40 mg tablet|günde 1 tablet|#30
+Lovastatin|kolesterol|20 mg tablet|akşam yemeğiyle 1|#30
+Ezetimibe (Zetia)|kolesterol emilimini azaltır|10 mg tablet|günde 1 tablet|#30
+Fenofibrate (Tricor)|trigliserit|145 mg tablet|günde 1 tablet|#30
+Icosapent ethyl (Vascepa)|trigliserit|1 g kapsül|günde 2×2, yemekle|#120
+@R Şeker, tiroid, hormon
+Metformin (Glucophage)|tip 2 diyabet|500 mg tablet|yemekle günde 2 kez|#60
+Glipizide (Glucotrol)|şeker düşürücü|5 mg tablet|kahvaltıdan önce 1|#30
+Glimepiride (Amaryl)|şeker düşürücü|2 mg tablet|kahvaltıyla 1|#30
+Pioglitazone (Actos)|insülin direnci|15 mg tablet|günde 1 tablet|#30
+Sitagliptin (Januvia)|tip 2 diyabet|100 mg tablet|günde 1 tablet|#30
+Empagliflozin (Jardiance)|diyabet, kalp ve böbrek koruma|10 mg tablet|sabah 1 tablet|#30
+Dapagliflozin (Farxiga)|diyabet, kalp yetmezliği|10 mg tablet|sabah 1 tablet|#30
+Semaglutide (Ozempic)|diyabet, kilo|0,25 mg kalem|haftada 1 cilt altı|1 kalem
+Dulaglutide (Trulicity)|diyabet|0,75 mg kalem|haftada 1 cilt altı|4 kalem
+Tirzepatide (Mounjaro)|diyabet, kilo|2,5 mg kalem|haftada 1 cilt altı|4 kalem
+Insulin glargine (Lantus)|uzun etkili insülin|100 ünite/ml|yatarken cilt altı, doz hekime göre|1 kalem
+Insulin lispro (Humalog)|yemek insülini|100 ünite/ml|yemekten hemen önce, şekere göre|1 kalem
+Insulin aspart (NovoLog)|yemek insülini|100 ünite/ml|yemekten önce, şekere göre|1 kalem
+Glucagon burun spreyi (Baqsimi)|ağır şeker düşmesi|3 mg|bayılmada tek burun deliğine|1 adet
+Glukoz tableti|hafif şeker düşmesi|4 g|4 tablet çiğne, 15 dk sonra ölç|#50
+Levothyroxine (Synthroid)|tiroid az çalışması|50 mcg tablet|sabah aç karnına 1|#30
+Liothyronine (Cytomel)|tiroid hormonu|5 mcg tablet|günde 1 tablet|#30
+Methimazole (Tapazole)|tiroid fazla çalışması|10 mg tablet|günde 1 tablet|#30
+Hydrocortisone (Cortef)|böbrek üstü yetmezliği|10 mg tablet|sabah ve öğle|#60
+Alendronate (Fosamax)|kemik erimesi|70 mg tablet|haftada 1, aç, dik otur 30 dk|#4
+Estradiol (Estrace)|menopoz|1 mg tablet|günde 1 tablet|#30
+Progesterone (Prometrium)|hormon desteği|100 mg kapsül|yatarken 1|#30
+Etinil estradiol/Levonorgestrel|doğum kontrolü|21+7 tablet|her gün aynı saatte 1|1 kutu
+Norethindrone (Camila)|yalnız progestinli doğum kontrolü|0,35 mg|her gün aynı saatte 1|1 kutu
+Levonorgestrel (Plan B)|acil doğum kontrolü|1,5 mg tablet|72 saat içinde tek doz|#1
+Testosterone jel (AndroGel)|testosteron eksikliği (kontrollü)|%1,62 jel|sabah omza sür|1 pompa
+@R Psikiyatri ve uyku
+Sertraline (Zoloft)|depresyon, panik, TSSB|50 mg tablet|günde 1 tablet|#30
+Escitalopram (Lexapro)|depresyon, kaygı|10 mg tablet|günde 1 tablet|#30
+Fluoxetine (Prozac)|depresyon, takıntı|20 mg kapsül|sabah 1 kapsül|#30
+Citalopram (Celexa)|depresyon|20 mg tablet|günde 1 tablet|#30
+Paroxetine (Paxil)|kaygı, panik|20 mg tablet|günde 1 tablet|#30
+Venlafaxine XR (Effexor)|depresyon, kaygı|75 mg kapsül|günde 1, yemekle|#30
+Desvenlafaxine (Pristiq)|depresyon|50 mg tablet|günde 1 tablet|#30
+Duloxetine (Cymbalta)|depresyon, sinir ağrısı|30 mg kapsül|günde 1 kapsül|#30
+Bupropion XL (Wellbutrin)|depresyon, sigara bırakma|150 mg tablet|sabah 1; nöbet öyküsünde verme|#30
+Mirtazapine (Remeron)|depresyon, uykusuzluk|15 mg tablet|yatarken 1|#30
+Trazodone (Desyrel)|uykusuzluk|50 mg tablet|yatarken 1|#30
+Amitriptyline (Elavil)|sinir ağrısı, uyku|25 mg tablet|yatarken 1|#30
+Nortriptyline (Pamelor)|sinir ağrısı|25 mg kapsül|yatarken 1|#30
+Buspirone (Buspar)|kaygı|10 mg tablet|12 saatte bir 1|#60
+Alprazolam (Xanax)|panik atak (kontrollü)|0,25 mg tablet|gerekirse günde en çok 2; alkol yasak|#10
+Lorazepam (Ativan)|akut kaygı (kontrollü)|0,5 mg tablet|gerekirse 1; araç kullanma|#10
+Clonazepam (Klonopin)|panik, nöbet (kontrollü)|0,5 mg tablet|gerekirse yatarken 1|#10
+Zolpidem (Ambien)|uykusuzluk (kontrollü)|5 mg tablet|yatarken 1|#10
+Melatonin|uyku düzeni|3 mg tablet|yatmadan 1 saat önce|#30
+Quetiapine (Seroquel)|bipolar, psikoz|25 mg tablet|yatarken 1|#30
+Olanzapine (Zyprexa)|psikoz, bipolar|5 mg tablet|günde 1 tablet|#30
+Risperidone (Risperdal)|psikoz|1 mg tablet|yatarken 1|#30
+Aripiprazole (Abilify)|bipolar, psikoz, depresyona ek|5 mg tablet|günde 1 tablet|#30
+Lithium (Lithobid)|bipolar; kan düzeyi takibi|300 mg tablet|12 saatte bir 1|#60
+Lamotrigine (Lamictal)|nöbet, bipolar; döküntüde dön|25 mg tablet|günde 1, yavaş artır|#30
+Dextroamphetamine/Amphetamine (Adderall)|dikkat eksikliği (kontrollü)|10 mg tablet|sabah 1|#30
+Methylphenidate (Concerta)|dikkat eksikliği (kontrollü)|18 mg tablet|sabah 1|#30
+Lisdexamfetamine (Vyvanse)|dikkat eksikliği (kontrollü)|30 mg kapsül|sabah 1|#30
+Atomoxetine (Strattera)|dikkat eksikliği|40 mg kapsül|sabah 1|#30
+@R Bağımlılık ve yoksunluk
+Naloxone burun spreyi (Narcan)|opioid aşırı dozunu tersine çevirir|4 mg|yanıtsızlıkta burna sık, 911 ara|2 adet
+Buprenorphine/Naloxone (Suboxone)|opioid bağımlılığı (kontrollü)|8/2 mg film|dilaltı günde 1, uzman takibiyle|#7
+Naltrexone (Revia)|alkol ve opioid isteğini azaltır|50 mg tablet|günde 1; opioid kullananda verme|#30
+Acamprosate (Campral)|alkolü bırakma|333 mg tablet|günde 3×2|#180
+Disulfiram|alkolden caydırıcı|250 mg tablet|günde 1; alkolle tehlikeli|#30
+Chlordiazepoxide (Librium)|alkol yoksunluğu (kontrollü)|25 mg kapsül|azalan şemayla, 5 gün|#20
+Tiamin (B1)|alkol kullanımında vitamin|100 mg tablet|günde 1|#30
+Nikotin bandı (Nicoderm)|sigara bırakma|14 mg bant|günde 1 bant|#14
+Varenicline (Chantix)|sigara bırakma|1 mg tablet|12 saatte bir 1|#56
+@R Nöroloji ve nöbet
+Levetiracetam (Keppra)|nöbet önleme|500 mg tablet|12 saatte bir 1|#60
+Phenytoin (Dilantin)|nöbet; düzey takibi|100 mg kapsül|8 saatte bir 1|#90
+Carbamazepine (Tegretol)|nöbet, yüz siniri ağrısı|200 mg tablet|12 saatte bir 1|#60
+Oxcarbazepine (Trileptal)|nöbet|300 mg tablet|12 saatte bir 1|#60
+Valproate (Depakote)|nöbet, bipolar, migren|500 mg tablet|12 saatte bir 1; gebelikte verme|#60
+Donepezil (Aricept)|Alzheimer|5 mg tablet|yatarken 1|#30
+Memantine (Namenda)|Alzheimer|10 mg tablet|12 saatte bir 1|#60
+Carbidopa/Levodopa (Sinemet)|Parkinson|25/100 mg|günde 3|#90
+Ropinirole (Requip)|huzursuz bacak, Parkinson|0,5 mg tablet|yatarken 1|#30
+@R Cilt, yara ve yanık
+Mupirocin (Bactroban)|enfekte küçük yara|%2 pomad|günde 3 kez sür|1 tüp
+Bacitracin|küçük kesi, dikiş hattı|pomad|günde 2 kez sür|1 tüp
+Bacitracin/Neomisin/Polimiksin (Neosporin)|sıyrık|pomad|günde 2 kez|1 tüp
+Silver sulfadiazine (Silvadene)|yanık|%1 krem|günde 1-2 kez, pansumanla; yüze sürme|1 kavanoz
+Hydrocortisone krem|hafif kaşıntı|%1 krem|günde 2 kez|1 tüp
+Triamcinolone krem (Kenalog)|egzama, döküntü|%0,1 krem|günde 2 kez|1 tüp
+Clobetasol (Temovate)|ağır egzama, sedef|%0,05 krem|günde 2, en çok 2 hafta|1 tüp
+Lidocaine jel|yüzeysel ağrı|%2 jel|günde 3 kez|1 tüp
+Tretinoin (Retin-A)|akne|%0,025 krem|akşam ince sür|1 tüp
+Aloe vera jel|hafif yanık|jel|gerektikçe|1 tüp
+@R Göz, kulak, ağız
+Erythromycin göz merhemi|göz enfeksiyonu, kornea çiziği|%0,5 merhem|günde 4 kez|1 tüp
+Moxifloxacin göz damlası (Vigamox)|bakteriyel göz enfeksiyonu|%0,5 damla|günde 3×1 damla, 7 gün|1 şişe
+Ofloxacin damla (Ocuflox)|göz/kulak enfeksiyonu|%0,3 damla|günde 4×1 damla|1 şişe
+Prednisolone göz damlası (Pred Forte)|göz iltihabı (göz hekimi)|%1 damla|günde 4×1 damla|1 şişe
+Latanoprost (Xalatan)|göz tansiyonu|%0,005 damla|akşam 1 damla|1 şişe
+Timolol damla|göz tansiyonu|%0,5 damla|günde 2×1 damla|1 şişe
+Suni gözyaşı|göz kuruluğu, yıkama sonrası|damla|gerektikçe|1 şişe
+Ciprofloxacin/Dexamethasone (Ciprodex)|dış kulak enfeksiyonu|kulak damlası|günde 2×4 damla, 7 gün|1 şişe
+Chlorhexidine gargara (Peridex)|diş-diş eti yarası|%0,12|günde 2 kez gargara, yutma|1 şişe
+Benzocaine jel|diş ağrısı|%20 jel|günde 4 kez|1 tüp
+@R Üroloji, kadın, romatizma
+Tamsulosin (Flomax)|prostat, böbrek taşı düşürme|0,4 mg kapsül|akşam 1|#14
+Finasteride (Proscar)|prostat büyümesi|5 mg tablet|günde 1|#30
+Sildenafil (Viagra)|sertleşme sorunu; nitratla yasak|50 mg tablet|gerektiğinde 1|#6
+Tadalafil (Cialis)|sertleşme, prostat; nitratla yasak|5 mg tablet|günde 1|#30
+Oxybutynin (Ditropan)|sık idrar|5 mg tablet|12 saatte bir 1|#60
+Phenazopyridine (Pyridium)|idrar yanması; idrar turuncu olur|200 mg tablet|8 saatte bir 1, 2 gün|#6
+Metronidazole vajinal jel|bakteriyel vajinoz|%0,75 jel|yatarken, 5 gün|1 tüp
+Doxylamine/Pyridoxine (Diclegis)|gebelik bulantısı|10/10 mg|yatarken 2 tablet|#60
+Prenatal vitamin|gebelik desteği|tablet|günde 1|#30
+Allopurinol (Zyloprim)|gut önleme|100 mg tablet|günde 1|#30
+Colchicine (Colcrys)|gut atağı|0,6 mg tablet|2 tablet, 1 saat sonra 1|#12
+Hydroxychloroquine (Plaquenil)|romatizma, lupus|200 mg tablet|12 saatte bir 1|#60
+Methotrexate|romatizma; haftalık!|2,5 mg tablet|HAFTADA 1 gün 3 tablet|#12
+Folik asit|vitamin, methotrexate ile|1 mg tablet|günde 1|#30
+@R Vitamin ve destek
+Demir sülfat|kan kaybı sonrası kansızlık|325 mg tablet|günde 1, C vitaminiyle|#30
+Vitamin C|yara iyileşmesi|500 mg tablet|günde 1|#30
+Çinko|yara iyileşmesi|50 mg tablet|günde 1|#14
+Kolekalsiferol (D3)|D vitamini|1000 ünite|günde 1|#30
+Kalsiyum + D|kırık sonrası kemik desteği|600 mg|günde 2|#60
+B12 (Siyanokobalamin)|B12 eksikliği|1000 mcg tablet|günde 1|#30
+Potasyum klorür (Klor-Con)|potasyum eksikliği|20 mEq tablet|günde 1, yemekle|#14
+Magnezyum oksit|magnezyum eksikliği|400 mg tablet|günde 1|#30
+Çok vitamin|genel destek|tablet|günde 1|#30
+@P Kurşun yaralanması / ameliyat sonrası
+Amoxicillin/Clavulanate,Acetaminophen,Oxycodone,Docusate,Pantoprazole,Enoxaparin
+@P Bıçak / saplanma sonrası
+Cephalexin,Acetaminophen,Ibuprofen,Bacitracin
+@P Dikiş atılan basit kesi
+Acetaminophen,Ibuprofen,Bacitracin
+@P Isırık veya kirli yara
+Amoxicillin/Clavulanate,Ibuprofen,Mupirocin
+@P Kırık / alçı sonrası
+Acetaminophen,Hydrocodone/Acetaminophen,Docusate,Kalsiyum + D
+@P Açık kırık ameliyatı sonrası
+Cephalexin,Acetaminophen,Oxycodone,Docusate,Enoxaparin
+@P Uzuv kopması / ampütasyon sonrası
+Amoxicillin/Clavulanate,Oxycodone,Acetaminophen,Gabapentin,Enoxaparin,Docusate
+@P İç kanama / kan nakli sonrası
+Acetaminophen,Pantoprazole,Demir sülfat,Vitamin C
+@P Göğüs travması / göğüs tüpü sonrası
+Acetaminophen,Oxycodone,Lidocaine yama,Docusate
+@P Karın ameliyatı sonrası
+Acetaminophen,Oxycodone,Ondansetron,Docusate,Pantoprazole
+@P Kafa travması (hafif)
+Acetaminophen,Ondansetron
+@P Kas ezilmesi / darp / burkulma
+Naproxen,Methocarbamol,Diclofenac jel
+@P Yanık
+Silver sulfadiazine,Acetaminophen,Ibuprofen
+@P Duman soluma
+Albuterol inhaler,Prednisone,Benzonatate
+@P Astım / KOAH atağı sonrası
+Albuterol inhaler,Prednisone,Budesonide/Formoterol,Azithromycin
+@P Ağır alerji (anafilaksi) sonrası
+Epinephrine oto-enjektör,Cetirizine,Famotidine,Prednisone
+@P Kalp krizi / stent sonrası
+Aspirin,Ticagrelor,Atorvastatin,Metoprolol tartrate,Lisinopril,Nitroglycerin dilaltı,Pantoprazole
+@P Hipertansif atak sonrası
+Amlodipine,Lisinopril
+@P İnme sonrası
+Aspirin,Clopidogrel,Atorvastatin,Lisinopril
+@P Nöbet sonrası
+Levetiracetam
+@P Şeker düşmesi sonrası
+Glukoz tableti,Glucagon burun spreyi
+@P Opioid doz aşımı sonrası
+Naloxone burun spreyi,Buprenorphine/Naloxone
+@P Alkol krizi / yoksunluk sonrası
+Chlordiazepoxide,Tiamin (B1),Folik asit,Çok vitamin
+@P Uyarıcı madde / panik atak sonrası
+Hydroxyzine,Trazodone
+@P Hipotermi / boğulma sonrası
+Acetaminophen,Albuterol inhaler
+@P Zatürre / aspirasyon
+Amoxicillin/Clavulanate,Azithromycin,Acetaminophen,Guaifenesin
+@P İdrar yolu enfeksiyonu
+Nitrofurantoin,Phenazopyridine
+@P Mide-bağırsak (kusma, ishal)
+Ondansetron,Oral rehidratasyon tuzu,Loperamide
+@I Sıvılar ve kan
+%0,9 SF (serum fizyolojik)|sıvı kaybı, ilaç sulandırma|500 ml bolus|şoktaysa 250-500 ml bolus, her seferinde yeniden ölç|kalp yetmezliğinde dikkat
+Ringer Laktat|travma, yanık|500 ml bolus|yanıkta saatlik hıza göre|kan ile aynı hatta verme
+%5 Dekstroz (D5W)|ilaç sulandırma, şeker desteği|100 ml/saat|amiodaron bunda hazırlanır|kafa travmasında verme
+%3 hipertonik salin|kafa içi basınç, ağır sodyum düşüklüğü|250 ml, 20 dk|geniş damardan|sodyum takibi
+Eritrosit süspansiyonu|ağır kan kaybı|1 ünite|kan filtresi ve ısıtıcıyla, yalnız SF ile|kimlik-grup çift kontrol
+Taze donmuş plazma|pıhtılaşma desteği|1 ünite|eritrositle 1:1|reaksiyon takibi
+Trombosit|masif kanama|1 aferez|ayrı setten|ısıtıcıdan geçirme
+@I Ağrı
+Fentanyl|güçlü ağrı kesici|50 mcg IV|25-100 mcg, 1-2 dk'da; 5-10 dk'da titre|solunum takibi
+Morphine|güçlü ağrı kesici|4 mg IV|2-4 mg, yavaş|tansiyon düşükse verme
+Hydromorphone (Dilaudid)|çok güçlü ağrı kesici|0,5 mg IV|0,2-1 mg yavaş|solunum takibi
+Ketamine|ağrı, şokta güvenli seçenek|0,2 mg/kg IV|100 ml SF'de 15 dk|halüsinasyon yapabilir
+Acetaminophen IV (Ofirmev)|ağrı, ateş|1 g IV|15 dk'da; 6 saatte bir|günde en çok 4 g
+Ketorolac|böbrek taşı, kas-kemik ağrısı|15 mg IV|yavaş IV|kanama ve kafa travmasında verme
+@I Bulantı, mide, alerji
+Ondansetron (Zofran)|bulantı|4 mg IV|2-5 dk'da|QT uzamasına dikkat
+Metoclopramide|bulantı, migren|10 mg IV|100 ml SF'de 15 dk|istemsiz kasılma
+Famotidine|mide koruma, alerji|20 mg IV|yavaş IV|böbrekte doz azalt
+Pantoprazole|mide kanaması|80 mg IV bolus|sonra 8 mg/saat infüzyon|
+Octreotide|varis kanaması|50 mcg IV bolus|sonra 50 mcg/saat|şeker takibi
+Diphenhydramine|alerji|50 mg IV|yavaş IV|uyku yapar
+Methylprednisolone (Solu-Medrol)|alerji, astım|125 mg IV|yavaş IV|adrenalinin yerini tutmaz
+Dexamethasone|ödem, hava yolu şişmesi|10 mg IV|yavaş IV|şeker yükseltir
+Hydrocortisone IV|böbrek üstü krizi, dirençli şok|100 mg IV|sonra 6 saatte bir 50 mg|
+@I Antibiyotik (seruma)
+Cefazolin (Ancef)|kurşun, açık kırık, ameliyat öncesi|2 g IV|100 ml SF'de 30 dk; 8 saatte bir|penisilin anafilaksisi sor
+Ceftriaxone (Rocephin)|zatürre, menenjit, karın|2 g IV|100 ml SF'de 30 dk|kalsiyumlu serumla karıştırma
+Piperacillin/Tazobactam (Zosyn)|karın delinmesi, sepsis|4,5 g IV|100 ml SF'de 30 dk; 6-8 saatte bir|penisilin alerjisinde verme
+Ampicillin/Sulbactam (Unasyn)|ısırık, yüz-boyun yarası|3 g IV|100 ml SF'de 30 dk; 6 saatte bir|penisilin alerjisi
+Meropenem|ağır sepsis|1 g IV|100 ml SF'de 30 dk; 8 saatte bir|
+Vancomycin|MRSA, ağır yara/kemik|15-20 mg/kg IV|250-500 ml SF'de en az 60 dk|hızlı giderse kızarma
+Metronidazole IV|karın içi, anaerop|500 mg IV|hazır 100 ml torba, 30 dk|
+Clindamycin IV|nekrotizan enfeksiyon, alerjik hasta|900 mg IV|100 ml SF'de 30 dk; 8 saatte bir|
+Gentamicin|kirli açık kırık|5 mg/kg IV|100 ml SF'de 30-60 dk, günde 1|böbrek takibi
+@I Kanama ve pıhtı
+Traneksamik Asit (TXA)|travma kanaması (ilk 3 saat)|1 g IV|100 ml SF'de 10 dk, sonra 1 g 8 saatte|3 saatten sonra başlama
+Kalsiyum glukonat %10|masif transfüzyon, potasyum yüksekliği|1-3 g IV|yavaş; potasyumda 3 g|kan hattından verme
+Kalsiyum klorür|arrest, masif transfüzyon|1 g IV|geniş/santral damar|damar dışına kaçarsa doku hasarı
+Vitamin K|warfarin kanaması|10 mg IV|50 ml'de 30 dk|
+PCC (Kcentra)|kan sulandırıcı kanaması|25-50 ünite/kg|INR ve kiloya göre|pıhtı riski
+Protamine|heparin tersine çevirme|100 ünite heparine 1 mg|10 dk'da yavaş; en çok 50 mg|tansiyon düşebilir
+Heparin|kalp krizi, pıhtı|60 ünite/kg IV|en çok 4000; sonra 12 ünite/kg/saat|kanamada verme
+Alteplase (tPA)|iskemik inme|0,9 mg/kg IV|%10 bolus, kalanı 60 dk; en çok 90 mg|önce BT ile kanamayı dışla
+@I Kalp ve tansiyon
+Adrenalin (arrest)|kalp durması|1 mg IV/IO|3-5 dk'da bir, 20 ml SF ile yıka|
+Adrenalin (anafilaksi)|ağır alerji|0,5 mg IM|uyluk dış yanına; 5-15 dk'da tekrar|IV bolus yapma
+Atropin|yavaş nabız|1 mg IV|3-5 dk'da bir, toplam 3 mg|
+Amiodaron (Cordarone)|ventrikül ritim bozukluğu|arrestte 300 mg IV|nabızlıda 150 mg 100 ml D5W'de 10 dk|tansiyon takibi
+Lidocaine IV|ventrikül ritim bozukluğu|1-1,5 mg/kg IV|tekrar yarı doz|
+Adenozin|SVT|6 mg hızlı IV|hemen SF yıka; olmazsa 12 mg|hastayı uyar
+Diltiazem IV|atriyal fibrilasyon hızı|0,25 mg/kg IV|2 dk'da; sonra 5-15 mg/saat|kalp yetmezliğinde verme
+Metoprolol IV|hızlı nabız, aort|5 mg IV|5 dk arayla en çok 3 kez|astım ve şokta verme
+Labetalol|hipertansif acil|20 mg IV|2 dk'da; 10 dk'da bir artır|astımda dikkat
+Nicardipine|hipertansif acil, inme|5 mg/saat|2,5 artırarak en çok 15 mg/saat|
+Nitrogliserin IV|göğüs ağrısı, akciğer ödemi|10 mcg/dk|cevaba göre artır|tansiyon düşükse, Viagra alanda verme
+Noradrenalin (Levophed)|şok|0,05-0,1 mcg/kg/dk|4 mg 250 ml'de; MAP 65 hedef|önce sıvı/kan
+Dopamin|nabız ve tansiyon düşüklüğü|5-20 mcg/kg/dk|infüzyon pompasıyla|çarpıntı
+Dobutamin|kalp pompa yetmezliği|2-20 mcg/kg/dk|infüzyon|tansiyon takibi
+Vazopressin|dirençli şok|0,03 ünite/dk|sabit hız|
+Furosemide IV|akciğer ödemi|40 mg IV|yavaş IV|potasyum takibi
+@I Solunum ve elektrolit
+Magnezyum sülfat|ağır astım, torsades, eklampsi|2 g IV|100 ml SF'de 20 dk; eklampside 4-6 g|refleks ve solunum takibi
+Salbutamol nebül|bronş açıcı|2,5-5 mg nebül|20 dk'da bir 3 kez|çarpıntı
+Ipratropium nebül|astım/KOAH|0,5 mg nebül|salbutamole eklenir|
+Potasyum klorür (KCl)|potasyum düşüklüğü|20 mEq infüzyon|çevresel damardan saatte en çok 10 mEq|ASLA direkt IV itme
+Sodyum bikarbonat|asidoz, ezilme, trisiklik zehirlenmesi|1 mEq/kg IV|yavaş IV|kalsiyumla aynı hatta verme
+Dekstroz %50|şeker düşmesi|25 g (50 ml) IV|geniş damardan|damar dışına kaçırma
+Dekstroz %10|şeker düşmesi (daha güvenli)|100-250 ml|şekeri tekrar ölç|
+Regüler insülin|ketoasidoz, potasyum yüksekliği|0,1 ünite/kg/saat|50 ünite 50 ml SF'de|potasyum ve şeker takibi
+Mannitol|kafa içi basınç|0,5-1 g/kg IV|filtreli setle 15-20 dk|tansiyon düşükse verme
+@I Nöbet, sedasyon, entübasyon
+Midazolam|nöbet, sedasyon|2 mg IV|nöbette 10 mg IM|solunum takibi
+Lorazepam IV|nöbet|4 mg IV|2 dk'da; bir kez tekrar|
+Diazepam IV|nöbet, uyarıcı madde, alkol krizi|5-10 mg IV|yavaş IV|
+Levetiracetam IV|status, nöbet önleme|60 mg/kg IV|100 ml SF'de 10 dk; en çok 4,5 g|
+Fosphenytoin|status|20 PE/kg IV|SF'de yavaş|EKG ve tansiyon
+Etomidat|entübasyon uyutucu|0,3 mg/kg IV|tek bolus|
+Ketamine (indüksiyon)|şokta entübasyon|1-2 mg/kg IV|1 dk'da|
+Propofol|uyutma, sedasyon|1,5 mg/kg IV|infüzyon 5-50 mcg/kg/dk|tansiyon düşürür
+Rocuronium|kas gevşetici|1,2 mg/kg IV|önce uyutucu ver|hasta bilinci kapalı olmalı
+Süksinilkolin|hızlı kas gevşetici|1,5 mg/kg IV|önce uyutucu ver|yanık-ezilmede (geç dönem) verme
+Sugammadex|rocuronium tersine çevirme|2-4 mg/kg IV|hızlı bolus|
+Haloperidol|ağır ajitasyon|5 mg IM|midazolamla birlikte olabilir|QT takibi
+@I Panzehir, vitamin, diğer
+Naloxone|opioid aşırı dozu|0,4 mg IV|solunum düzelene kadar titre; IM/burun olur|yoksunluk ve ajitasyon
+Flumazenil|benzodiazepin tersine çevirme|0,2 mg IV|15 sn'de|bağımlıda nöbet yapar
+N-asetilsistein|parasetamol zehirlenmesi|150 mg/kg IV|1 saatte; sonra 50 (4 sa), 100 (16 sa)|alerjik reaksiyon takibi
+Hidroksokobalamin (Cyanokit)|duman/siyanür|5 g IV|15 dk'da|idrar kırmızı olur
+Pralidoksim|organofosfat zehirlenmesi|1-2 g IV|100 ml SF'de 30 dk, atropinle|
+Lipid emülsiyon %20|lokal anestezik zehirlenmesi|1,5 ml/kg IV|sonra infüzyon|
+Glukagon|şeker düşmesi, beta bloker zehirlenmesi|1 mg IM/IV|damar yoksa IM|kusturabilir
+Tiamin IV|alkolik hasta|100 mg IV|glukozdan önce|
+Oksitosin|doğum sonrası kanama|10 ünite IM|veya 20-40 ünite 1000 ml'de|
+Tetanos aşısı (Tdap)|kirli yara, kurşun|0,5 ml IM|omuza; son aşı 5 yıldan eskiyse|
+Tetanos immünglobulin|aşısız kirli yara|250 ünite IM|aşıdan farklı kola|
+@D Kurşun / delici yaralanma
+Traneksamik Asit (TXA),Fentanyl,Cefazolin,Tetanos aşısı,Ringer Laktat,Ondansetron
+@D İç kanama / hemorajik şok
+Traneksamik Asit (TXA),Eritrosit süspansiyonu,Taze donmuş plazma,Trombosit,Kalsiyum glukonat,Ketamine
+@D Karın delinmesi / organ yaralanması
+Piperacillin/Tazobactam,Fentanyl,Ondansetron,Pantoprazole
+@D Açık kırık / uzuv kopması
+Cefazolin,Gentamicin,Tetanos aşısı,Fentanyl,Traneksamik Asit (TXA)
+@D Kafa travması
+Mannitol,%3 hipertonik salin,Levetiracetam IV,Acetaminophen IV
+@D Ezilme / sıkışma
+%0,9 SF,Sodyum bikarbonat,Kalsiyum glukonat,Regüler insülin,Ketamine
+@D Yanık / duman
+Ringer Laktat,Fentanyl,Hidroksokobalamin,Tetanos aşısı,Salbutamol nebül
+@D Entübasyon
+Fentanyl,Etomidat,Rocuronium,Propofol,Midazolam
+@D Kalp durması
+Adrenalin (arrest),Amiodaron,Sodyum bikarbonat,Kalsiyum klorür,Magnezyum sülfat
+@D Kalp krizi
+Heparin,Nitrogliserin IV,Morphine,Ondansetron,Atropin
+@D Anafilaksi
+Adrenalin (anafilaksi),%0,9 SF,Diphenhydramine,Famotidine,Methylprednisolone,Salbutamol nebül
+@D Astım / KOAH atağı
+Salbutamol nebül,Ipratropium nebül,Methylprednisolone,Magnezyum sülfat
+@D Nöbet
+Midazolam,Lorazepam IV,Levetiracetam IV,Dekstroz %50
+@D İnme
+Alteplase,Nicardipine,Labetalol
+@D Şeker düşmesi / ketoasidoz
+Tiamin IV,Dekstroz %50,Glukagon,Regüler insülin,%0,9 SF,Potasyum klorür
+@D Opioid doz aşımı
+Naloxone,%0,9 SF
+@D Uyarıcı madde / alkol krizi
+Diazepam IV,Midazolam,Tiamin IV,Haloperidol,%0,9 SF
+@D Sepsis / ateşli enfeksiyon
+%0,9 SF,Piperacillin/Tazobactam,Vancomycin,Noradrenalin,Acetaminophen IV
+@D Doğum / eklampsi
+Oksitosin,Magnezyum sülfat,Labetalol

@@ -42,7 +42,7 @@ pre{white-space:pre-wrap;font:13px/1.5 system-ui,sans-serif;margin:6px 0}
 .not ul{margin:4px 0;padding-left:18px;font-size:13.5px}
 summary{min-height:28px}
 button{touch-action:manipulation}
-.tabs{position:sticky;top:env(safe-area-inset-top,0);z-index:5;background:var(--bg);padding:8px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.tabs{position:sticky;top:env(safe-area-inset-top,0);z-index:5;background:var(--bg);padding:8px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
 #bar{padding-bottom:calc(10px + env(safe-area-inset-bottom));z-index:6}
 #fazlar{max-height:132px;overflow:auto}
 @media(max-width:600px){
@@ -52,7 +52,7 @@ textarea,input,select{font-size:16px}
 button{min-height:44px}
 input:not([type=checkbox]),select{min-height:44px}
 label{flex:1 1 100%}label select,label input:not([type=checkbox]){flex:1;min-width:0}
-.tabs button{padding:6px 4px;font-size:14px}
+.tabs button{padding:6px 2px;font-size:13px;line-height:1.25}
 #hazir .row button{flex:1 1 100%;text-align:left}
 #fazlar{flex-wrap:nowrap;overflow-x:auto;max-height:none}
 #fazlar button{flex:0 0 auto;max-width:75vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -78,7 +78,7 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 </style></head><body><main>
 <h1>VCFMD RP Asistanı</h1>
 <small>Doktor · Paramedik · İtfaiye için /me akışı. Yalnızca oyun içi roleplay içindir, gerçek tıbbi rehber değildir.</small>
-<div class="tabs"><button id="t1" class="on">Vaka</button><button id="t2">Kitapçıkta ara</button><button id="t3">Teşhis rehberi</button></div>
+<div class="tabs"><button id="t1" class="on">Vaka</button><button id="t2">Kitapçıkta ara</button><button id="t3">Teşhis rehberi</button><button id="t4">İlaç rehberi</button></div>
 
 <section id="v">
 <div class="card">
@@ -164,6 +164,12 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <section id="c" hidden><div class="card">
 <input id="tq" placeholder="Şikâyet veya olay: göğüs ağrısı, kafaya darbe, karın ağrısı…" style="width:100%">
 <div id="ts" style="margin-top:8px"></div></div></section>
+<section id="ib" hidden><div class="card">
+<small>Yalnızca oyun (RP) içindir, gerçek tedavide kullanılmaz. Yetişkin dozları; yapay zekâ derlemesidir.</small>
+<div class="row"><button type="button" id="ir" class="on">Reçete (taburcu)</button><button type="button" id="ii">Damar yolu / serum</button></div>
+<div class="row"><select id="idurum" aria-label="Duruma göre"></select></div>
+<div class="row"><input id="iq" type="search" placeholder="İlaç, marka veya şikâyet ara" style="flex:1" aria-label="İlaç ara"></div>
+<div id="iliste" style="margin-top:8px">Yükleniyor…</div></div></section>
 </main>
 <div id="bar" hidden><div><button class="p" id="sirada">Sıradakini kopyala</button><span class="dim" id="say"></span></div></div>
 <textarea id="yedek" hidden rows="2" style="position:fixed;bottom:70px;left:14px;width:calc(100% - 28px)"></textarea>
@@ -428,8 +434,9 @@ $('tum').onclick=async()=>{$('durum').textContent=await pano(satirlar.map(s=>s.p
 $('sifirla').onclick=()=>{bitti=new Set();isaretle();kaydet()};
 $('limit').onchange=$('sade').onchange=()=>{bitti=new Set();ciz();store.set('rp.ayar',{l:$('limit').value,s:$('sade').checked})};
 
-function sekme(n){['v','a','c'].forEach((id,i)=>$(id).hidden=i!==n);['t1','t2','t3'].forEach((id,i)=>$(id).classList.toggle('on',i===n));isaretle()}
+function sekme(n){['v','a','c','ib'].forEach((id,i)=>$(id).hidden=i!==n);['t1','t2','t3','t4'].forEach((id,i)=>$(id).classList.toggle('on',i===n));isaretle()}
 $('t1').onclick=()=>sekme(0);$('t2').onclick=()=>sekme(1);$('t3').onclick=()=>{sekme(2);if(!$('ts').firstChild)teshisCiz()};
+$('t4').onclick=()=>{sekme(3);if(window.ilacAc)return ilacAc();const s=document.createElement('script');s.src='ilac.js';s.onload=()=>ilacAc();s.onerror=()=>{s.remove();$('iliste').textContent="İlaç rehberi yüklenemedi. Sekmeye tekrar dokun."};document.body.append(s)};
 const el=(t,x,stil)=>{const e=document.createElement(t);if(x)e.textContent=x;if(stil)e.style.cssText=stil;return e};
 function durumKarti(d,acik){
   const k=el('details'),o=el('ol',"","padding-left:20px;margin:6px 0");k.open=acik;
