@@ -27,4 +27,4 @@ API anahtarını bu depoya asla yazma.
 - `kitap.json` — sunucu kitapçık metinleri
 - `ek-rehber.json` — yapay zekâ ile eklenen bölümler
 
-Önceki sürüm `yedek-2026-12-11-15` dalındadır.
+Önceki sürüm `yedek-2026-12-11-16` dalındadır.
