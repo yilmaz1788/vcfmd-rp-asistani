@@ -223,7 +223,7 @@ function eslestir(q){
   const var_=(h,x)=>h.some(y=>y.startsWith(x.slice(0,5))||x.startsWith(y));
   const agirlik=w.map(x=>1/(1+H.filter(o=>var_(o.h,x)).length));
   let best=null,sk=0;
-  for(const{s,h}of H){let n=0;w.forEach((x,i)=>{if(var_(h,x))n+=agirlik[i]+(h.includes(x)?0.01:0)});if(!/kursun|vur/.test(norm(q))&&norm(s.ad).includes('kursun'))n*=0.97;if(n)n-=s.ad.length*0.00001;if(n>sk){sk=n;best=s}}
+  for(const{s,h}of H){let n=0;w.forEach((x,i)=>{if(var_(h,x))n+=agirlik[i]+(h.includes(x)?0.01:0)});if(!/kursun|vur/.test(norm(q))&&/kursun(?!suz)/.test(norm(s.ad)))n*=0.97;if(n)n-=s.ad.length*0.00001;if(n>sk){sk=n;best=s}}
   return best;
 }
 $('hazirBtn').onclick=()=>{
