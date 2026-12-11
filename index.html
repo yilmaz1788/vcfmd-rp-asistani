@@ -199,7 +199,7 @@ function goster(t,h){ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();
 
 function ekranDurum(a){ekranAcik=a;$('ekran').textContent=a?"Siyah ekranı gizle":"Siyah ekranı göster";$('ekran').classList.toggle('on',a);ciz()}
 const gecik=(f,ms=220)=>{let z;return()=>{clearTimeout(z);z=setTimeout(f,ms)}};
-const GRUP=["Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
+const GRUP=["Tekli kurşun","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
 SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
 const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
 function hazirCiz(){
@@ -223,13 +223,15 @@ function eslestir(q){
   const var_=(h,x)=>h.some(y=>y.startsWith(x.slice(0,5))||x.startsWith(y));
   const agirlik=w.map(x=>1/(1+H.filter(o=>var_(o.h,x)).length));
   let best=null,sk=0;
-  for(const{s,h}of H){let n=0;w.forEach((x,i)=>{if(var_(h,x))n+=agirlik[i]+(h.includes(x)?0.01:0)});if(!/kursun|vur/.test(norm(q))&&/kursun(?!suz)/.test(norm(s.ad)))n*=0.97;if(s.ad.includes(' + '))n*=0.99;if(n)n-=s.ad.length*0.00001;if(n>sk){sk=n;best=s}}
+  for(const{s,h}of H){let n=0;w.forEach((x,i)=>{if(var_(h,x))n+=agirlik[i]+(h.includes(x)?0.01:0)});if(!/kursun|vur/.test(norm(q))&&/kursun(?!suz)/.test(norm(s.ad)))n*=0.97;n*=1-0.02*(s.ad.split(' + ').length-1);if(n){const a=norm(s.ad).split(/\W+/);n+=w.filter(x=>a.some(y=>y.startsWith(x))).length*0.005}if(n)n-=s.ad.length*0.00001;if(n>sk){sk=n;best=s}}
   return best;
 }
 $('hazirBtn').onclick=()=>{
   if(ctl)return;
   const c=COKLU.coz($('vaka').value);
-  if(c.yar.length>1||c.yar.some(y=>y.t!=="darbe")){goster($('vaka').value.trim(),COKLU.olustur(c.yar));$('durum').textContent="Ameliyat aşamalarıyla akış oluşturuldu: "+c.yar.map(y=>COKLU.B[y.b].ad+" ("+COKLU.TUR[y.t].toLowerCase()+")").join(", ")+".";return}
+  if(c.yar.length===1&&c.yar[0].b==="kol"&&c.yar[0].t==="kursun"&&/(^|\W)(el|eli|elin|elinden|elden|avuc\w*|parma\w*)(\W|$)/.test(norm($('vaka').value))){const s=SENARYOLAR.find(s=>s.ad==="Tek kurşun: el");goster(s.ad,s.m);$('durum').textContent="Elden kurşun senaryosu açıldı.";return}
+  const tekIc=c.yar.length===1&&c.yar[0].t==="kursun"&&norm($('vaka').value).includes("ic kanama")&&["bacak","kol","gogus","karin","pelvis"].includes(c.yar[0].b);
+  if(!tekIc&&(c.yar.length>1||c.yar.some(y=>y.t!=="darbe"))){goster($('vaka').value.trim(),COKLU.olustur(c.yar));$('durum').textContent="Ameliyat aşamalarıyla akış oluşturuldu: "+c.yar.map(y=>COKLU.B[y.b].ad+" ("+COKLU.TUR[y.t].toLowerCase()+")").join(", ")+".";return}
   const s=eslestir($('vaka').value);
   if(s){goster(s.ad,s.m.trim());$('durum').textContent="En yakın hazır senaryo açıldı. Vakana tam uymayan adımları kontrol et."}
   else $('durum').textContent="Uyan hazır senaryo yok. Yapay zekâ ile oluştur veya listeden seç.";
@@ -444,7 +446,14 @@ sonDugme(son);
 $('sonac').onclick=()=>{const v=store.get('rp.son')||son;if(!v||!v.ham)return;goster(v.ad,v.ham);bitti=new Set(v.b);kapali=new Set(v.k);ciz();kaydet();$('sonuc').scrollIntoView({block:'start'})};
 $('ekran').onclick=()=>ekranDurum(!ekranAcik);
 $('vkapat').onclick=()=>{if(ctl)ctl.abort();const v={ham,ad,b:[...bitti],k:[...kapali]};kaydet();ham="";satirlar=[];$('chat').textContent="";$('fazlar').textContent="";$('sonuc').hidden=true;$('bar').hidden=true;$('vaka').value="";$('durum').textContent="";sonDugme(v)};
-Promise.all(['kitap.json','ek-rehber.json'].map(f=>fetch(f).then(r=>r.json()).catch(()=>[]))).then(([a,b])=>{KITAP=[...a,...b].map(c=>({...c,ek:c.k.startsWith('Ek Rehber'),n:norm(c.b+" "+c.t),nb:norm(c.b)}));ara()}).catch(()=>ara());
+let yukleniyor=false;
+function yukle(){
+  if(yukleniyor)return;yukleniyor=true;
+  Promise.all(['kitap.json','ek-rehber.json'].map(f=>fetch(f).then(r=>r.json()).catch(()=>[]))).then(([a,b])=>{
+    const K="Ek Rehber (yapay zekâ eklemesi)",akis=SENARYOLAR.filter(s=>!["Kırıklar","Dikiş rehberi","Çoklu yaralanma","Ameliyatlı kurşun"].includes(s.g)).map(s=>{const bas=("Senaryo akışı: "+s.ad).toLocaleUpperCase('tr');return{k:K,b:bas,t:bas+"\n"+s.m.replace(/^## /gm,'')}});
+    KITAP=[...a,...b,...akis].map(c=>({...c,ek:c.k.startsWith('Ek Rehber'),n:norm(c.b+" "+c.t),nb:norm(c.b)}));ara()}).catch(()=>ara());
+}
+setTimeout(yukle,2500);$('vaka').addEventListener('focus',yukle);$('q').addEventListener('focus',yukle);$('t2').addEventListener('click',yukle);
 if(claudeIcinde)claude.use('sample').then(s=>{sample=s});
 </script>
 </body></html>
