@@ -135,6 +135,25 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <details class="not" open><summary>Nabız düşük (60 altı)</summary><ul><li>Travma: izotonik bolus + Ringer + Atropin</li><li>Kalp krizi, uyanık: Atropin, yetmezse Dopamin (bolus yok)</li><li>Kalp krizi, baygın/şokta: pacing (TCP) + Atropin + Dopamin</li><li>Yarı uyanıksa pacing öncesi Midazolam</li><li>Nabız 0: CPR + Adrenalin</li></ul></details>
 <details class="not" open><summary>Nabız yüksek (100 üstü)</summary><ul><li>Travma: izotonik bolus + Ringer; kanamayı durdur</li><li>Kalp krizi 140-180: seruma Cordarone + IV Lidokain</li><li>Kalp krizi 180 üstü: SYNC 50J + Cordarone</li><li>Düzenli dar kompleks, stabil: vagal manevra, Adenozin 6 mg, sonra 12 mg</li><li>Nabız 0: CPR; VF/VT ise şok + Adrenalin</li></ul></details>
 <details class="not" open><summary>Entübasyon ve ilaçları</summary><ul><li><b>Hazırlık:</b> aspiratör, laringoskop, tüp, stile, kapnografi; 3 dk preoksijenasyon</li><li><b>1. Ön ilaç (IV):</b> Fentanil 1-2 mcg/kg (yaklaşık 100 mcg)</li><li><b>2. Uyutucu, birini seç:</b> Etomidat 0,3 mg/kg · Ketamin 1-2 mg/kg (travma, düşük tansiyon) · Propofol 1,5-2 mg/kg (tansiyonu düşürür) · uyanık hastada Midazolam</li><li><b>3. Kas gevşetici:</b> Roküronyum 1 mg/kg veya Süksinilkolin 1-1,5 mg/kg (yanık, ezilme, yüksek potasyumda verme)</li><li><b>4. Tüp:</b> 45-60 sn bekle; sol elde laringoskop, tüpü ses tellerinden geçir (erkek ~23, kadın ~21 cm), kafı şişir</li><li><b>5. Doğrula:</b> kapnografi + iki akciğer ve mideyi dinle, tüpü sabitle</li><li><b>6. İdame:</b> Midazolam veya Propofol + Fentanil; kas gevşeticiden sonra uyutucuyu ihmal etme</li><li>Her ilaçtan sonra damar yolunu serumla yıka · İlaç ve entübasyon Doktor/Paramedik yetkisinde</li></ul></details>
+<details class="not"><summary>Dikişler: nerede, hangi ip, kaç numara</summary><ul>
+<li><b>Saçlı deri:</b> zımba veya 3-0 Prolene, basit ayrık · 7-10 gün</li>
+<li><b>Yüz:</b> 6-0 Prolene, basit ayrık · 3-5 gün</li>
+<li><b>Dudak / ağız içi:</b> mukoza 4-0/5-0 Vicryl (emilir), dudak cildi 6-0 Prolene</li>
+<li><b>Boyun:</b> platisma 3-0 Vicryl, cilt 4-0/5-0 Monocryl subkütiküler</li>
+<li><b>Gövde, sırt (temiz kesi):</b> 3-0 Prolene, basit veya sürekli · 7-10 gün</li>
+<li><b>Göğüs ameliyatı:</b> kaburga 2 no Vicryl, fasya loop PDS, cilt altı 2-0 Vicryl, cilt zımba / 3-0 Monocryl</li>
+<li><b>Karın ameliyatı:</b> fasya loop PDS sürekli, cilt altı 2-0 Vicryl, cilt zımba / 3-0 Monocryl</li>
+<li><b>Omuz ameliyatı:</b> rotator manşet 2 no emilmeyen, deltoid 0 Vicryl, cilt 3-0 Monocryl / zımba</li>
+<li><b>Bacak ameliyatı:</b> kas 1-0, fasya 0, cilt altı 2-0 Vicryl, cilt 3-0 Prolene / zımba</li>
+<li><b>El:</b> 4-0/5-0 Prolene, basit ayrık · 10-14 gün</li>
+<li><b>Avuç içi, eklem üstü, gergin yara:</b> 3-0 Prolene, dikey veya yatay matress · 10-14 gün</li>
+<li><b>V şeklinde kalkan deri:</b> 5-0 Prolene köşe dikişi</li>
+<li><b>Derin yara:</b> önce 3-0/4-0 Vicryl gömülü dikiş, sonra cilt</li>
+<li><b>Tendon:</b> 3-0/4-0 emilmeyen merkez (Kessler) + 6-0 çevre</li>
+<li><b>Damar:</b> 5-0/6-0 Prolene sürekli; parmakta 8-0/9-0 naylon</li>
+<li><b>Bağırsak:</b> iç kat 3-0 Vicryl, dış kat 3-0 ipek</li>
+<li><b>Dren / göğüs tüpü sabitleme:</b> 0 ipek</li>
+</ul></details>
 <details class="not" open><summary>Solunum yönetimi</summary><ul><li>Hedef SpO2 94-98 · KOAH 88-92</li><li>Nazal kanül 2-6 L · basit maske 6-10 L · NRB 10-15 L</li><li>Solunum yetersizse BVM: 5-6 saniyede bir soluk</li><li>Baygın, öğürmeyen: OPA · NPA kafa tabanı kırığında yok</li><li>Göğüste delik: valfli bant · tansiyon pnömotoraks: iğne</li><li>Astım/KOAH: Salbutamol + İpratropium nebül</li></ul></details>
 </div></details>
 </section>
@@ -226,7 +245,7 @@ const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster
 function hazirCiz(){
   const q=norm($('hf').value.trim()),o=$('hazir');o.textContent="";
   for(const g of GRUP){
-    const l=SENARYOLAR.filter(s=>s.g===g&&(!q||q.split(/\s+/).every(w=>norm(s.ad+" "+s.k).includes(w))));
+    const l=SENARYOLAR.filter(s=>(s.g===g||s.g2===g)&&(!q||q.split(/\s+/).every(w=>norm(s.ad+" "+s.k).includes(w))));
     if(!l.length)continue;
     const d=document.createElement('details'),m=document.createElement('summary'),r=document.createElement('div');
     d.open=!!q;m.textContent=g+" ("+l.length+")";m.style.cssText="cursor:pointer;margin-top:10px;font-weight:600";r.className='row';
@@ -267,7 +286,12 @@ $('hazirBtn').onclick=()=>{
     if(cisim==="bicak"){const g=SENARYOLAR.find(s=>s.ad==="Bıçak saplanması");goster(g.ad,g.m);$('durum').textContent="Genel akış açıldı. Bölge yazarsan (göğüs, karın, bacak, kol) ona özel akış açılır.";return}
     $('durum').textContent="Bölgeyi de yaz (göğüs, karın, bacak, kol) veya Saplanmalar listesinden seç.";return;
   }
-  if(c.yar.length===1&&c.yar[0].b==="kol"&&c.yar[0].t==="kursun"&&/(^|\W)(el|eli|elin|elinden|elden|avuc\w*|parma\w*)(\W|$)/.test(norm($('vaka').value))){const s=SENARYOLAR.find(s=>s.ad==="Tek kurşun: el");goster(s.ad,s.m);$('durum').textContent="Elden kurşun senaryosu açıldı.";return}
+  const icK=q.includes("ic kanama");
+  let hz=null;
+  if(icK&&c.yar.length<2&&(!c.yar[0]||c.yar[0].b==="kol")&&/(^|\W)(el|eli|elin|elinde|elinden|elde|elden|avuc\w*)(\W|$)/.test(q))hz=/kursun|vur/.test(q)?"Elden kurşun + iç kanama":"Elde iç kanama (darbe, kurşunsuz)";
+  else if(icK&&/kursun|vur/.test(q)&&!/(^|\W)(iki|2|cift)(\W|$)/.test(q)){hz={"bacak":"Bacaktan kurşun + iç kanama","karin":"Karından kurşun + iç kanama","karin,omuz":"Omuz + karından kurşun + iç kanama","gogus,karin,omuz":"Omuz + gövdeden (göğüs + karın) kurşun + iç kanama"}[c.yar.map(y=>y.b).sort()]}
+  if(hz){const s=SENARYOLAR.find(s=>s.ad===hz);goster(s.ad,s.m);$('durum').textContent="Hazır iç kanama senaryosu açıldı.";return}
+  if((!c.yar[0]&&/kursun|vur/.test(q)||c.yar.length===1&&c.yar[0].b==="kol"&&c.yar[0].t==="kursun")&&/(^|\W)(elde|el|eli|elin|elinden|elden|avuc\w*|parma\w*)(\W|$)/.test(norm($('vaka').value))){const s=SENARYOLAR.find(s=>s.ad==="Tek kurşun: el");goster(s.ad,s.m);$('durum').textContent="Elden kurşun senaryosu açıldı.";return}
   const tekIc=c.yar.length===1&&c.yar[0].t==="kursun"&&norm($('vaka').value).includes("ic kanama")&&["bacak","kol","omuz","gogus","karin","pelvis"].includes(c.yar[0].b);
   if(!tekIc&&(c.yar.length>1||c.yar.some(y=>y.t!=="darbe"))){goster($('vaka').value.trim(),COKLU.olustur(c.yar));$('durum').textContent="Ameliyat aşamalarıyla akış oluşturuldu: "+c.yar.map(y=>COKLU.B[y.b].ad+" ("+COKLU.TUR[y.t].toLowerCase()+")").join(", ")+".";return}
   const s=eslestir($('vaka').value);
