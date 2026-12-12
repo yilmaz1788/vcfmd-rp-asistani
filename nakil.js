@@ -30,9 +30,9 @@ const BOS=n=>`## ${n} | Doktor
 /me hastayı nakil servisine alıp izolasyon odasına yerleştirir, ziyareti ve çiçek girişini kısıtlar.
 /me ilaç, enfeksiyon belirtisi ve doktora ne zaman başvuracağını anlatan taburculuk eğitimini verir.`;
 const S=window.SENARYOLAR;
-const ekle=(ad,k,m)=>S.push({g:"Organ nakli",ad,k,m:m.trim()});
+const L=window.TEMBEL,ekle=(ad,k,f)=>S.push(L({g:"Organ nakli",ad,k},()=>f().trim()));
 
-ekle("Böbrek nakli: karar, teşhis ve hazırlık","böbrek nakli kronik böbrek yetmezliği diyaliz kreatinin egfr kadavra canlı verici",`
+ekle("Böbrek nakli: karar, teşhis ve hazırlık","böbrek nakli kronik böbrek yetmezliği diyaliz kreatinin egfr kadavra canlı verici",()=>`
 ## Olay | Doktor
 ! Son dönem böbrek yetmezliği: eGFR 15 altı veya diyalize giriyor. Nakil diyalizden daha uzun yaşam ve kalite sağlar.
 /do Hasta haftada 3 kez hemodiyalize giriyor, eGFR 8, idrar çok az. Diyabet ve yüksek tansiyon öyküsü var.
@@ -60,7 +60,7 @@ ${IND}
 ${BOS("Yoğun bakım ve taburculuk")}
 /me ilk günlerde saatlik idrar, kreatinin ve Takrolimus düzeyini izler, biyopsi gerekirse planlar.`);
 
-ekle("Karaciğer nakli: karar ve teşhis","karaciğer nakli siroz meld akut karaciğer yetmezliği hepatit hepatoselüler kanser asit ensefalopati kadavra",`
+ekle("Karaciğer nakli: karar ve teşhis","karaciğer nakli siroz meld akut karaciğer yetmezliği hepatit hepatoselüler kanser asit ensefalopati kadavra",()=>`
 ## Olay | Doktor
 ! Son dönem karaciğer yetmezliği veya erken karaciğer kanserinde tek tedavi nakildir. Sıra MELD skoruna göre belirlenir.
 /do Alkol ve hepatit B'ye bağlı sirozu olan hasta: karnında su, sarılık ve konfüzyon var.
@@ -87,7 +87,7 @@ ${IND}
 ${BOS("Yoğun bakım ve takip")}
 /me ilk 24 saatte laktat, INR, ALT ve Doppler ile hepatik arter akımını izler.`);
 
-ekle("Kalp nakli: karar ve teşhis","kalp nakli kalp yetmezliği ef lvad kardiyomiyopati kadavra donör beyin ölümü",`
+ekle("Kalp nakli: karar ve teşhis","kalp nakli kalp yetmezliği ef lvad kardiyomiyopati kadavra donör beyin ölümü",()=>`
 ## Olay | Kardiyolog / Doktor
 ! Tıbbi tedaviye dirençli ileri kalp yetmezliği (EF %20 altı) veya geri dönüşsüz kardiyomiyopatide tek çözüm nakildir.
 /do Genç hasta: istirahatte nefes darlığı, ayak şişliği, sık yoğun bakım yatışları, EF %15.
@@ -114,7 +114,7 @@ ${IND}
 ${BOS("Yoğun bakım ve takip")}
 /me nakil sonrası düzenli endomiyokardiyal biyopsi ile rejeksiyonu izler.`);
 
-ekle("Akciğer nakli: karar ve teşhis","akciğer nakli kistik fibrozis koah pulmoner fibrozis oksijen ecmo las skor",`
+ekle("Akciğer nakli: karar ve teşhis","akciğer nakli kistik fibrozis koah pulmoner fibrozis oksijen ecmo las skor",()=>`
 ## Olay | Doktor
 ! KOAH, kistik fibrozis ve pulmoner fibrozis gibi hastalıklarda ilaç yetmezse akciğer nakli düşünülür.
 /do Hasta 24 saat oksijen bağımlı, sık enfeksiyon geçiriyor, dinlenirken bile nefes darlığı var.
@@ -137,7 +137,7 @@ ${IND}
 ${BOS("Yoğun bakım ve takip")}
 /me ekstübasyon, akciğer filmi ve bronkoskopi ile rejeksiyon ve enfeksiyonu izler.`);
 
-ekle("Böbrek + pankreas nakli (tip 1 diyabet)","pankreas böbrek nakli tip 1 diyabet insülin c-peptit eş zamanlı spk",`
+ekle("Böbrek + pankreas nakli (tip 1 diyabet)","pankreas böbrek nakli tip 1 diyabet insülin c-peptit eş zamanlı spk",()=>`
 ## Olay | Doktor
 ! Böbrek yetmezliği gelişen tip 1 diyabetlide böbrek ve pankreas aynı ameliyatta (SPK) nakledilebilir.
 /do Hasta yıllardır insülin kullanıyor, sık hipoglisemi atakları ve diyaliz öyküsü var.
@@ -155,7 +155,7 @@ ${IND}
 /me pankreatit ve pıhtı önlemi için Heparin ve Aspirin planlar, şekeri ve amilazı sık izler.
 ${BOS("Yoğun bakım ve takip")}`);
 
-ekle("Kornea nakli (keratokonus / kornea hasarı)","kornea nakli göz keratokonus görme kaybı doku bankası keratoplasti",`
+ekle("Kornea nakli (keratokonus / kornea hasarı)","kornea nakli göz keratokonus görme kaybı doku bankası keratoplasti",()=>`
 ## Olay | Göz doktoru
 ! Kornea bulanıklığı, keratokonus veya kimyasal yanıkta görmeyi geri getirmek için kornea nakli yapılır. Kan grubu ve HLA uyumu aranmaz.
 /do Hasta bir gözünde ağır görme kaybı olduğunu, ışıktan rahatsız olduğunu söylüyor.
@@ -174,7 +174,7 @@ ekle("Kornea nakli (keratokonus / kornea hasarı)","kornea nakli göz keratokonu
 ${BOS("Takip")}
 /me hastaya gözünü ovmamasını, damlalarını düzenli kullanmasını ve rejeksiyon belirtilerini (kızarıklık, ağrı) anlatır.`);
 
-ekle("Kök hücre / kemik iliği nakli (lösemi)","kök hücre kemik iliği nakli lösemi lenfoma hla uyumu graft versus host gvhd donör",`
+ekle("Kök hücre / kemik iliği nakli (lösemi)","kök hücre kemik iliği nakli lösemi lenfoma hla uyumu graft versus host gvhd donör",()=>`
 ## Olay | Hematolog
 ! Lösemi, lenfoma ve ağır kemik iliği yetmezliğinde hasta kök hücreler yeni, sağlıklı hücrelerle değiştirilir.
 /do Akut lösemi tanılı hasta, kemoterapiyle remisyona girdi; nakil planlanıyor.
@@ -195,7 +195,7 @@ ${U.replace('HLA-A, -B, -C, -DRB1, -DQ ve -DP tiplemesini','HLA-A, -B, -C, -DRB1
 /me GVHD önlemi için Siklosporin veya Takrolimus ve Metotreksat başlatır; cilt, karaciğer ve bağırsak bulgularını izler.
 /do Hücre engraftmanı (yeni kan hücrelerinin çıkışı) başladı mı?`);
 
-ekle("Beyin ölümü ve organ bağışı süreci (kadavra verici)","beyin ölümü organ bağışı kadavra donör apne testi aile onam koordinatör organ dağıtım",`
+ekle("Beyin ölümü ve organ bağışı süreci (kadavra verici)","beyin ölümü organ bağışı kadavra donör apne testi aile onam koordinatör organ dağıtım",()=>`
 ## Olay | Yoğun bakım doktoru
 ! Beyin ölümü: beyin sapı dahil tüm beyin fonksiyonlarının geri dönüşsüz kaybı. Kalp durmuş ölümden farklıdır.
 /do Ağır kafa travmalı hasta, Glasgow 3, ventilatörde, göz bebekleri sabit.
@@ -225,7 +225,7 @@ ${U}
 /do Her organın iskemi saati kaçta başladı? Hangi alıcı merkezine gidecek?
 /me organları etiketleyip, ulaşım ve alıcı merkez hazır olacak şekilde eş zamanlı ameliyatları başlatır.`);
 
-ekle("Canlı vericiden böbrek nakli (eş zamanlı verici + alıcı ameliyatı)","canlı verici böbrek nakli akraba eş zamanlı nefrektomi alıcı uyum çapraz eşleştirme eş zamanlı",`
+ekle("Canlı vericiden böbrek nakli (eş zamanlı verici + alıcı ameliyatı)","canlı verici böbrek nakli akraba eş zamanlı nefrektomi alıcı uyum çapraz eşleştirme eş zamanlı",()=>`
 ## Olay | Doktor
 ! Canlı verici böbrek nakli, kadavraya göre daha uzun greft ömrü ve planlı ameliyat sağlar. İki ameliyat eş zamanlı yürür.
 /do Kardeşi böbrek vermek istiyor: alıcı diyalizde, verici 35 yaşında sağlıklı.
@@ -252,7 +252,7 @@ ${IND}
 ${BOS("Alıcı ve verici takibi")}
 /me vericiye hayatı boyunca yılda bir böbrek kontrolü ve tansiyon, kreatinin takibi yazar.`);
 
-ekle("Canlı vericiden karaciğer nakli (sağ lob, eş zamanlı)","canlı verici karaciğer nakli sağ lob eş zamanlı hepatektomi grwr volümetri safra alıcı",`
+ekle("Canlı vericiden karaciğer nakli (sağ lob, eş zamanlı)","canlı verici karaciğer nakli sağ lob eş zamanlı hepatektomi grwr volümetri safra alıcı",()=>`
 ## Olay | Doktor
 ! Karaciğer yenilenebilir: vericinin sağ lobu alıcıya nakledilir, ikisi de zamanla tam boyuta ulaşır. İki ameliyat eş zamanlı yürür.
 /do Çocuğunun veya eşinin karaciğerini vermek isteyen verici ve sirozlu alıcı.
@@ -277,7 +277,7 @@ ${IND}
 ${BOS("Yoğun bakım ve takip")}
 /me vericiyi ve alıcıyı ilk günlerde karaciğer testleri, INR ve ultrasonla yakından izler.`);
 
-ekle("Çapraz (swap) böbrek nakli: iki uyumsuz çiftin eş zamanlı ameliyatı","çapraz nakil swap böbrek uyumsuz çift abo hla verici değişimi eş zamanlı dört ameliyat",`
+ekle("Çapraz (swap) böbrek nakli: iki uyumsuz çiftin eş zamanlı ameliyatı","çapraz nakil swap böbrek uyumsuz çift abo hla verici değişimi eş zamanlı dört ameliyat",()=>`
 ## Olay | Doktor / Nakil koordinatörü
 ! Verici ile alıcı kan grubu veya HLA yönünden uyumsuzsa, iki çift verici değiştirerek iki uyumlu nakil yapılır. Dört ameliyat eş zamanlı yürür.
 /do Çift 1: verici A grubu, alıcı B grubu (uyumsuz). Çift 2: verici B grubu, alıcı A grubu (uyumsuz).
@@ -297,7 +297,7 @@ ${U}
 ${IND}
 ${BOS("Dört hastanın takibi")}`);
 
-ekle("ABO uyumsuz canlı böbrek nakli (hazırlıklı)","abo uyumsuz böbrek nakli plazmaferez rituximab izoaglutinin titre canlı verici hazırlık",`
+ekle("ABO uyumsuz canlı böbrek nakli (hazırlıklı)","abo uyumsuz böbrek nakli plazmaferez rituximab izoaglutinin titre canlı verici hazırlık",()=>`
 ## Olay | Nakil doktoru
 ! Kan grubu uyumsuz olsa da özel hazırlıkla canlı verici böbrek nakli yapılabilir.
 /do Alıcı O, verici A grubu: alıcıda anti-A izoaglutinin antikoru var.
@@ -317,7 +317,7 @@ ${U}
 ${IND}
 ${BOS("Takip")}`);
 
-ekle("Nakil sonrası akut rejeksiyon (acil)","nakil sonrası rejeksiyon red böbrek kreatinin yükselmesi ateş greft biyopsi steroid atg takrolimus",`
+ekle("Nakil sonrası akut rejeksiyon (acil)","nakil sonrası rejeksiyon red böbrek kreatinin yükselmesi ateş greft biyopsi steroid atg takrolimus",()=>`
 ## Olay | Acil doktoru
 ! Nakil sonrası ateş, greft ağrısı ve kreatinin yükselmesi akut rejeksiyonu düşündürür; hızlı tedavi grefti kurtarır.
 /do Böbrek nakli yapılan hasta: ateş, greft bölgesinde ağrı, idrar azalması ve kilo artışı.
@@ -335,7 +335,7 @@ ekle("Nakil sonrası akut rejeksiyon (acil)","nakil sonrası rejeksiyon red böb
 /do İdrar, kreatinin ve ateş 48-72 saatte düzeliyor mu?
 ${BOS("Takip")}`);
 
-ekle("Nakil hastası acilde: ateş ve enfeksiyon","nakil hastası ateş enfeksiyon immünsüpresyon cmv pnömoni sepsis takrolimus",`
+ekle("Nakil hastası acilde: ateş ve enfeksiyon","nakil hastası ateş enfeksiyon immünsüpresyon cmv pnömoni sepsis takrolimus",()=>`
 ## Olay | Acil doktoru
 ! Nakil hastasında bağışıklık baskılı olduğu için küçük görünen enfeksiyon hızla ağırlaşabilir.
 /do Böbrek nakli olan hasta ateş, öksürük ve halsizlikle geliyor.
