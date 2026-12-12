@@ -319,6 +319,17 @@ Butalbital/Acetaminophen/Caffeine (Fioricet)|gerilim baş ağrısı (kontrollü)
 Aspirin/Acetaminophen/Caffeine (Excedrin)|migren, baş ağrısı|250/250/65 mg tablet|6 saatte bir 2 tablet|#20
 Ubrogepant (Ubrelvy)|migren atağı|50 mg tablet|atak başında 1 tablet, 2 saat sonra tekrar|#10
 Prochlorperazine (migren bulantısı)|migren bulantısı|10 mg tablet|8 saatte bir 1 tablet|#15
+@R Kırık, kemik ve eklem (ek)
+Calcitriol|kemik erimesi, D vitamini aktif formu|0,25 mcg kapsül|günde 1-2 kapsül, yemekle|#60
+Cholecalciferol (D3 50.000 IU)|D vitamini eksikliği, kırık iyileşmesi|50.000 IU kapsül|haftada 1 kapsül, 8 hafta|#8
+Denosumab (Prolia)|osteoporoz, kırık önleme|60 mg enjektör|6 ayda bir deri altına, hekim uygular|1 enjektör
+Teriparatide (Forteo)|ağır osteoporoz, çok kırık|20 mcg kalem|günde 1 kez deri altına|1 kalem
+Calcitonin burun spreyi (Miacalcic)|vertebra kırığı ağrısı|200 IU sprey|günde 1 püskürtme, 2-4 hafta|1 şişe
+Etoricoxib (Arcoxia)|kırık, eklem ve bel ağrısı|90 mg tablet|günde 1 tablet, yemekle|#10
+Tramadol/Acetaminophen (Ultracet)|orta-şiddetli kırık ağrısı|37,5/325 mg tablet|6 saatte bir 1-2 tablet|#20
+Tapentadol (Nucynta)|şiddetli ağrı (kontrollü)|50 mg tablet|4-6 saatte bir 1 tablet|#20
+Bisacodyl|opioid ve hareketsizlik kabızlığı|5 mg tablet veya 10 mg fitil|günde 1-2 tablet veya 1 fitil|#10
+Diclofenac jel (Voltaren)|kırık çevresi ve kas ağrısı|%1 jel|ağrılı bölgeye günde 3-4 kez ince sür|1 tüp
 @P Kurşun yaralanması / ameliyat sonrası
 Amoxicillin/Clavulanate,Acetaminophen,Oxycodone,Docusate,Pantoprazole,Enoxaparin
 @P Bıçak / saplanma sonrası
@@ -386,7 +397,7 @@ Bictegravir,Sulfamethoxazole/Trimethoprim DS (AIDS zatürre önleme),Çok vitami
 @P AIDS: fırsatçı enfeksiyon önleme (CD4 düşük)
 Bictegravir,Sulfamethoxazole/Trimethoprim DS (AIDS zatürre önleme),Azithromycin 1200,Fluconazole,Valganciclovir
 @P AIDS + zatürre (PJP) sonrası
-Sulfamethoxazole/Trimethoprim DS (AIDS zatürre tedavisi),Prednisone,Biktarvy,Acetaminophen,Albuterol inhaler
+Sulfamethoxazole/Trimethoprim DS (AIDS zatürre tedavisi),Prednisone,Bictegravir,Acetaminophen,Albuterol inhaler
 @P HIV maruziyeti sonrası (iğne batması)
 Emtricitabine/Tenofovir (Truvada),Raltegravir,Ondansetron
 @P İç kanama + kokain / metamfetamin sonrası
@@ -421,6 +432,36 @@ Topiramate,Propranolol,Amitriptyline,Magnezyum oksit,Rizatriptan
 Sumatriptan,Verapamil ER,Prednisone
 @P Sinüs baş ağrısı
 Fluticasone burun spreyi,Pseudoephedrine,Amoxicillin/Clavulanate,Acetaminophen,Oxymetazoline
+@P Bacak / uyluk kırığı ameliyatı sonrası (çivi, plak)
+Acetaminophen,Oxycodone,Enoxaparin,Docusate,Pantoprazole,Kalsiyum + D,Cholecalciferol
+@P Kalça kırığı ameliyatı sonrası (yaşlı)
+Acetaminophen,Tramadol,Enoxaparin,Docusate,Senna,Cholecalciferol,Alendronate,Kalsiyum + D
+@P Omuz / üst kol kırığı
+Acetaminophen,Ibuprofen,Methocarbamol,Kalsiyum + D
+@P Köprücük kemiği kırığı
+Acetaminophen,Ibuprofen,Diclofenac jel
+@P Kaburga kırığı (ağrı ve solunum)
+Acetaminophen,Ibuprofen,Lidocaine,Tramadol,Docusate
+@P El / parmak kırığı
+Acetaminophen,Ibuprofen,Diclofenac jel
+@P Ayak bileği kırığı ameliyat sonrası
+Acetaminophen,Celecoxib,Rivaroxaban,Docusate,Kalsiyum + D
+@P Çoklu kırık: yoğun bakım sonrası taburcu
+Acetaminophen,Oxycodone,Gabapentin,Enoxaparin,Docusate,Senna,Pantoprazole,Ondansetron,Kalsiyum + D
+@P Omurga kırığı: stabil (korse)
+Acetaminophen,Naproxen,Tizanidine,Docusate,Kalsiyum + D
+@P Omurga kırığı: ameliyat sonrası
+Acetaminophen,Oxycodone,Methocarbamol,Gabapentin,Enoxaparin,Docusate,Senna,Pantoprazole
+@P Omurilik hasarı: taburcu (spastisite, mesane, bağırsak)
+Baclofen,Oxybutynin,Tamsulosin,Gabapentin,Enoxaparin,Docusate,Bisacodyl
+@P Osteoporotik vertebra kırığı
+Acetaminophen,Calcitonin,Alendronate,Cholecalciferol,Kalsiyum + D,Tramadol/Acetaminophen
+@P Stres kırığı / kemik çatlağı
+Acetaminophen,Ibuprofen,Cholecalciferol,Kalsiyum + D
+@P Açık kırık: antibiyotik ile taburcu
+Cephalexin,Acetaminophen,Oxycodone,Enoxaparin,Docusate
+@P Şiddetli ağrı: kırıkta çok yönlü ağrı tedavisi
+Acetaminophen,Etoricoxib,Tapentadol,Gabapentin,Diclofenac jel
 @I Sıvılar ve kan
 %0,9 SF (serum fizyolojik)|sıvı kaybı, ilaç sulandırma|500 ml bolus|şoktaysa 250-500 ml bolus, her seferinde yeniden ölç|kalp yetmezliğinde dikkat|nabız, tansiyon, kapiller dolum ve akciğer sesine bak; kanama varsa önce kanamayı durdur; şok bulgusu varsa ver
 Ringer Laktat|travma, yanık|500 ml bolus|yanıkta saatlik hıza göre|kan ile aynı hatta verme|kanama, yanık veya dehidratasyon bulgusu; potasyum yüksekliği ve karaciğer yetmezliğinde dikkat
@@ -540,6 +581,12 @@ Dexmedetomidine|sedasyon, yoksunluk|0,2-0,7 mcg/kg/saat IV|infüzyon pompası|na
 Dantrolene|çok yüksek ateş, malign hipertermi|2,5 mg/kg IV|hızlı bolus, 20 mg'ı 60 ml steril suda|karaciğer, kas güçsüzlüğü|ateş 40 üstü + kas sertliği, met/ekstazi sonrası; kas yıkımı (CK) ve potasyum
 Albumin %5|şok, siroz, büyük hacim kaybı|500 ml IV|1-2 saatte|aşırı yüklenme|tansiyon düşük + sirozda sıvı kaybı; kafa travmasında verme
 Terbutaline|ağır astım|0,25 mg SC|ciltaltına; 20 dk'da tekrar|çarpıntı, titreme|ağır hışıltı ve nebül yetersiz; nabız 140 altı, potasyum
+@I Kırık, blok ve omurga (ek)
+Ropivakain (femoral / fasya iliaka bloğu)|kalça ve uyluk kırığı ağrısı|%0,2-0,5, 20-30 ml|ultrason eşliğinde blok iğnesiyle|damar içine verme, toksisite|damar yolu, antikoagülan kullanımı, alerji; sinir-damar muayenesini kaydet, lipid emülsiyon hazır tut
+Lidokain %1 (hematom bloğu)|ön kol ve bilek kırığı redüksiyonu|5-10 ml hematoma|steril kırık hematomuna enjekte|damar içine verme, kalp ritmi|kapalı kırık, enfeksiyon ve alerji yok; sinir hasarı muayenesi yapılmış
+Methocarbamol IV|şiddetli kas spazmı (omurga, kırık)|1000 mg IV|10 ml yavaş, 3 dakikada|böbrek yetmezliği, nöbet|tansiyon, böbrek; kas spazmı kırık veya omurga kaynaklı
+Zoledronik asit|osteoporoz ve patolojik kırık|5 mg IV, yılda 1|100 ml, 15 dakikada|böbrek, kalsiyum düşmesi, çene kemiği|kreatinin klirensi 35 üstü, kalsiyum ve D vitamini normal, diş kontrolü
+Enoxaparin SC (profilaksi)|kırık ve omurga hastasında pıhtı önleme|40 mg deri altı, günde 1|karına enjekte, damar yolu değil|kanama, böbrek, spinal blok zamanı|kanama yok, kreatinin, trombosit sayısı; spinal bloktan 12 saat sonra
 @D Kurşun / delici yaralanma
 Traneksamik Asit (TXA),Fentanyl,Cefazolin,Tetanos aşısı,Ringer Laktat,Ondansetron
 @D İç kanama / hemorajik şok
@@ -616,3 +663,27 @@ Labetalol,Nicardipine,Esmolol,Hydralazine IV,Nitrogliserin IV
 Furosemide IV,Nitrogliserin IV,Nicardipine
 @D Hiperkalemi / ezilme
 Kalsiyum glukonat,Regüler insülin,Dekstroz %50,Salbutamol nebül,Sodyum bikarbonat
+@D Uyluk / femur kırığı: ağrı ve kan kaybı
+Fentanyl,Ketamine,Acetaminophen IV,Ropivakain,Ringer Laktat,Eritrosit süspansiyonu,Traneksamik Asit
+@D Çoklu kırık + şok
+Ringer Laktat,Eritrosit süspansiyonu,Taze donmuş plazma,Traneksamik Asit,Kalsiyum glukonat,Fentanyl,Cefazolin
+@D Açık kırık: antibiyotik, tetanos, ağrı
+Cefazolin,Gentamicin,Tetanos aşısı,Tetanos immünglobulin,Fentanyl,Acetaminophen IV,Traneksamik Asit
+@D Kalça kırığı (yaşlı): sinir bloğu ve ağrı
+Ropivakain,Acetaminophen IV,Fentanyl,Ondansetron,%0,9 SF
+@D Omurilik hasarı: nörojenik şok
+%0,9 SF,Noradrenalin,Atropin,Dopamin,Fentanyl
+@D Servikal omurga kırığı: hava yolu ve ağrı
+Ketamine,Etomidat,Rocuronium,Fentanyl,Midazolam
+@D Kompartman sendromu / ezilme sonrası
+Ringer Laktat,Fentanyl,Acetaminophen IV,Sodyum bikarbonat
+@D Kaburga kırığı / flail göğüs: ağrı
+Ropivakain,Ketamine,Fentanyl,Acetaminophen IV,Ketorolac
+@D Çoklu kırık: yoğun bakım ağrı ve sedasyon
+Fentanyl,Dexmedetomidine,Ketamine,Midazolam,Acetaminophen IV,Pantoprazole,Enoxaparin SC
+@D Omurga ameliyatı sonrası ağrı
+Acetaminophen IV,Ketamine,Fentanyl,Methocarbamol IV,Ondansetron,Dexamethasone
+@D Ön kol / bilek kırığı: hematom bloğu
+Lidokain %1,Fentanyl,Acetaminophen IV,Ondansetron
+@D Osteoporotik kırık: IV kemik tedavisi
+Zoledronik asit,Kalsiyum glukonat,Acetaminophen IV,%0,9 SF

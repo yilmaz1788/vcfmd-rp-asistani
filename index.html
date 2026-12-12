@@ -343,6 +343,40 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <li><b>Yöntem:</b> uzun kemik şaftında çivi · ön kol, bilek, omuz, köprücükte plak · küçük kemikte K teli/vida</li>
 <li><b>Taburcu:</b> yüksekte tut, ağrı kesici, 6. haftada grafi; morarma/uyuşmada dön</li>
 </ul></details>
+<details class="not"><summary>Hastanede atel: nasıl takılır, hangi uzva hangisi</summary><ul>
+<li><b>— Hazırlık (doktor) —</b></li>
+<li>/me kırık bölgeyi açıp damar-sinir muayenesini ve cilt bütünlüğünü kaydeder, ağrıyı kesici veya hematom/sinir bloğuyla azaltır.</li>
+<li>/me stokinet, pamuklu sargı (webril), alçı atel (10-15 kat) veya fiberglas atel ve elastik sargı hazırlar.</li>
+<li>/me atel boyunu sağlam uzuvla ölçüp keser, ılık suya (soğuk suda yavaş, sıcak suda hızlı donar) batırır.</li>
+<li><b>— Uygulama (hepsi için ortak) —</b></li>
+<li>/me uzvu fonksiyon pozisyonunda tutturup stokineti geçirir, çıkıntıları ve kemik uçlarını pamukla yastıklar.</li>
+<li>/me ılık suda ıslattığı ateli sıkıp düzleştirir, üzerine yerleştirip elle şekil verir (parmak ucu basmaz, avuç içiyle).</li>
+<li>/me elastik sargıyı gevşekçe, distalden proksimale sararak ateli sabitler, stokineti ucundan katlar.</li>
+<li>/me alçı donana kadar pozisyonu elle korur, sargı sıkı mı diye bir parmak girişine bakar.</li>
+<li>/do Parmak ucu rengi, kapiller dolum, his ve hareket normal mi? Ağrı artıyor mu?</li>
+<li><b>— Uzva göre atel (doktor) —</b></li>
+<li>Parmak: alüminyum atel veya komşu parmakla bantlama; mallet (çekiç) parmakta 6-8 hafta ekstansiyon atel; kırık/çıkıkta</li>
+<li>El (metakarp): ulnar gutter (4-5. metakarp, boksör kırığı), radial gutter (2-3. metakarp); elin fonksiyon pozisyonunda</li>
+<li>Başparmak / skafoid: thumb spika atel (şüphe varsa grafi normal olsa bile atel)</li>
+<li>El bileği (distal radius): volar atel veya redüksiyon sonrası sugar-tong atel</li>
+<li>Ön kol (radius-ulna): sugar-tong atel (dirsek + bilek, dönmeyi engeller) veya uzun kol posterior atel</li>
+<li>Dirsek ve alt humerus: dirsek 90 derece uzun kol posterior atel</li>
+<li>Üst kol (humerus şaftı): koaptasyon (U veya sugar-tong) atel + kol askısı</li>
+<li>Omuz ve köprücük: kol askısı, gerekirse Velpeau sargı; atel gerekmez</li>
+<li>Uyluk (femur): Thomas / traksiyon atel (acil serviste) ve ameliyat bekleme; kalça kırığında cilt traksiyonu</li>
+<li>Diz kapağı / diz: diz immobilizer veya ekstansiyonda uzun bacak posterior atel</li>
+<li>Kaval kemiği (tibia-fibula): uzun bacak posterior atel + stirrup (U) atel</li>
+<li>Ayak bileği: kısa bacak posterior atel + stirrup (U) atel (ayak 90 derece, topuk pedli)</li>
+<li>Ayak ve ayak parmakları: kısa bacak posterior atel; ayak parmağı için buddy tape ve sert tabanlı ayakkabı</li>
+<li>Aşil tendonu: equinus (ayak parmak ucu) kısa bacak atel</li>
+<li><b>— Hangi durumda atel, hangi durumda alçı —</b></li>
+<li>Şiş ve kararsız (ilk 3-7 gün) kırıkta atel; şişlik inince veya stabil kırıkta dairesel alçı</li>
+<li>Açık kırıkta atel (pansuman penceresi için); ameliyat bekleyen kırıkta atel</li>
+<li>Çocuk kırığında atel/alçı; kompartman riski olan ağır travmada dairesel alçı yapılmaz</li>
+<li><b>— Atel sonrası kontrol (hasta bilgisi) —</b></li>
+<li>Parmaklar morarır, uyuşur, kaşınır veya ağrı artarsa atel gevşetilir; uzvu kalbin üstünde tut, buzu bez üstünden koy</li>
+<li>Atel ıslanmaz, içine nesne sokulmaz, 24-72 saat sonra ortopedi kontrolü</li>
+</ul></details>
 <details class="not"><summary>Alçı nasıl takılır</summary><ul>
 <li>/me grafiyi inceler, nabız ve hissi kontrol edip yüzük ve saati çıkarır.</li>
 <li>/me ağrı kesici sonrası kaymış kırığı çekerek yerine oturtur.</li>
@@ -470,6 +504,7 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <script src="detay.js"></script>
 <script src="nakil.js"></script>
 <script src="tibbi.js"></script>
+<script src="kirik.js"></script>
 <script src="yol.js"></script>
 <script src="teshis.js"></script>
 <script>
@@ -539,7 +574,7 @@ function goster(t,h){if(!h.startsWith("## "+t.replace(/\n/g,' ')+"\n"))h=YOL.aki
 
 function ekranDurum(a){ekranAcik=a;$('ekran').textContent=a?"Siyah ekranı gizle":"Siyah ekranı göster";$('ekran').classList.toggle('on',a);ciz()}
 const gecik=(f,ms=220)=>{let z;return()=>{clearTimeout(z);z=setTimeout(f,ms)}};
-const GRUP=["Tekli kurşun","Saplanmalar","Uzuv kopmaları","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye","Organ nakli"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
+const GRUP=["Tekli kurşun","Saplanmalar","Uzuv kopmaları","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye","Organ nakli","Çeşitli kırıklar"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
 SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
 const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
 function hazirCiz(){
@@ -558,8 +593,8 @@ function hazirCiz(){
 $('hf').oninput=gecik(hazirCiz);hazirCiz();
 const EKSIZ=new Set(["var","bir","iki","ile","icin","hasta","oldu","ama"]);
 function eslestir(q,filtre){
-  const w=norm(q).split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
-  const nk=/nakil|nakli|bagis|rejeksiyon|verici|donor|swap|kok hucre|kornea|beyin olumu/.test(norm(q)),H=SENARYOLAR.filter(s=>!s.sap&&(s.g!=="Organ nakli"||nk)&&(!filtre||filtre(s))).map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
+  const w=norm(q).replace(/\bon kol/g,'onkol').split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
+  const ck=/coklu|cift|birden|iki |dort|omurga|vertebra|servikal|lomber|torakal|chance|sakrum|koksiks|kuyruk|omurilik|burst|jefferson|odontoid|hangman|osteoporotik/.test(norm(q)),nk=/nakil|nakli|bagis|rejeksiyon|verici|donor|swap|kok hucre|kornea|beyin olumu/.test(norm(q)),H=SENARYOLAR.filter(s=>!s.sap&&(s.g!=="Organ nakli"||nk)&&(s.g!=="Çeşitli kırıklar"||ck)&&(!filtre||filtre(s))).map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
   const var_=(h,x)=>h.some(y=>y.startsWith(x.slice(0,5))||x.startsWith(y));
   const agirlik=w.map(x=>1/(1+H.filter(o=>var_(o.h,x)).length));
   let best=null,sk=0;
