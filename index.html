@@ -468,6 +468,7 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <script src="senaryo.js"></script>
 <script src="coklu.js"></script>
 <script src="detay.js"></script>
+<script src="nakil.js"></script>
 <script src="yol.js"></script>
 <script src="teshis.js"></script>
 <script>
@@ -537,7 +538,7 @@ function goster(t,h){if(!h.startsWith("## "+t.replace(/\n/g,' ')+"\n"))h=YOL.aki
 
 function ekranDurum(a){ekranAcik=a;$('ekran').textContent=a?"Siyah ekranı gizle":"Siyah ekranı göster";$('ekran').classList.toggle('on',a);ciz()}
 const gecik=(f,ms=220)=>{let z;return()=>{clearTimeout(z);z=setTimeout(f,ms)}};
-const GRUP=["Tekli kurşun","Saplanmalar","Uzuv kopmaları","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
+const GRUP=["Tekli kurşun","Saplanmalar","Uzuv kopmaları","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye","Organ nakli"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
 SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
 const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
 function hazirCiz(){
@@ -557,7 +558,7 @@ $('hf').oninput=gecik(hazirCiz);hazirCiz();
 const EKSIZ=new Set(["var","bir","iki","ile","icin","hasta","oldu","ama"]);
 function eslestir(q,filtre){
   const w=norm(q).split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
-  const H=SENARYOLAR.filter(s=>!s.sap&&(!filtre||filtre(s))).map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
+  const nk=/nakil|nakli|bagis|rejeksiyon|verici|donor|swap|kok hucre|kornea|beyin olumu/.test(norm(q)),H=SENARYOLAR.filter(s=>!s.sap&&(s.g!=="Organ nakli"||nk)&&(!filtre||filtre(s))).map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
   const var_=(h,x)=>h.some(y=>y.startsWith(x.slice(0,5))||x.startsWith(y));
   const agirlik=w.map(x=>1/(1+H.filter(o=>var_(o.h,x)).length));
   let best=null,sk=0;
