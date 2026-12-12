@@ -1,0 +1,746 @@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 96, tansiyon 138/84, SpO2 %95, solunum 20, şeker 148, soğuk terleme.
+/do EKG: V1-V4'te 3 mm ST yükselmesi, aVL'de ST yükselmesi, II-III-aVF'de ayna ST çökmesi: ön duvar STEMI.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+/me aspirin 300 mg çiğnetir, tansiyon 100 üstü ve sağ ventrikül bulgusu olmadığı için dil altı nitrogliserin 0,4 mg verir; SpO2 %90 üstü olduğu için oksijen vermez.
+
+## Nakil ve ön bildirim | Paramedik
+/me hastayı sedyeye yatırıp başını yükseltir, monitör ve defibrilatör pedlerini takılı bırakıp ambulansa alır.
+/me telsizle kateter laboratuvarına (kod STEMI) ön bildirim verir: yaş, bulgular, EKG, verilen ilaçlar, ağrı başlangıç saati, kapı-balon hedefi 90 dakika.
+/me yolda her 5 dakikada vital bulguları, ritmi ve ağrıyı kontrol eder; ritim bozulursa pedlerle şoka hazırdır.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/do Hasta göğsünü tutuyor, ağrı sol kola yayılıyor, S3 yok, üfürüm yok, ralsiz, boyun venleri normal.
+/me iki koldan tansiyon ölçer: fark yok, aort diseksiyonu düşündürmez.
+
+## Teşhis | Doktor
+/me 12 derivasyonlu EKG'yi tekrarlayıp V1-V4 ST yükselmesini ve karşıt derivasyonlardaki çökmeyi doğrular.
+/me troponin sonucunu beklemeden STEMI tanısıyla kateter laboratuvarını aktive eder (troponin sonradan yükselir).
+/me ayırıcı tanıda aort diseksiyonu (iki kol farkı, mediasten geniş mi), perikardit (yaygın ST yükselmesi, PR çökmesi), PE ve erken repolarizasyonu dışlar.
+/me yükleme dozu: ticagrelor 180 mg (veya prasugrel 60 mg, ya da clopidogrel 600 mg), standart heparin 70-100 U/kg IV bolus verir.
+
+## Koroner anjiyografi ve stent | Kardiyolog
+/me sağ bileği steril hazırlar, lidokainle uyuşturur, radyal artere 6F kılıf yerleştirir, verapamil + nitrogliserin + heparin karışımını kılıftan verir.
+/me Judkins sol kateteri sol ana koroner ağzına ilerletip kontrast verir: proksimal LAD'de tam tıkanıklık (TIMI 0).
+/me kılavuz teli lezyondan geçirir, balonla ön dilatasyon yapar, ilaç salınımlı stenti doğru noktaya yerleştirip 12-14 atm ile şişirir.
+/me kontrol enjeksiyonunda TIMI 3 akım ve kalan darlık yok olduğunu görür; stent içi şişirmeyi yüksek basınç balonuyla optimize eder.
+/me kılıfı çıkarıp radyal basınç bandı (TR band) uygular, el dolaşımını kontrol eder.
+/do Girişim sırasında VF gelişirse.
+/me defibrilatörü bifazik defibrilasyon moduna alır, pedleri yapıştırır, herkesi geri çekip 200 jul ile şok verir, hemen 2 dakika CPR'a devam eder.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me koroner bakım ünitesine alır; ekokardiyografide EF %40 ve ön duvar hipokinezisi görür.
+/me aspirin 100 mg + ticagrelor 90 mg 2x1, atorvastatin 80 mg, metoprolol, ramipril ve eplerenon (EF düşükse) başlatır.
+/me kreatinin ve K değerini izler, kontrast nefropatisi için hidrasyonu sürdürür.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+
+## Taburcu ve kontrol | Doktor
+/me çift antiplatelet tedaviyi 12 ay sürdüreceğini, sigarayı bırakmasını, statin ve kan basıncı hedefini anlatır.
+/me 4-6 hafta sonra EF kontrolü, EF %35 altında kalırsa ICD değerlendirmesi planlar.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 48, tansiyon 82/50, SpO2 %94, solunum 22, boyun venleri belirgin.
+/do EKG: II, III ve aVF'de ST yükselmesi, III'te II'den fazla; V1'de ST yükselmesi: alt duvar + sağ ventrikül; 1. derece AV blok.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+/me aspirin 300 mg çiğnetir; sağ ventrikül infarktı şüphesiyle NİTRAT VE MORFİN VERMEZ.
+
+## Sağ derivasyonlar ve sıvı | Doktor
+/me EKG elektrotlarını sağ göğse alıp V4R'de 1 mm üstü ST yükselmesi görür: sağ ventrikül infarktı kesinleşir.
+/do Akciğer sesleri temiz, boyun venleri dolgun, tansiyon düşük: tipik üçlü (temiz akciğer, venöz dolgunluk, hipotansiyon).
+/me 250-500 ml serum fizyolojik bolus verip tansiyon yanıtını izler; aşırı sıvıdan kaçınır.
+/me bradikardi ve hipotansiyon için atropin 0,5-1 mg IV verir, yanıt yoksa transkütan pacing hazırlar, gerekirse dopamin başlatır.
+
+## Nakil ve ön bildirim | Paramedik
+/me hastayı sedyeye yatırıp başını yükseltir, monitör ve defibrilatör pedlerini takılı bırakıp ambulansa alır.
+/me telsizle kateter laboratuvarına ön bildirim verir: yaş, bulgular, EKG, verilen ilaçlar, ağrı başlangıç saati, sağ ventrikül infarktı ve nitrat verilmedi.
+/me yolda her 5 dakikada vital bulguları, ritmi ve ağrıyı kontrol eder; ritim bozulursa pedlerle şoka hazırdır.
+
+## Anjiyografi | Kardiyolog
+/me radyal yoldan sağ koroner arteri (RCA) görüntüler: proksimalde tam tıkanıklık, sağ ventrikül dalı kesilmiş.
+/me tel ve aspirasyon kateteriyle trombüsü çeker, ilaç salınımlı stent yerleştirir, TIMI 3 akım sağlar.
+/me tam AV blok gelişirse geçici transvenöz pacing teli sağ juguler venden sağ ventriküle ilerletir ve 70/dk ile pace eder.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me vazodilatör, diüretik ve nitrat ilaçlardan kaçınır; sağ ventrikül toparlanana kadar önyükü korur.
+/me AV blok 3-5 gün içinde düzelmezse kalıcı pil değerlendirir.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+
+## Taburcu ve kontrol | Doktor
+/me 1-2 hafta sonra ritim kontrolü, EF ve sağ ventrikül fonksiyonu ekokardiyografisi planlar.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 88, tansiyon 146/90, SpO2 %96, solunum 18; göğüs ağrısı gelip gidiyor, 20 dakika sürdü.
+/do EKG: V3-V6'da yatay ST çökmesi ve T negatifliği; ST yükselmesi yok.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+/me aspirin 300 mg çiğnetir, ağrı sürerse dil altı nitrogliserin verir.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/do Kalp sesleri düzenli, üfürüm yok, akciğerler temiz.
+/me HEART ve GRACE skorunu hesaplar: yüksek risk.
+
+## Tetkikler | Doktor
+/me troponin (0. ve 1-3. saat), CK-MB, hemogram, kreatinin, elektrolit, magnezyum, glukoz, INR/aPTT, lipit paneli ve kan gazı ister.
+/me göğüs grafisi, portatif ekokardiyografi (duvar hareketi, EF, kapak ve perikard sıvısı) ve monitörde sürekli ritim takibi ister.
+
+## Teşhis ve tedavi | Kardiyolog
+/do Troponin ilk ölçümde 0,8 ng/mL (yüksek), 3 saat sonra 3,2: NSTEMI.
+/me enoksaparin 1 mg/kg SC, aspirin 100 mg, ticagrelor 180 mg yükleme, atorvastatin 80 mg ve metoprolol başlatır.
+/me ağrı devam ediyor, tansiyon düşmüyor: nitrogliserin infüzyonu 5-10 mcg/dk başlatır.
+/me kararsızlık (ağrı sürüyor, ritim bozuluyor, EF düşük) varsa acil, değilse 24 saat içinde erken invaziv strateji seçer.
+
+## Anjiyografi | Kardiyolog
+/me radyal yoldan anjiyografi yapar: LAD'de %90, sirkumfleksde %70, RCA'da %50 darlık.
+/me suçlu lezyon LAD'ye stent koyar; sirkumfleks ve RCA için FFR ölçer, kararsız darlıklarda ikinci seansta stent planlar.
+/me üç damar hastalığı ve diyabet varsa kalp ekibiyle bypass (CABG) kararı verir.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me 48 saat monitörde izler, aritmi, ağrı ve kanama takibi yapar.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+
+## Taburcu ve kontrol | Doktor
+/me aspirin ve ticagrelor, beta bloker, ACE inhibitörü, statin ve diyabet-tansiyon kontrolünü anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Karar ve teşhis | Kardiyolog
+/do Hasta 62 yaşında, diyabetik, efor anjinası var; anjiyoda sol ana %60, LAD %90, sirkumfleks %80, RCA %100 tıkalı.
+/me SYNTAX skoru yüksek ve diyabet nedeniyle PCI yerine CABG'nin uzun dönem üstün olduğunu açıklar, kalp ekibi kararıyla ameliyat planlar.
+/me ekokardiyografide EF %45, karotis Doppler, akciğer fonksiyon testi ve kol damarlarını Allen testiyle değerlendirir; kan grubu ve 4 ünite eritrosit hazırlatır.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2 ve non-invaziv tansiyon takar; radyal artere invaziv basınç kateteri yerleştirir.
+/me sağ internal juguler vene santral kateter, gerekirse pulmoner arter kateteri takar, beyin oksimetresini yapıştırır.
+/me preoksijenizasyon sonrası etomidat, fentanil ve roküronyum ile indüksiyon yapar, entübe edip mekanik ventilatöre bağlar.
+/me transözofageal ekokardiyografi probunu yerleştirir, idame için volatil anestezik ve fentanil infüzyonuna geçer.
+/me mesane sondasını, sıcaklık probunu ve ısıtıcı örtüyü yerleştirir, profilaktik sefazolin 2 g IV verir.
+/me heparin 300-400 U/kg ile ACT'yi 480 saniyenin üstüne çıkarmadan sternotomiye başlamaz.
+
+## Greft alınması ve sternotomi | Cerrah
+/me göğsü ve bacağı povidon-iyot ile boyar, steril örter; sternum ortasında cilt kesisi yapar.
+/me elektrokoterle kemiğe iner, sternum testeresiyle sternumu boydan boya keser, sternum ayırıcıyı yerleştirir.
+/me perikardı açıp sol internal torasik arteri (LIMA) sternum arkasından hazırlar, distalde keser; eşzamanlı ikinci ekip bacaktan safen veni açık veya endoskopik alır.
+
+## Kalp akciğer makinesi ve kardiyopleji | Cerrah / Perfüzyonist
+/me çıkan aortaya ve sağ atriyuma kanüller yerleştirir, perfüzyonist bypass makinesini başlatır.
+/me çıkan aortayı klemple, antegrad soğuk kan kardiyoplejisi verir; kalp diyastolde durur.
+/me hedef damarlara arteriotomi açar: LIMA'yı LAD'ye 7-0 prolen ile uç-yan, safen venleri sirkumfleks ve RCA'ya anastomoz eder, proksimal uçlarını aortaya ek parça klempiyle dikerek bağlar.
+
+## Klemp açılması ve kapanış | Cerrah
+/me aort klempini açar, kalp ısınarak kendiliğinden atmaya başlar; gerekirse 20 jul ile iç defibrilasyon yapar.
+/me greft akımını transit zaman akış ölçümüyle ve TEE ile duvar hareketini kontrol eder, makineyi kademeli bırakır.
+/me protamin ile heparini nötralize eder, kanama odaklarını koterle durdurur, kalbe geçici pacing telleri yerleştirir.
+/me mediastene ve plevraya göğüs tüpleri koyar, sternumu 6-8 çelik telle kapatır, kat kat dikip steril pansuman yapar.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/do Drenaj ilk saat 100 mL, saatte 100 mL'yi aşarsa tekrar ameliyat düşünülür.
+/me sıcaklık ve kanama düzelince sedasyonu keser, 6 saat içinde ekstübe eder, göğüs tüplerini 24-48 saatte çıkarır.
+/me postoperatif AF için amiodaron veya beta bloker kullanır, aspirin 100 mg'ı ilk 6 saatte başlatır.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+
+## Taburcu ve kontrol | Doktor
+/me sternum yarasını 6 hafta korumasını (öksürürken yastık, 3 kg üstü kaldırmama), bacak sargısı ve kalp rehabilitasyonunu anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Başvuru | Doktor
+/do Hasta 58 yaşında, merdiven çıkarken göğüste baskı hissi, 5 dakika dinlenince geçiyor; sigara ve yüksek kolesterol var.
+/me ağrıyı tipik angina (efor, dinlenmeyle geçme, baskı tipi) olarak sınıflar; dinlenme EKG'sini ve troponini normal bulur.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+
+## Teşhis testleri | Kardiyolog
+/me ön test olasılığı orta ise koroner BT anjiyografi, yüksek ise efor testi veya sintigrafi/stres MR planlar.
+/me efor testinde 6 dakikada V4-V6 ST çökmesi ve ağrı görür: pozitif test.
+/me koroner BT'de LAD proksimal %70 plak ve kalsiyum skoru 420 saptar.
+/me anjiyo ve FFR ile darlığın akım kısıtlayıcı olup olmadığını ölçer, 0,80 altıysa stent planlar.
+
+## Tedavi | Kardiyolog
+/me aspirin 100 mg, atorvastatin 40-80 mg, metoprolol, gerekirse amlodipin ve dil altı nitrogliserin başlatır.
+/me ağrı kontrol edilemezse veya çoklu damar varsa PCI veya CABG ile revaskülarizasyonu açıklar.
+
+## Taburcu ve kontrol | Doktor
+/me eforla ağrı 10 dakikayı aşar veya dinlenmede başlarsa hemen 112'yi aramasını anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 72, tansiyon 110/80 (nabız basıncı dar), SpO2 %95; hasta eforla bayılmış.
+/do EKG: Sol ventrikül hipertrofisi ve gerilme bulguları, ritim sinüs.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+/me nitrat ve vazodilatörden kaçınır, hastaya sıvı ve oksijen desteği verir.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/me sağ 2. interkostal aralıkta karotislere yayılan sert sistolik ejeksiyon üfürümü, zayıflamış S2 ve geç yükselen nabız (pulsus parvus et tardus) saptar.
+
+## Teşhis | Kardiyolog
+/me ekokardiyografide aort kapak alanı 0,8 cm², ortalama gradyan 52 mmHg, tepe hız 4,6 m/sn ve EF %55 bulur: ciddi aort darlığı.
+/me koroner BT/anjiyo ile eşlik eden koroner darlığını ve aort kökü ölçülerini değerlendirir; STS skoru ile kalp ekibi kararı alır.
+
+## TAVI (transfemoral) | Kardiyolog / Anestezi
+/me hastayı sedasyonla ameliyathanede yatırır, iki kasığı hazırlar; sol radyal artere pigtail kateter, sağ juguler/femoral vene geçici pacing teli yerleştirir.
+/me sağ femoral artere ön dikiş (Perclose) yerleştirip 14-16F kılıfı açar, sert tel ile kalp tarafında aort kapağını geçer.
+/me hızlı ventriküler pacing (160-180/dk) ile tansiyonu düşürür, balonla ön genişletme yapar.
+/me kapağı balon-genişleyen veya kendi kendine genişleyen protezle kapak halkasına konumlandırıp açar, ardından ekokardiyografiyle paravalvüler kaçak ve gradyan kontrol eder.
+/me kılıfı çıkarır, ön dikişleri bağlar, kasık basıncı ve ayak nabzını kontrol eder.
+
+## Cerrahi kapak değişimi (genç hasta) | Cerrah
+/me sternotomi, kalp akciğer makinesi ve klemp sonrası aortu enine açar, kalsifiye kapağı eksize eder.
+/me halka ölçüsünü ölçer, protez kapağı 2-0 pledgetli dikişlerle yerleştirir, aortu kapatır, klempi açıp havayı boşaltır.
+/me bypassı bırakır, TEE ile protez fonksiyonunu doğrular.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me pil ihtiyacı için ritmi izler (AV blok sık), kasık ve kanama takibi yapar.
+/me mekanik kapakta ömür boyu varfarin (INR 2,5-3,5), biyoprotezde 3 ay varfarin veya aspirin planlar.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+
+## Taburcu ve kontrol | Doktor
+/me diş girişimlerinden önce endokardit profilaksisi gerektiğini anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 118, tansiyon 78/50, SpO2 %84, solunum 34; kalp krizi geçirdikten 4 gün sonra ani nefes darlığı.
+/do EKG: Sinüs taşikardi, eski alt duvar infarktı bulguları.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+/me yarı oturur pozisyona alır, yüksek akışlı oksijen verir, CPAP hazırlar.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/me yeni başlayan, apekse yayılan yüksek sesli holosistolik üfürüm saptar; akciğerlerde yaygın ral var; üfürüm şiddetli olduğunda bazen kısa duyulur (basınçlar eşitlenir).
+
+## Teşhis | Kardiyolog
+/me acil ekokardiyografide posteromedial papiller kas kopmasını, flail mitral yaprakçığı ve ciddi yetmezlik jetini görür.
+/me göğüs grafisinde pulmoner ödem, kateterde yüksek PCWP'de büyük v dalgası saptar; ayırıcı tanıda VSD rüptürü, tamponad ve serbest duvar rüptürünü ekoyla dışlar.
+
+## Stabilizasyon | Doktor / Anestezi
+/me entübe edip PEEP'le ventilasyona alır, nitroprussid infüzyonu ve intraaortik balon pompası (IABP) ile art yükü düşürür.
+/me ino-pressor olarak dobutamin veya noradrenalini titre eder, diüretik verir ve hızla ameliyata götürür.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2 ve non-invaziv tansiyon takar; radyal artere invaziv basınç kateteri yerleştirir.
+/me sağ internal juguler vene santral kateter, gerekirse pulmoner arter kateteri takar, beyin oksimetresini yapıştırır.
+/me preoksijenizasyon sonrası etomidat, fentanil ve roküronyum ile indüksiyon yapar, entübe edip mekanik ventilatöre bağlar.
+/me transözofageal ekokardiyografi probunu yerleştirir, idame için volatil anestezik ve fentanil infüzyonuna geçer.
+/me mesane sondasını, sıcaklık probunu ve ısıtıcı örtüyü yerleştirir, profilaktik sefazolin 2 g IV verir.
+
+## Mitral kapak değişimi | Cerrah
+/me sternotomi ve bikaval kanülasyonla bypassa girer, klemp ve kardiyopleji ile kalbi durdurur.
+/me sol atriyuma septal (veya interatriyal oluk) kesi yapar, kopmuş papiller kas ve yaprakçığı eksize eder.
+/me kapağı mümkünse korumaya çalışır, olmazsa mekanik veya biyolojik protezi pledgetli dikişlerle yerleştirir; sol atriyumu kapatıp havayı boşaltır.
+/me klempi açar, bypassı bırakır, TEE'de protez fonksiyonunu ve kaçak olmadığını doğrular.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me IABP'yi kademeli çeker, diüretik ve beta bloker başlatır, varfarin planını yapar.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 132 düzensiz, tansiyon 104/68, SpO2 %92; çarpıntı ve nefes darlığı, öksürükle kanlı balgam.
+/do EKG: Atriyal fibrilasyon, hızlı ventrikül cevabı, P dalgası yok.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/me apekste kapak açılma sesi (opening snap), ardından diyastolik rulman üfürümü (sol yan yatışta) dinler; mitral yüz görünümü (pembe yanak) not eder.
+
+## Teşhis | Kardiyolog
+/me ekokardiyografide mitral kapak alanı 1,0 cm², ortalama gradyan 12 mmHg, sol atriyum büyük, pulmoner basınç yüksek ve trombüs yok: ciddi mitral darlık.
+/me TEE ile sol atriyum apendiksinde pıhtı olup olmadığını araştırır.
+
+## Tedavi | Kardiyolog
+/me ritim hızını beta bloker veya diltiazem ile 110 altına çeker, varfarin başlatır (DOAC mitral darlıkta kullanılmaz).
+/me kapak yapısı uygun, kalsifikasyon az ve yetmezlik yoksa perkütan mitral balon valvüloplasti kararı verir.
+
+## Perkütan mitral balon valvüloplasti | Kardiyolog
+/me sağ femoral vene girer, transseptal iğneyle atriyal septumu delerek sol atriyuma geçer.
+/me İnoue balonunu mitral kapağa yerleştirir, kademeli şişirerek komissürleri açar, her şişirmeden sonra gradyanı ve yetmezliği ekoyla kontrol eder.
+/me kapak alanı 1,8 cm²'ye çıkınca işlemi bitirir, septumda küçük şant kalır.
+
+## Taburcu ve kontrol | Doktor
+/me ritim ve INR takibini, romatizmal ateş profilaksisini (benzatin penisilin) anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Başvuru | Doktor
+/do Hasta 34 yaşında, damar içi madde kullanımı var; 2 haftadır ateş, titreme ve halsizlik, ateş 39,2.
+/me tırnak altı çizgisel kanamaları (splinter), avuç içi ağrısız lekeleri (Janeway), parmak uçlarında ağrılı nodülleri (Osler) ve konjonktival peteşileri gösterir.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/me trikuspit odağında yeni sistolik üfürüm saptar, akciğerlerde yuvarlak septik emboli gölgeleri için grafi ister.
+
+## Teşhis | Kardiyolog
+/me antibiyotik başlamadan en az 3 set kan kültürünü farklı damar yerlerinden, 30 dakika arayla alır.
+/me TTE ve TEE'de triküspit kapakta 14 mm hareketli vejetasyon görür; Duke ölçütlerinin ana ölçütlerini karşılar.
+/me CRP, sedim, hemogram, idrar ve böbrek fonksiyonlarını ister.
+
+## Tedavi | Enfeksiyon / Kardiyolog
+/me kültür sonucuna kadar vankomisin ve gentamisin (veya seftriakson) başlatır, MRSA durumuna göre ayarlar.
+/me septik emboli veya 10 mm üstü vejetasyon, kalp yetmezliği ve kontrolsüz enfeksiyon varsa cerrahiye başvurur: vejetasyon temizlenir, kapak onarılır veya değiştirilir.
+
+## Taburcu ve kontrol | Doktor
+/me 4-6 hafta IV antibiyotik, madde bağımlılığı tedavisi ve diş bakımı önerir.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 108, tansiyon 112/70, SpO2 %97, ateş 37,9; 1 hafta önce grip geçirmiş genç, göğüs ağrısı var.
+/do EKG: Yaygın ST yükselmesi ve T değişiklikleri, PR çökmesi.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/me yatarken artan, öne eğilince azalan ağrıyı sorar, perikard sürtünme sesi arar.
+
+## Tetkikler | Doktor
+/me troponin (0. ve 1-3. saat), CK-MB, hemogram, kreatinin, elektrolit, magnezyum, glukoz, INR/aPTT, lipit paneli ve kan gazı ister.
+/me göğüs grafisi, portatif ekokardiyografi (duvar hareketi, EF, kapak ve perikard sıvısı) ve monitörde sürekli ritim takibi ister.
+/me CRP ve sedimi, viral panel ve tiroid testini ister.
+
+## Teşhis ve takip | Kardiyolog
+/me koroner anjiyografiyle (veya koroner BT) tıkanıklık olmadığını gösterir.
+/me kalp MR'ında subepikardiyal gecikmiş kontrast tutulumu (Lake Louise ölçütleri) ve ödem görür: miyokardit.
+/me ekokardiyografide EF %48 ve hafif duvar hareket bozukluğunu not eder.
+
+## Tedavi | Doktor
+/me 3-6 ay yarışmalı sporu yasaklar, yatak istirahati önerir; EF düşükse kalp yetmezliği tedavisi (ACE inhibitörü, beta bloker) ve ağrı için ibuprofen veya kolşisin ekler.
+/me fulminan gidişte (kardiyojenik şok) mekanik destek (ECMO) hazırlar.
+
+## Taburcu ve kontrol | Doktor
+/me 1, 3 ve 6. ayda ekokardiyografi ve Holter planlar.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Başvuru | Doktor
+/do 19 yaşında sporcu, antrenmanda bayılmış; ailede ani ölüm öyküsü var.
+/me sistolik üfürümün Valsalva'da arttığını, çömelince azaldığını steteskopla dinler.
+
+## Teşhis | Kardiyolog
+/me EKG'de sol ventrikül hipertrofisi ve derin septal Q dalgaları saptar.
+/me ekokardiyografide septum kalınlığı 22 mm, LVOT gradyanı 70 mmHg ve mitral yaprakçığın sistolik öne hareketi (SAM) görür.
+/me kalp MR ile fibrozis alanlarını, 24 saatlik Holter'la VT salvolarını arar; genetik test ve aile taraması önerir.
+
+## Tedavi | Kardiyolog
+/me beta bloker (veya verapamil) başlatır, dehidrasyondan ve nitrat, diüretik, dihidropiridinlerden uzak durmasını söyler.
+/me ani ölüm risk skoruna göre (ailede ani ölüm, septum 30 mm üstü, VT, bayılma) ICD takılması kararını verir.
+
+## Septal miyektomi (Morrow) | Cerrah
+/me sternotomi ve bypassla kalbi durdurur, aortu açar, aort kapağından septumun üst kısmını dikdörtgen bir parça olarak eksize eder.
+/me aortu kapatır, klempi açar, TEE'de LVOT gradyanının düştüğünü doğrular.
+
+## Taburcu ve kontrol | Doktor
+/me yarışmalı sporu bırakması, ailenin taranması ve yılda bir izlemeyi anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Başvuru | Doktor
+/do Hasta 55 yaşında, 6 aydır nefes darlığı, bacak şişmesi ve yatamama; ekokardiyografide EF %25, sol ventrikül dilate.
+/me koroner anjiyografide tıkanıklık olmadığını, nedenin idiyopatik olduğunu not eder.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/me S3 galop, mitral yetmezlik üfürümü, boyun ven dolgunluğu ve pretibial ödem saptar.
+
+## İlaç tedavisi | Kardiyolog
+/me sakubitril/valsartan, beta bloker (karvedilol veya metoprolol süksinat), spironolakton ve SGLT2 inhibitörü ile dört ilaçlı tedaviyi 3 ay boyunca doz artırarak verir.
+/me EF 3 ay sonra hâlâ %35 altındaysa ICD, QRS 150 ms üstü sol dal bloğu varsa CRT-D önerir.
+
+## ICD takılması | Kardiyolog
+/me sol göğüs derisini hazırlar, lokal anestezi yapar, deltopektoral oluktan kesi açar.
+/me sol subklavyen veya aksiller vene tel geçirip floroskopiyle ICD elektrodunu sağ ventrikül apeksine vidalar.
+/me eşik, algılama ve empedansı ölçer, defibrilasyon eşiğini test etmeden kabul eder.
+/me elektrodu cihaza bağlayıp cebe yerleştirir, katman katman dikip steril pansumanla kapatır.
+
+## Taburcu ve kontrol | Doktor
+/me kolunu 6 hafta omuz üstüne kaldırmamasını, cihaz kartını taşımasını, şok olursa 112'yi aramasını anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 32, tansiyon 78/44, SpO2 %93; hasta bayılıp düşmüş, başını çarpmış.
+/do EKG: P dalgaları QRS'ten bağımsız (AV disosiyasyon), geniş QRS, ventrikül hızı 32: tam AV blok.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+/me atropin 1 mg IV verir, yanıt yoksa transkütan pacing pedlerini ön-arka yerleştirir.
+
+## Transkütan pacing | Paramedik
+/me defibrilatörü pacing moduna alır, hızı 70/dk ayarlar, akımı yakalama sağlanana kadar artırır (80 mA civarı).
+/do Her pace artefaktını QRS izliyor mu? Femoral nabız ve tansiyon eşlik ediyor mu?
+/me hastaya sedasyon için küçük doz midazolam ve fentanil verir, dopamin 5-20 mcg/dk infüzyonu başlatır.
+
+## Neden araştırma | Doktor
+/me beta bloker, kalsiyum kanal blokeri, digoksin kullanımı, hiperkalemi ve alt duvar infarktını (geçici) araştırır; tetkiklerle olası geri döndürülebilir nedeni dışlar.
+/me nedeni geri dönmeyen kalıcı blok için kalıcı pil kararı verir.
+
+## Geçici transvenöz pil | Kardiyolog
+/me sağ internal juguler vene kılıf yerleştirir, pacing elektrodunu floroskopiyle sağ ventrikül apeksine ilerletir, 70/dk ile yakalar.
+
+## Kalıcı çift odacıklı pil | Kardiyolog
+/me sol göğüste cilt hazırlığı ve lokal anestezi yapar, deltopektoral kesiyle subklavyen/aksiller vene girer.
+/me atriyum elektrodunu sağ atriyal apendiks, ventrikül elektrodunu sağ ventrikül septumuna vidalar; eşik, algılama ve empedansı ölçer.
+/me elektrotları pil jeneratörüne bağlar, cebe yerleştirir, deriyi emilebilir dikişle kapatır, çıkış grafisinde pnömotoraks olmadığını doğrular.
+
+## Taburcu ve kontrol | Doktor
+/me cihaz kartı, manyetik alan, MR uyumu, kolunu 6 hafta kaldırmaması ve 1-3 ay cihaz kontrolünü anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 148 düzensiz, tansiyon 122/78, SpO2 %97; çarpıntı 3 saattir sürüyor.
+/do EKG: Dar QRS, düzensiz RR, P dalgası yok: AF, hızlı ventrikül cevabı.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+
+## Değerlendirme | Doktor
+/me hemodinami stabil olduğundan ilk adım hız kontrolü: metoprolol 5 mg IV (veya diltiazem 0,25 mg/kg) yavaş verir.
+/me TSH, elektrolit, kreatinin ve ekokardiyografiyle tiroid, elektrolit ve yapısal neden araştırır; CHA2DS2-VASc skoru hesaplar.
+
+## Elektrik kardiyoversiyon | Kardiyolog / Anestezi
+/me başlangıç 48 saatten uzun veya belirsizse TEE ile atriyum pıhtısı yokluğunu doğrular ve en az 3 hafta antikoagülan sonrası yapar.
+/me hastaya O2 verir, propofol veya midazolam ile kısa sedasyon sağlar, pedleri ön-arka yapıştırır.
+/me defibrilatörü SENKRON moduna alır, 120-200 jul bifazik seçer; senkron işaretlerin R dalgasında olduğunu doğrular.
+/me herkes geri çekilirken şok verir, ritmi kontrol eder, gerekirse bir sonraki şokta enerjiyi artırır.
+/do Sinüs ritmi sağlandı mı? Tansiyon, SpO2 ve bilinç nasıl?
+
+## Antikoagülan ve ablasyon | Kardiyolog
+/me skor 2 ve üstü ise DOAC (apixaban 5 mg 2x1 veya rivaroxaban 20 mg) başlatır.
+/me tekrarlayan AF'de kateter ablasyon önerir: femoral venden transseptal girip pulmoner venleri radyofrekans veya kriyobalonla izole eder.
+
+## Taburcu ve kontrol | Doktor
+/me kan sulandırıcıyı düzenli kullanması ve kanama ya da felç belirtilerinde acile başvurmasını anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 190 geniş QRS, tansiyon 84/50, SpO2 %91; ICD'li hasta bir saatte 4 kez şok yemiş.
+/do EKG: Monomorfik ventriküler taşikardi, 190/dk, hasta uyanık ama terli.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+
+## Acil müdahale | Doktor
+/me nabızlı ama hemodinami bozuk VT olduğundan sedasyon verip senkronize kardiyoversiyon uygular: 100 jul bifazik, etkisizse 150-200 jul.
+/me hasta nabızsız veya bilinçsizse defibrilatörü asenkron defibrilasyon moduna alır, pedleri yapıştırır, herkesi geri çekip 200 jul ile şok verir, hemen 2 dakika CPR'a devam eder.
+/me kararlı VT'de amiodaron 150 mg IV 10 dakikada yükler, ardından 1 mg/dk infüzyon başlatır; olmazsa lidokain 1-1,5 mg/kg verir.
+
+## Tetikleyici ve ileri tedavi | Kardiyolog
+/me iskemi, elektrolit bozukluğu (K, Mg), ilaç ve ICD yeterliliğini araştırır; K'yı 4,5-5, Mg'u 2 üstüne çıkarır.
+/me beta blokerle sempatik baskılama ve derin sedasyonla stresi azaltır; ICD programlamasını (ATP) ayarlar.
+/me dirençli VT'de kateter ablasyon yapar: elektroanatomik haritalamayla skar çevresindeki devreyi ablate eder.
+
+## Taburcu ve kontrol | Doktor
+/me ICD kontrolü, aritmi ilacı ve tetikleyicilerden kaçınmayı anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 190, tansiyon 88/50; hasta uzun QT'ye yol açan antibiyotik ve antiemetik kullanmış, hipokalemisi var.
+/do EKG: QRS ekseni dönen polimorfik VT (Torsades), öncesinde QTc 560 ms.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+
+## Tedavi | Doktor
+/me nabızsızsa defibrilatörü defibrilasyon moduna alır, pedleri yapıştırır, herkesi geri çekip 200 jul ile şok verir, hemen 2 dakika CPR'a devam eder.
+/me nabızlıysa magnezyum sülfat 2 g IV'i 5-10 dakikada verir, K'yı 4,5-5 mmol/L'ye replase eder.
+/me QT uzatan ilaçları (makrolid, florokinolon, ondansetron, haloperidol, amiodaron) keser; bradikardide izoprenalin veya hız 90-110 ile overdrive pacing ister.
+
+## Altta yatan neden | Kardiyolog
+/me doğumsal uzun QT şüphesinde aile öyküsü ve genetik test yapar, beta bloker (nadolol) başlatır, yüksek riskte ICD önerir.
+
+## Taburcu ve kontrol | Doktor
+/me QT uzatan ilaç listesini hastaya verir, elektrolit takibini anlatır.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 120, tansiyon 74/48, SpO2 %88, solunum 30; hasta soğuk ve nemli, miyokard infarktı sonrası.
+/do EKG: Sinüs taşikardi, geniş ön duvar infarktı bulguları.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/do İdrar çıkışı yok, ekstremiteler soğuk-soluk, kapiller dolum 5 sn, akciğerlerde yaygın ral, S3 var.
+
+## Teşhis | Doktor / Kardiyolog
+/me ekokardiyografide EF %15, kapak ve perikard patolojisi olmadığını görür; laktat 5,2 ve ScvO2 düşük.
+/me kardiyojenik şok tanısı için sistolik 90 altı >30 dk, düşük debi ve organ hipoperfüzyonunu birleştirir.
+
+## Destek | Doktor
+/me noradrenalin 0,05 mcg/kg/dk ile MAP 65 üstüne çıkarır, dobutamin ekler; entübe edip akciğer ödemini ventilatörde yönetir.
+/me acil anjiyo ve revaskülarizasyon planlar; destek için IABP: femoral artere 7-8F balon kateteri floroskopiyle torasik aortaya yerleştirir ve EKG tetiklemeyle 1:1 balon pompalar.
+/me yetersizse Impella (femoral arterden sol ventriküle) veya VA-ECMO: femoral ven ve artere kanül koyup bacak perfüzyon kateteriyle akımı kurar.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me laktat düşene, idrar çıkışı artana ve EF toparlanana kadar desteği sürdürür; kanama, bacak iskemisi ve enfeksiyon takibi yapar.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+@@
+## ROSC sağlandı | Paramedik
+/me kalp ritmi ve karotis nabzı geri dönünce 2 dakika sonra nabzı tekrar kontrol eder, 12 derivasyonlu EKG alır.
+/me hava yolunu entübasyonla güvenceye alır, SpO2'yi %92-98, EtCO2'yi 35-45 mmHg tutar; hiperventilasyondan kaçınır.
+/me sistolik tansiyonu 100 üstüne noradrenalin veya sıvıyla yükseltir, şekerini ölçer, hastayı kateter laboratuvarı olan merkeze taşır.
+
+## Teşhis | Doktor
+/me EKG'de ST yükselmesi varsa hemen anjiyoya gönderir, yoksa BT beyin ve göğüs, laktat, elektrolit ve ekoyla nedeni arar (5H5T).
+/me hipoksi, hipovolemi, hiper/hipokalemi, hipotermi, tansiyon pnömotoraks, tamponad, toksin, PE ve tromboz nedenlerini tek tek tarar.
+
+## Hedefli sıcaklık yönetimi | Yoğun bakım
+/me uyanmayan hastada hedef sıcaklığı 32-36 °C'de sabitler ve en az 24 saat korur, ateşi önler.
+/me soğutma pedi veya soğuk sıvıyla ısıyı düşürüp titremeyi sedasyon, magnezyum ve gerekirse paralitikle önler.
+/me MAP'i 65 üstü, glukozu 140-180, nöbeti EEG ile izleyip tedavi eder; 72 saatten önce prognoz kararı vermez.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me sedasyonu keser ve nörolojik muayene, EEG, SSEP ve MR ile prognozu çok yönlü değerlendirir; aileyi bilgilendirir.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+@@
+## Saha | Paramedik
+/do Göğüs sol parasternal bölgede 2 cm kesi, hasta soluk, boyun venleri dolgun, sesler derinden, nabız zayıf.
+/me nabız 130, tansiyon 70/40: Beck üçlüsü (hipotansiyon, boyun ven dolgunluğu, derin kalp sesleri).
+/me yarayı oklüzif pansumanla kapatır, sıvıyı kontrollü (SBP 80-90 hedef) vererek en yakın travma merkezine taşır.
+
+## Acil servis | Travma doktoru
+/me E-FAST'ta perikardiyal sıvı görür, hasta kötüleşiyor: acil servis torakotomisi kararı verir.
+/me sol anterolateral torakotomiyi 5. interkostal aralıktan açar, göğüs ayırıcıyı yerleştirir.
+/me perikardı frenik sinirin ön yanından uzunlamasına keser, pıhtıyı boşaltır, kalbi iki elle çıkarır.
+/me yarayı baş parmakla geçici kapatır, Foley sondayı balonla tıkamak için kullanabilir veya pledgetli 3-0 prolenle yatay şilte dikişle kapatır.
+/me gerekirse kalp masajını doğrudan elle yapar, inen torasik aortayı klemple, hemen ameliyathaneye alır.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2 ve non-invaziv tansiyon takar; radyal artere invaziv basınç kateteri yerleştirir.
+/me sağ internal juguler vene santral kateter, gerekirse pulmoner arter kateteri takar, beyin oksimetresini yapıştırır.
+/me preoksijenizasyon sonrası etomidat, fentanil ve roküronyum ile indüksiyon yapar, entübe edip mekanik ventilatöre bağlar.
+/me transözofageal ekokardiyografi probunu yerleştirir, idame için volatil anestezik ve fentanil infüzyonuna geçer.
+/me mesane sondasını, sıcaklık probunu ve ısıtıcı örtüyü yerleştirir, profilaktik sefazolin 2 g IV verir.
+
+## Ameliyathane | Cerrah
+/me göğsü genişletir, koroner arter yakınındaki yarada koroner hasarı yoksa dikişi tamamlar; varsa koroner onarımı veya bypass yapar.
+/me göğüs tüplerini koyar, kanama kontrolünü yapıp perikardı gevşek kapatır, sternumu veya interkostalleri onarır.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me kanama, tansiyon, ritim, ekokardiyografide septal veya kapak yaralanmasını izler.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 112, sağ kol tansiyonu 190/100, sol kol 138/80 (iki kol farkı), solunum 22.
+/do EKG: Sinüs taşikardi, yeni aort yetmezliği üfürümü.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+/me ağrı için fentanil, hedef kalp hızı 60 ve sistolik 100-120 için esmolol verir.
+
+## Teşhis | Doktor
+/me BT anjiyografide çıkan aortada intimal flep ve yalancı lümen görür: Stanford Tip A. Troponin ve kan grubu çapraz, kan hazırlığı yapar.
+/me ekoda perikardiyal sıvı ve aort yetmezliği olup olmadığına bakar; trombolitik/antikoagülan başlamaz.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2 ve non-invaziv tansiyon takar; radyal artere invaziv basınç kateteri yerleştirir.
+/me sağ internal juguler vene santral kateter, gerekirse pulmoner arter kateteri takar, beyin oksimetresini yapıştırır.
+/me preoksijenizasyon sonrası etomidat, fentanil ve roküronyum ile indüksiyon yapar, entübe edip mekanik ventilatöre bağlar.
+/me transözofageal ekokardiyografi probunu yerleştirir, idame için volatil anestezik ve fentanil infüzyonuna geçer.
+/me mesane sondasını, sıcaklık probunu ve ısıtıcı örtüyü yerleştirir, profilaktik sefazolin 2 g IV verir.
+/me serebral oksimetre ve sağ aksiller arter basıncı koyar.
+
+## Acil cerrahi | Cerrah
+/me sternotomi sonrası aksiller arter veya femoral arter kanülasyonu ile bypassa girer, hastayı 24-28 °C'ye soğutur.
+/me hipotermik dolaşım arresti sırasında antegrad serebral perfüzyon sağlayıp aortayı açar, yırtığı eksize eder.
+/me çıkan aortayı Dacron greftle değiştirir (gerekirse aort kökü ve kapak: Bentall), distal ucu felçlenmeden kaynak yapar, ısıtıp kanamayı kontrol eder.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me kanama, nörolojik muayene, böbrek ve bacak nabızlarını izler; hipertansiyonu sıkı kontrol eder.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+@@
+## Karar ve teşhis | Kardiyolog
+/do Hasta 48 yaşında, dilate kardiyomiyopati, EF %12, ağır semptomlu; tam tedaviye rağmen sık yatış yapıyor.
+/me kardiyopulmoner egzersiz testi, sağ kalp kateterizasyonu, kan grubu, HLA ve panel reaktif antikor ile nakil adaylığını değerlendirir.
+
+## LVAD ameliyatı | Cerrah
+/me sternotomi sonrası bypassa girer, sol ventrikül apeksine dikiş halkası yerleştirir ve apeksi keserek santrifüj pompanın giriş kanülünü yerleştirir.
+/me çıkan aortaya Dacron greftle çıkış kanülünü bağlar, sürücü hattını cilt altından karın duvarından dışarı çıkarır, hava boşaltır ve kalp-pompa uyumunu TEE ile ayarlar.
+
+## Kalp nakli: donör kalbin hazırlığı | Cerrah
+/me donör kalp soğuk kardiyopleji ile buz içinde steril torbada, 4 saat iskemi süresi içinde ameliyathaneye gelir; kan grubu ve çapraz uyum son kez doğrulanır.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2 ve non-invaziv tansiyon takar; radyal artere invaziv basınç kateteri yerleştirir.
+/me sağ internal juguler vene santral kateter, gerekirse pulmoner arter kateteri takar, beyin oksimetresini yapıştırır.
+/me preoksijenizasyon sonrası etomidat, fentanil ve roküronyum ile indüksiyon yapar, entübe edip mekanik ventilatöre bağlar.
+/me transözofageal ekokardiyografi probunu yerleştirir, idame için volatil anestezik ve fentanil infüzyonuna geçer.
+/me mesane sondasını, sıcaklık probunu ve ısıtıcı örtüyü yerleştirir, profilaktik sefazolin 2 g IV verir.
+
+## Nakil ameliyatı (bikaval) | Cerrah
+/me alıcıda bypassa girip hasta kalbi eksize eder, atriyal kaf bırakır ve aortu, pulmoner arteri keser.
+/me donör kalbi sırayla sol atriyum, inferior vena kava, superior vena kava, pulmoner arter ve aortu uç-uca anastomoz ederek yerleştirir.
+/me aort klempi açar, kalp sıcak kanla ısınır ve çoğunlukla kendiliğinden atar; gerekirse 10-20 jul ile defibrile eder.
+/me geçici pacing telleri ve göğüs tüplerini yerleştirir, sternumu kapatır.
+
+## Yoğun bakım | Hemşire / Doktor
+/me hastayı yoğun bakıma alır, monitör, ventilatör ve infüzyon pompalarını bağlar.
+/do Kalp hızı, tansiyon, santral venöz basınç, idrar çıkışı ve drenaj ne kadar?
+/me immünsüpresyon (takrolimus, mikofenolat, steroid), enfeksiyon profilaksisi ve rejeksiyon için endomiyokardiyal biyopsi takvimini başlatır.
+/me ağrı, sedasyon ve laktat takibini yapar, 4 saatte bir EKG ve troponin kontrolü ister.
+@@
+## Başvuru | Doktor
+/do Hasta 29 yaşında, eforla nefes darlığı ve çarpıntı; üflemeli pulmoner odak sistolik üfürüm ve S2'de sabit çiftleşme.
+/me EKG'de sağ dal bloku ve sağ aks sapmasını görür.
+
+## Teşhis | Kardiyolog
+/me TTE ve TEE'de sekundum tipi 18 mm ASD, soldan sağa şant, sağ ventrikül genişliği görür; Qp/Qs 2,1.
+/me sağ kalp kateterizasyonuyla pulmoner basıncı ve direncini ölçer.
+
+## Perkütan ASD kapatma | Kardiyolog
+/me genel anestezi ve TEE rehberliğinde sağ femoral vene girer, balonla defekt boyunu ölçer.
+/me kapama cihazını (Amplatzer) iletim kılıfıyla sol atriyuma ilerletir, sol diski açar, geri çekip septuma oturtur, sağ diski açar.
+/me ekoda yeterli oturma ve rezidüel şant olmamasını doğrulur, cihazı bırakır.
+
+## Taburcu ve kontrol | Doktor
+/me 6 ay aspirin ve diş girişiminde profilaksi, bir ay sonra eko kontrolü önerir.
+/me hastaya ağrı, nefes darlığı, bayılma, çarpıntı veya bacak şişmesinde hemen acile gelmesini söyler.
+/me 1 hafta ve 1 ay sonra kardiyoloji kontrolü planlar, kalp rehabilitasyonuna yönlendirir.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Hasta nerede, yanında kim var?
+/me nitril eldivenlerini takar, monitör, jump bag ve oksijen tüpüyle hastaya diz çöker, kendini tanıtır.
+/do Bilinci açık mı? Soruları yanıtlıyor mu? Göğüs ağrısı, nefes darlığı veya çarpıntı var mı?
+/me karotis ve radyal nabzı sayar, solunumu, cilt rengini ve terlemeyi değerlendirir.
+/me pulse oksimetreyi takar, tansiyon manşonunu sarar, 12 derivasyonlu EKG elektrotlarını yapıştırır.
+/do Nabız 90, tansiyon 130/80, SpO2 %97, ateş 36,8; göğüs ortasında yanma tarzı ağrı var.
+/do EKG: Sinüs ritmi, ST yükselmesi yok, T dalgaları normal.
+/me alerji, kullandığı ilaç (kan sulandırıcı dahil), bilinen kalp hastalığı ve ağrının başlangıç saatini sorar.
+
+## Muayene | Doktor
+/me hastayı alıp monitöre bağlar, damar yolu ve kan alma setini hazırlatır.
+/me steteskopla kalp odaklarını dinler: mitral, triküspit, aort ve pulmoner odaklarda S1, S2, ek ses ve üfürüm arar.
+/me boyun venlerine, alt ekstremitede ödeme, her iki koldaki tansiyon ve nabız farkına bakar.
+/me akciğerleri alt loblardan başlayarak dinler, ral ve ronküs arar.
+/do Göğüs duvarına bastırılınca ağrı artıyor mu? Yemeklerden sonra mı? Derin nefes veya yatınca artıyor mu?
+
+## Tetkikler | Doktor
+/me troponin (0. ve 1-3. saat), CK-MB, hemogram, kreatinin, elektrolit, magnezyum, glukoz, INR/aPTT, lipit paneli ve kan gazı ister.
+/me göğüs grafisi, portatif ekokardiyografi (duvar hareketi, EF, kapak ve perikard sıvısı) ve monitörde sürekli ritim takibi ister.
+/me HEART skoruyla (öykü, EKG, yaş, risk, troponin) riski belirler; 0 ve 1-3. saat yüksek duyarlı troponin protokolünü izler.
+
+## Ayırıcı tanı | Doktor
+/me kalp: baskı tipi ağrı, efora bağlı, sola yayılan, soğuk terleme; EKG ve troponin ile ayırır.
+/me akciğer embolisi: ani nefes darlığı, plörezi, bacak şişliği; Wells skoru, D-dimer, BT anjiyografi ile ayırır.
+/me aort diseksiyonu: yırtılır tarzda sırta yayılan ağrı, iki kol tansiyon farkı, mediasten genişlemesi; BT anjiyografi ile ayırır.
+/me pnömotoraks: ani plöretik ağrı, tek taraflı azalmış solunum sesi; göğüs grafisi veya ekoyla ayırır.
+/me perikardit: yaygın ST yükselmesi, öne eğilince azalma; ekoda sıvıya bakar.
+/me reflü/özofagus: yemekle ilişkili yanma, antiasitle geçme; mide spazmı ve kostokondrit: palpasyonla ağrı.
+
+## Sonuç | Doktor
+/me troponin iki ölçümde normal, HEART skoru 2, EKG normal: düşük riskli, kalp dışı ağrı olarak değerlendirir.
+/me PPI ve poliklinik kontrolü verir, ağrı eforla veya baskı tipinde olursa hemen başvurmasını anlatır.
