@@ -1,0 +1,665 @@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 58, tansiyon 168/92, SpO2 %96, solunum 12; başına sopayla darbe sonrası kısa süre bayılıp uyanmış, şimdi uyuşuk.
+/do GKS 13, sağ pupil 5 mm ve ışığa yavaş yanıt, sol kolda güçsüzlük; sağ şakakta şişlik.
+
+## Kafa ve yüz muayenesi | Doktor
+/me kafa derisini eldivenli elle parmak uçlarıyla tarar: çökme, kemik basamağı, açık yara ve hematom arar.
+/me gözlerin çevresinde morarma (rakun gözü), kulak arkasında morarma (Battle işareti), burun ve kulaktan sıvı veya kan gelip gelmediğine bakar.
+/me pupilleri, göz hareketlerini, yüz simetrisini, işitmeyi ve kranyal sinirleri değerlendirir; boyun hassasiyetini kontrol eder.
+/me GKS ve nörolojik muayeneyi kaydeder; Cushing üçlüsünü (yüksek tansiyon, bradikardi, düzensiz solunum) izler.
+/me sağ temporal bölgede 6 cm hematom ve kemik hassasiyeti bulur; sağ pupilin genişlemesi ve karşı kol güçsüzlüğü ile herniasyon riskini kaydeder.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/do BT: sağ temporoparietal lineer kırık, altında 40 mL mercek şekilli (bikonveks) epidural hematom, orta hat kayması 8 mm.
+/me kırığın orta meningeal arter yolunu kestiğini, hematomun hızlı büyüyebildiğini belirtir.
+
+## Beyin basıncı ve destek | Doktor / Yoğun bakım
+/me başı 30 derece yükseltir, boyun tasmasının sıkı olmamasına dikkat eder, SpO2'yi %94 üstünde, sistolik tansiyonu 110 üstünde tutar.
+/me GKS 8 ve altında ise entübe eder; hiperventilasyonu sadece herniasyon belirtisinde (geniş pupil, GKS düşüşü) kısa süreli kullanır.
+/me basınç arttığında %3 hipertonik salin veya mannitol 0,5-1 g/kg verir; nöbet profilaksisi için levetirasetam 20 mg/kg IV başlatır.
+/me 3 saat içinde ise traneksamik asit 1 g IV verir, ateş ve düşük sodyumdan kaçınır, kan şekeri ve elektrolitleri izler.
+/me nöroşirürjiyi acil çağırır, ameliyat için vakit kaybetmeden hazırlık yapar.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2, EtCO2 ve invaziv arter basıncı takar, santral kateter yerleştirir.
+/me hızlı seri indüksiyonla (propofol veya etomidat + roküronyum) entübe eder, ventilatörü EtCO2 35 hedefiyle ayarlar.
+/me başı üç pinli Mayfield başlıkla sabitler, mesane sondası ve ısıtıcı örtü yerleştirir, sefazolin 2 g IV verir.
+
+## Kraniyotomi ve hematom boşaltma | Nöroşirürji
+/me kafa derisini traşlar, povidon-iyotla boyar, at nalı şekilli kesiyi temporal bölgeden açar ve deri-kas flebini kaldırır.
+/me kafatasına 4-5 matkap deliği (burr hole) açar, kranyotomla delikleri birleştirip kemik flebini kaldırır.
+/me pıhtıyı aspiratör ve irrigasyonla boşaltır, kanayan orta meningeal arteri bipolar koagülasyonla durdurur, gerekirse foramen spinosum'da kemik mumuyla tıkar.
+/me dura asma dikişleriyle durayı kemik kenarına asar, kanama kalmadığını görüp durayı kontrol eder.
+/me kemik flebini mini plak ve vidalarla yerleştirir, subgaleal dren koyar, galea ve cildi katman katman kapatır.
+
+## Yoğun bakım | Nöroşirürji / Hemşire
+/me hastayı yoğun bakıma alır, bilinç, pupil ve motor muayeneyi saatlik tekrarlar, başı 30 derece yüksek tutar.
+/me kontrol BT'yi 6-24 saatte çeker, nöbet, ateş, elektrolit ve sıvı dengesini izler, DVT profilaksisini kanama stabil olunca başlatır.
+/me pupil asimetrisi, kontrol BT'de yeni pıhtı ve nöbet takibi yapar, drenajı 24-48 saatte çıkarır.
+
+## Taburcu ve kontrol | Doktor
+/me 6 hafta ağır spor ve kafa darbesinden kaçınmasını, kontrol BT ve nöroşirürji poliklinik muayenesini anlatır.
+/me hastaya nöbet, kusma, bilinç bulanıklığı, uyuşma veya şiddetli baş ağrısında hemen acile gelmesini anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 84, tansiyon 128/78, SpO2 %98; alın bölgesine demir çubukla vurulmuş, bilinç açık, baş ağrısı var.
+/do GKS 15, alında 3 cm hematom ve avuç içi ile hissedilen çukurluk.
+
+## Kafa ve yüz muayenesi | Doktor
+/me kafa derisini eldivenli elle parmak uçlarıyla tarar: çökme, kemik basamağı, açık yara ve hematom arar.
+/me gözlerin çevresinde morarma (rakun gözü), kulak arkasında morarma (Battle işareti), burun ve kulaktan sıvı veya kan gelip gelmediğine bakar.
+/me pupilleri, göz hareketlerini, yüz simetrisini, işitmeyi ve kranyal sinirleri değerlendirir; boyun hassasiyetini kontrol eder.
+/me GKS ve nörolojik muayeneyi kaydeder; Cushing üçlüsünü (yüksek tansiyon, bradikardi, düzensiz solunum) izler.
+/me parmağıyla kemiğin içeri çöktüğünü ve bir basamak oluşturduğunu hisseder, cilt bütün.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/do BT: sol frontal kemikte 8 mm içe çökme, kemik parçası dura üstüne 1 tabaka derinlikte; altta küçük kontüzyon, hematom yok.
+/me çökmenin kemik kalınlığından fazla olması veya sinüs/dura/kontüzyon varlığında cerrahi ihtiyaç doğduğunu belirtir.
+
+## Cerrahi karar | Nöroşirürji
+/me çökme 1 cm veya kemik kalınlığından fazla, kozmetik bozulma ve kontüzyon olduğu için elevasyon ameliyatı planlar.
+/me nöbet profilaksisi için levetirasetam, enfeksiyon önlemi için sefazolin verir.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2, EtCO2 ve invaziv arter basıncı takar, santral kateter yerleştirir.
+/me hızlı seri indüksiyonla (propofol veya etomidat + roküronyum) entübe eder, ventilatörü EtCO2 35 hedefiyle ayarlar.
+/me başı üç pinli Mayfield başlıkla sabitler, mesane sondası ve ısıtıcı örtü yerleştirir, sefazolin 2 g IV verir.
+
+## Elevasyon ve kranyoplasti | Nöroşirürji
+/me çökmenin üstündeki cilt kesisini yapar, kemiğin kenarında burr hole açar.
+/me kemik parçasını dura yüzeyinden dikkatle kaldırır, dura yırtığı varsa 4-0 ipek veya sentetik yama ile onarır.
+/me kemiği orijinal yerine mini plak ile sabitler, kemik küçük parçalıysa titanyum mesh ile kapatır.
+/me kontrol ışığında kanama olmadığını görüp subgaleal dren koyar, deriyi dikiş veya klips ile kapatır.
+
+## Yoğun bakım | Nöroşirürji / Hemşire
+/me hastayı yoğun bakıma alır, bilinç, pupil ve motor muayeneyi saatlik tekrarlar, başı 30 derece yüksek tutar.
+/me kontrol BT'yi 6-24 saatte çeker, nöbet, ateş, elektrolit ve sıvı dengesini izler, DVT profilaksisini kanama stabil olunca başlatır.
+
+## Taburcu ve kontrol | Doktor
+/me 3 ay sonra nöroloji ve BT kontrolü, nöbet olursa antiepileptik tedaviyi anlatır.
+/me hastaya nöbet, kusma, bilinç bulanıklığı, uyuşma veya şiddetli baş ağrısında hemen acile gelmesini anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 112, tansiyon 108/64, SpO2 %95; balta darbesi, başından kan ve beyin dokusu görünen yara.
+/do GKS 11, sol pupil yavaş, saç içinde 5 cm yara ve kemik parçaları.
+/me yarayı basmadan steril, ıslak gazlı bezle halka şeklinde sararak kemiğe veya beyne bası yapmadan örter, kanamayı çevreden kontrol eder.
+
+## Kafa ve yüz muayenesi | Doktor
+/me kafa derisini eldivenli elle parmak uçlarıyla tarar: çökme, kemik basamağı, açık yara ve hematom arar.
+/me gözlerin çevresinde morarma (rakun gözü), kulak arkasında morarma (Battle işareti), burun ve kulaktan sıvı veya kan gelip gelmediğine bakar.
+/me pupilleri, göz hareketlerini, yüz simetrisini, işitmeyi ve kranyal sinirleri değerlendirir; boyun hassasiyetini kontrol eder.
+/me GKS ve nörolojik muayeneyi kaydeder; Cushing üçlüsünü (yüksek tansiyon, bradikardi, düzensiz solunum) izler.
+/me yarada kemik parçası, beyin dokusu ve BOS sızıntısı olup olmadığını inceler, yabancı cismi çıkarmaz.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/do BT: sol parietal çökme kırığı, kemik parçaları parankim içinde, kontüzyon ve hava (pnömosefali) var.
+
+## Beyin basıncı ve destek | Doktor / Yoğun bakım
+/me başı 30 derece yükseltir, boyun tasmasının sıkı olmamasına dikkat eder, SpO2'yi %94 üstünde, sistolik tansiyonu 110 üstünde tutar.
+/me GKS 8 ve altında ise entübe eder; hiperventilasyonu sadece herniasyon belirtisinde (geniş pupil, GKS düşüşü) kısa süreli kullanır.
+/me basınç arttığında %3 hipertonik salin veya mannitol 0,5-1 g/kg verir; nöbet profilaksisi için levetirasetam 20 mg/kg IV başlatır.
+/me 3 saat içinde ise traneksamik asit 1 g IV verir, ateş ve düşük sodyumdan kaçınır, kan şekeri ve elektrolitleri izler.
+/me seftriakson + metronidazol (veya sefazolin + metronidazol) başlatır, tetanos aşısı ve tetanos immünoglobulini verir.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2, EtCO2 ve invaziv arter basıncı takar, santral kateter yerleştirir.
+/me hızlı seri indüksiyonla (propofol veya etomidat + roküronyum) entübe eder, ventilatörü EtCO2 35 hedefiyle ayarlar.
+/me başı üç pinli Mayfield başlıkla sabitler, mesane sondası ve ısıtıcı örtü yerleştirir, sefazolin 2 g IV verir.
+
+## Debridman ve rekonstrüksiyon | Nöroşirürji
+/me yaranın etrafını geniş traşlar, bol serum fizyolojikle irrige eder, saç ve kirli dokuyu çıkarır.
+/me kranyotomiyi sağlam kemik kenarlarına doğru genişletir, gömülü kemik parçalarını ve nekrotik beyni nazikçe aspire eder.
+/me kanamayı bipolar ile durdurur, yırtık durayı perikranyum veya yapay yama ile sızdırmaz kapatır.
+/me kemik parçaları temizse yerleştirir; kontamineyse ya da eksikse 3-6 ay sonra titanyum veya PMMA kranyoplasti planlar.
+/me dren koyup cildi gerginsiz kapatır; gerekirse plastik cerrahiye flep için danıştırır.
+
+## Yoğun bakım | Nöroşirürji / Hemşire
+/me hastayı yoğun bakıma alır, bilinç, pupil ve motor muayeneyi saatlik tekrarlar, başı 30 derece yüksek tutar.
+/me kontrol BT'yi 6-24 saatte çeker, nöbet, ateş, elektrolit ve sıvı dengesini izler, DVT profilaksisini kanama stabil olunca başlatır.
+/me 2 hafta IV antibiyotik, menenjit belirtisi (ateş, ense sertliği), nöbet ve apse takibi yapar.
+
+## Taburcu ve kontrol | Doktor
+/me 3-6 ay sonra kranyoplasti ameliyatı, BT ve nörolojik kontrolü anlatır.
+/me hastaya nöbet, kusma, bilinç bulanıklığı, uyuşma veya şiddetli baş ağrısında hemen acile gelmesini anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 72, tansiyon 134/80, SpO2 %97; araç içi kaza sonrası burun ve kulaktan sulu kanlı akıntı.
+/do GKS 14, iki gözün çevresinde morarma, sağ kulak arkasında morarma.
+/me burun ve kulağa TIKAÇ KOYMAZ, hava yoluna tüp, nazal airway veya burun yoluyla sonda sokmaz; akıntıyı steril gazla emdirip yatırır.
+
+## Kafa ve yüz muayenesi | Doktor
+/me kafa derisini eldivenli elle parmak uçlarıyla tarar: çökme, kemik basamağı, açık yara ve hematom arar.
+/me gözlerin çevresinde morarma (rakun gözü), kulak arkasında morarma (Battle işareti), burun ve kulaktan sıvı veya kan gelip gelmediğine bakar.
+/me pupilleri, göz hareketlerini, yüz simetrisini, işitmeyi ve kranyal sinirleri değerlendirir; boyun hassasiyetini kontrol eder.
+/me GKS ve nörolojik muayeneyi kaydeder; Cushing üçlüsünü (yüksek tansiyon, bradikardi, düzensiz solunum) izler.
+/do Kulaktan ve burundan gelen sıvıda halo (çevresi açık renkli) işareti var mı?
+/me kulak zarını otoskopla bakarak hemotimpanum arar, işitme ve yüz kaslarını kontrol eder.
+/me koku alma, görme alanı ve göz hareketlerini test eder.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/do İnce kesit BT: kafa tabanında oksipital kondil, petröz temporal kemik veya sfenoid sinüs duvarında kırık, sinüste hava-sıvı seviyesi, pnömosefali (kafa içi hava).
+/me BOS kaçağını doğrulamak için sıvıdan beta-2 transferrin veya beta-trace protein ister.
+
+## Tedavi | Nöroşirürji / KBB
+/me başı 30 derece yükseltir, burun karıştırmamasını, sümkürmemesini söyler; orogastrik (ağızdan) sonda kullanır, nazogastrik sonda yasaktır.
+/me profilaktik antibiyotik tartışmalıdır; menenjit riski varsa seftriakson kullanır, BOS kaçağı 7 günde kesilmezse lomber drenaj açar.
+/me kaçak sürerse endoskopik transnazal dural onarımı planlar: sfenoid sinüsten girip defekti fasya ve mukoza flebiyle kapatır.
+
+## Yoğun bakım | Nöroşirürji / Hemşire
+/me hastayı yoğun bakıma alır, bilinç, pupil ve motor muayeneyi saatlik tekrarlar, başı 30 derece yüksek tutar.
+/me kontrol BT'yi 6-24 saatte çeker, nöbet, ateş, elektrolit ve sıvı dengesini izler, DVT profilaksisini kanama stabil olunca başlatır.
+/me menenjit belirtileri (ateş, ense sertliği), pnömosefali ve baş ağrısı takibi yapar.
+
+## Taburcu ve kontrol | Doktor
+/me burun sümkürme, ağır kaldırma ve uçak yolculuğundan 4-6 hafta kaçınmasını anlatır.
+/me hastaya nöbet, kusma, bilinç bulanıklığı, uyuşma veya şiddetli baş ağrısında hemen acile gelmesini anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 78, tansiyon 126/76; tekme darbesi sonrası kulaktan kan, işitme azalmış.
+/do GKS 15, sağ kulakta kanama, yüzün sağ yarısında düşüklük.
+
+## Kafa ve yüz muayenesi | Doktor
+/me kafa derisini eldivenli elle parmak uçlarıyla tarar: çökme, kemik basamağı, açık yara ve hematom arar.
+/me gözlerin çevresinde morarma (rakun gözü), kulak arkasında morarma (Battle işareti), burun ve kulaktan sıvı veya kan gelip gelmediğine bakar.
+/me pupilleri, göz hareketlerini, yüz simetrisini, işitmeyi ve kranyal sinirleri değerlendirir; boyun hassasiyetini kontrol eder.
+/me GKS ve nörolojik muayeneyi kaydeder; Cushing üçlüsünü (yüksek tansiyon, bradikardi, düzensiz solunum) izler.
+/me kulak yolunu steril gazla temizler, timpan membranda yırtık ve arkasında kan (hemotimpanum) saptar.
+/me alın kırıştırma, göz kapama ve gülme testiyle sağ periferik yüz felcini House-Brackmann ile derecelendirir, Weber testinde sağda lateralizasyon arar.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/do İnce kesit temporal BT: longitudinal kırık hattı orta kulak ve mastoidden geçiyor, kemikçik zinciri aralığı genişlemiş; fasiyal kanal yakınında.
+
+## Tedavi | KBB
+/me ilk 24 saatte odyogram ve fasiyal sinir testi (ENoG) yapar, kulağa su kaçırmamasını söyler.
+/me yüz felci gecikmişse (sonradan gelişmişse) prednizolon 1 mg/kg verir; hemen ve tam felçlı hastada ENoG ile %90 üstü dejenerasyonda sinir dekompresyonu planlar.
+/me 6-8 hafta içinde kulak zarı kendiliğinden kapanmazsa timpanoplasti, kemikçik zinciri bozuksa ossikuloplasti yapar.
+
+## Taburcu ve kontrol | Doktor
+/me yüz kasları için göz koruma (damla, geceleri bantlama) ve odyoloji takibini anlatır.
+/me hastaya nöbet, kusma, bilinç bulanıklığı, uyuşma veya şiddetli baş ağrısında hemen acile gelmesini anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Bebek 8 aylık, nabız 138, solunum 34, SpO2 %98; yataktan düşmüş, ağlıyor, kusma yok.
+/do GKS 15, sol parietalde yumuşak şişlik ve fontanel dolgun değil.
+/me bebeği boynu desteklenmiş şekilde taşır, saha muayenesinde olay hikâyesini ve yaralanmalarla uyumluluğunu sorgular.
+
+## Muayene | Doktor
+/me fontaneli (dolgunluk, pulsasyon), sütürlerde ayrılma, kafa çevresi, göz dibi kanaması ve vücutta başka morarmalar arar.
+/me ping-pong topu gibi içe göçmüş kemik çukurluğunu parmakla ele alır; yeni doğan/bebekte kemik elastik olduğu için sık görülür.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/do BT: sol parietalde 12 mm çökme (ping-pong) kırığı, dura altında hematom yok; ayrıca sagital sütür ayrılması (diastatik).
+/me tek yönlü kırıkta ışınlanmayı azaltıp mümkünse düşük doz protokol kullanır; çocuk istismarı şüphesinde iskelet taraması ve göz dibi muayenesi ister.
+
+## Karar | Nöroşirürji / Çocuk doktoru
+/me küçük ve semptomsuz çökmede gözlem, büyük veya beyin baskısı yapıyorsa elevasyon cerrahisi planlar.
+/me hastayı gözlem için yatırır, nörolojik muayeneyi 2 saatte bir tekrarlar.
+/me dura yırtığı ile ayrılmış kırıkta 'büyüyen kırık' riskine karşı 3-6 ay sonra BT/MR ile kontrol planlar; gerekirse dura onarımı ve kranyoplasti yapar.
+
+## Güvenlik | Sosyal hizmet / Doktor
+/me hikâye yaralanmaya uymuyorsa çocuk koruma ekibini ve sosyal hizmeti bilgilendirir, tıbbi kayda yaralanmaların fotoğraf ve ayrıntılarını yazar.
+
+## Taburcu ve kontrol | Doktor
+/me ebeveyne uyuşukluk, tekrarlayan kusma ve nöbet belirtilerini ve kontrol BT/MR takvimini anlatır.
+/me hastaya nöbet, kusma, bilinç bulanıklığı, uyuşma veya şiddetli baş ağrısında hemen acile gelmesini anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 64, tansiyon 92/58, SpO2 %94; yüksekten düşme, başı yere çarpmış, bacaklarda his kaybı.
+/do GKS 12, alında yarık ve şişlik, ense hassasiyeti, ayaklarını oynatamıyor.
+/me boyun tasmasını doğru ölçüyle takar, vakum sedyeye log roll ile alır, başı iki yana kum torbasıyla tespit eder.
+
+## Kafa ve yüz muayenesi | Doktor
+/me kafa derisini eldivenli elle parmak uçlarıyla tarar: çökme, kemik basamağı, açık yara ve hematom arar.
+/me gözlerin çevresinde morarma (rakun gözü), kulak arkasında morarma (Battle işareti), burun ve kulaktan sıvı veya kan gelip gelmediğine bakar.
+/me pupilleri, göz hareketlerini, yüz simetrisini, işitmeyi ve kranyal sinirleri değerlendirir; boyun hassasiyetini kontrol eder.
+/me GKS ve nörolojik muayeneyi kaydeder; Cushing üçlüsünü (yüksek tansiyon, bradikardi, düzensiz solunum) izler.
+/me boyunda basamak, hassasiyet ve motor-his seviyesini belirler; priapizm ve rektal tonus kaybını kaydeder.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/me kafa, servikal omurga (oksiput-T1), göğüs ve karın BT'sini birlikte çektirir.
+/do BT: frontal lineer kırık + küçük subaraknoid kanama; C5-C6 füzyon bozukluğu ve burst kırık, kanal daralması.
+
+## Beyin basıncı ve destek | Doktor / Yoğun bakım
+/me başı 30 derece yükseltir, boyun tasmasının sıkı olmamasına dikkat eder, SpO2'yi %94 üstünde, sistolik tansiyonu 110 üstünde tutar.
+/me GKS 8 ve altında ise entübe eder; hiperventilasyonu sadece herniasyon belirtisinde (geniş pupil, GKS düşüşü) kısa süreli kullanır.
+/me basınç arttığında %3 hipertonik salin veya mannitol 0,5-1 g/kg verir; nöbet profilaksisi için levetirasetam 20 mg/kg IV başlatır.
+/me 3 saat içinde ise traneksamik asit 1 g IV verir, ateş ve düşük sodyumdan kaçınır, kan şekeri ve elektrolitleri izler.
+/me nörojenik şokta tansiyonu MAP 85-90 mmHg hedefiyle noradrenalin ve sıvıyla destekler; metilprednizolon önermez.
+
+## Omurga ve kafa cerrahisi | Nöroşirürji / Ortopedi
+/me servikal traksiyon için Gardner-Wells tonglarını lokal anestezi ile kafa derisine yerleştirir, 2,5 kg ile başlayıp kademeli ağırlık ekler.
+/me kafa kanaması stabil olunca C5-C6 anterior servikal diskektomi, korpektomi, kafes ve plak ile füzyon yapar.
+/me hastayı entübe halde yoğun bakıma alır, trakeostomi ihtiyacını değerlendirir.
+
+## Yoğun bakım | Nöroşirürji / Hemşire
+/me hastayı yoğun bakıma alır, bilinç, pupil ve motor muayeneyi saatlik tekrarlar, başı 30 derece yüksek tutar.
+/me kontrol BT'yi 6-24 saatte çeker, nöbet, ateş, elektrolit ve sıvı dengesini izler, DVT profilaksisini kanama stabil olunca başlatır.
+/me omurilik hasarında DVT profilaksisi, mesane sondası, basınç yarası önleme ve bağırsak programı başlatır.
+
+## Taburcu ve kontrol | Doktor
+/me rehabilitasyon, servikal korse ve takip MR'larını anlatır.
+/me hastaya nöbet, kusma, bilinç bulanıklığı, uyuşma veya şiddetli baş ağrısında hemen acile gelmesini anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 124, tansiyon 96/60, SpO2 %88, solunum 30; motosiklet kazası, kask yok, göğsü sol tarafta çökük.
+/do GKS 10, sol solunum sesi azalmış, boyun venleri dolgun, kafada sol temporal yarık.
+/me oksijen verir, kafayı koruyarak hava yolunu açar; sol göğse 3 taraflı pansuman uygular.
+
+## Acil servis | Travma doktoru
+/me hava yolunu entübasyon ve in-line boyun stabilizasyonuyla güvenceye alır, SpO2 düşmeye devam edince sol 5. interkostal aralıktan göğüs tüpü açar.
+/do Tüpten 900 mL kan geldi, tansiyon düşüyor; masif hemotoraks için kan hazırlatır, gerekirse torakotomiyi düşünür.
+/me E-FAST'ta karında sıvı görmez, pelvis ve boyun grafisini çeker.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/do Kafa BT: sol temporal lineer kırık ve 8 mm epidural hematom; göğüs BT: sol 4-8. kaburgalarda segmental kırık, akciğer kontüzyonu.
+
+## Beyin basıncı ve destek | Doktor / Yoğun bakım
+/me başı 30 derece yükseltir, boyun tasmasının sıkı olmamasına dikkat eder, SpO2'yi %94 üstünde, sistolik tansiyonu 110 üstünde tutar.
+/me GKS 8 ve altında ise entübe eder; hiperventilasyonu sadece herniasyon belirtisinde (geniş pupil, GKS düşüşü) kısa süreli kullanır.
+/me basınç arttığında %3 hipertonik salin veya mannitol 0,5-1 g/kg verir; nöbet profilaksisi için levetirasetam 20 mg/kg IV başlatır.
+/me 3 saat içinde ise traneksamik asit 1 g IV verir, ateş ve düşük sodyumdan kaçınır, kan şekeri ve elektrolitleri izler.
+/me nöroşirürji ve göğüs cerrahisi için öncelik sıralamasını yapar: hayatı en çok tehdit eden önce, hemotoraks kontrolü ve kafa ameliyatı eş zamanlı.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2, EtCO2 ve invaziv arter basıncı takar, santral kateter yerleştirir.
+/me hızlı seri indüksiyonla (propofol veya etomidat + roküronyum) entübe eder, ventilatörü EtCO2 35 hedefiyle ayarlar.
+/me başı üç pinli Mayfield başlıkla sabitler, mesane sondası ve ısıtıcı örtü yerleştirir, sefazolin 2 g IV verir.
+/me tek lümenli tüp ile devam eder, göğüs tüpü hattını kontrol eder.
+
+## Kombine ameliyat | Nöroşirürji / Göğüs cerrahisi
+/me nöroşirürji kraniyotomiyle epidural hematomu boşaltırken, göğüs cerrahisi gerekirse torakotomiyle kanama odağını dikip kaburga fiksasyonu planlar.
+/me kaburga fiksasyonunu (SSRF) hastanın stabilizasyonundan sonra, 24-48 saatte yapar.
+
+## Yoğun bakım | Nöroşirürji / Hemşire
+/me hastayı yoğun bakıma alır, bilinç, pupil ve motor muayeneyi saatlik tekrarlar, başı 30 derece yüksek tutar.
+/me kontrol BT'yi 6-24 saatte çeker, nöbet, ateş, elektrolit ve sıvı dengesini izler, DVT profilaksisini kanama stabil olunca başlatır.
+/me torasik epidural veya serratus bloğu ile ağrıyı azaltır, ventilatör ayrılmasını planlar.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 126, tansiyon 94/58, SpO2 %95; yüksekten düşme, bacağı çarpık, kafadan kanama.
+/do GKS 12, sağ uyluk şişmiş ve kısalmış, sağ pupil 4 mm, sol 3 mm.
+/me sağ bacağa traksiyon atel uygular, iki geniş IV açar ve sıvıyı hipotansif resüsitasyon hedefiyle (SBP 100+, kafada) verir.
+
+## Değerlendirme | Travma doktoru
+/me kan kaybı ve beyin yaralanmasını aynı anda yönetir: kafada sistolik tansiyon 110 üstü, hipotansiyondan kaçınır.
+/me BT sonucu: sağ frontal lineer kırık, küçük kontüzyon, uyluk şaft çok parçalı kırık, pelvis stabil.
+
+## Beyin basıncı ve destek | Doktor / Yoğun bakım
+/me başı 30 derece yükseltir, boyun tasmasının sıkı olmamasına dikkat eder, SpO2'yi %94 üstünde, sistolik tansiyonu 110 üstünde tutar.
+/me GKS 8 ve altında ise entübe eder; hiperventilasyonu sadece herniasyon belirtisinde (geniş pupil, GKS düşüşü) kısa süreli kullanır.
+/me basınç arttığında %3 hipertonik salin veya mannitol 0,5-1 g/kg verir; nöbet profilaksisi için levetirasetam 20 mg/kg IV başlatır.
+/me 3 saat içinde ise traneksamik asit 1 g IV verir, ateş ve düşük sodyumdan kaçınır, kan şekeri ve elektrolitleri izler.
+
+## Hasar kontrolü ortopedisi | Ortopedi
+/me hastayı hâlâ kritikse, kesin tespit yerine bacağa eksternal fiksatör uygular: femurun proksimal ve distaline Schanz vidaları yerleştirir, bar ile bağlar.
+/me kafa durumu stabilleşip fizyolojik değerleri (laktat <2,5, pH, ısı) düzelince 2-5 gün içinde intramedüller çivi ile kesin tespite geçer.
+
+## Yoğun bakım | Nöroşirürji / Hemşire
+/me hastayı yoğun bakıma alır, bilinç, pupil ve motor muayeneyi saatlik tekrarlar, başı 30 derece yüksek tutar.
+/me kontrol BT'yi 6-24 saatte çeker, nöbet, ateş, elektrolit ve sıvı dengesini izler, DVT profilaksisini kanama stabil olunca başlatır.
+/me yağ embolisi, kompartman sendromu ve kafa içi basınç değişikliğini birlikte izler.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 108, tansiyon 112/70, SpO2 %93; araç kazası, yüz hasarlı, ağızdan kan geliyor.
+/do GKS 13, yüzde şişlik, üst çene hareketli, diş dizilimi bozuk.
+/me ağızdaki kanı aspire eder, hava yolunu tehlikeye sokmamak için hastayı yan yatırır veya entübasyona hazırlanır; burundan tüp sokmaz.
+
+## Kafa ve yüz muayenesi | Doktor
+/me kafa derisini eldivenli elle parmak uçlarıyla tarar: çökme, kemik basamağı, açık yara ve hematom arar.
+/me gözlerin çevresinde morarma (rakun gözü), kulak arkasında morarma (Battle işareti), burun ve kulaktan sıvı veya kan gelip gelmediğine bakar.
+/me pupilleri, göz hareketlerini, yüz simetrisini, işitmeyi ve kranyal sinirleri değerlendirir; boyun hassasiyetini kontrol eder.
+/me GKS ve nörolojik muayeneyi kaydeder; Cushing üçlüsünü (yüksek tansiyon, bradikardi, düzensiz solunum) izler.
+/me orta yüzü iki elle tutup hareketlilik arar (Le Fort), diş kapanışını, göz hareketlerini (çift görme) ve infraorbital sinir hissini test eder.
+
+## Görüntüleme | Radyoloji / Doktor
+/me hastayı boyun sabit halde BT'ye alır, kemik pencereli kafa BT, beyin pencereli BT ve servikal BT ister.
+/me kemik penceresinde kırık hattını, çökme derinliğini ve sinüs veya mastoid havalanmasını, beyin penceresinde epidural-subdural kanamayı, kontüzyonu ve orta hat kaymasını değerlendirir.
+/do Yüz ve kafa BT: Le Fort II kırık hattı, sağ zigoma kırığı, orbita tabanı kırığı ve frontal sinüs ön duvar çökmesi + kafa tabanı kırığı.
+
+## Beyin basıncı ve destek | Doktor / Yoğun bakım
+/me başı 30 derece yükseltir, boyun tasmasının sıkı olmamasına dikkat eder, SpO2'yi %94 üstünde, sistolik tansiyonu 110 üstünde tutar.
+/me GKS 8 ve altında ise entübe eder; hiperventilasyonu sadece herniasyon belirtisinde (geniş pupil, GKS düşüşü) kısa süreli kullanır.
+/me basınç arttığında %3 hipertonik salin veya mannitol 0,5-1 g/kg verir; nöbet profilaksisi için levetirasetam 20 mg/kg IV başlatır.
+/me 3 saat içinde ise traneksamik asit 1 g IV verir, ateş ve düşük sodyumdan kaçınır, kan şekeri ve elektrolitleri izler.
+/me hava yolu kritik olduğu için cerrahi krikotirotomi veya trakeostomi hazır bulundurur.
+
+## Ameliyathane ve anestezi | Anestezi
+/me hastayı ameliyat masasına alır, EKG, SpO2, EtCO2 ve invaziv arter basıncı takar, santral kateter yerleştirir.
+/me hızlı seri indüksiyonla (propofol veya etomidat + roküronyum) entübe eder, ventilatörü EtCO2 35 hedefiyle ayarlar.
+/me başı üç pinli Mayfield başlıkla sabitler, mesane sondası ve ısıtıcı örtü yerleştirir, sefazolin 2 g IV verir.
+
+## Yüz cerrahisi | Plastik / Çene cerrahisi
+/me çenelerin birbirine kapanışını (oklüzyon) arch bar veya intermaksiller fiksasyon (IMF) ile geçici tespit eder.
+/me kesileri vestibüler, subsiliyer ve koronal yaklaşımlarla açar, kırık kenarları titanyum mini plak ve vidalarla sabitler.
+/me orbita tabanını mesh ile onarır, frontal sinüs duvarını yerine koyup plakla sabitler, frontal sinüsü BOS kaçağı ve mukosel riskine karşı kranyalize eder veya obliterasyon yapar.
+/me şişlik inince (7-10 gün içinde) kesin tespit ameliyatını planlar; o zamana kadar yumuşak diyet ve ağız bakımı verir.
+
+## Taburcu ve kontrol | Doktor
+/me sıvı/pürüzsüz diyet, ağız bakımı ve antibiyotikli gargarayı anlatır.
+/me hastaya nöbet, kusma, bilinç bulanıklığı, uyuşma veya şiddetli baş ağrısında hemen acile gelmesini anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 132, tansiyon 88/52, SpO2 %92, solunum 28; otobüs devrilme kazası, sıkışma, 3 hasta.
+/do GKS 9, kafada yarık, sırtta basamak, sol uyluk deformite, her iki bacakta his azalması.
+/me boyun tasmasını, vakum sedyeyi, pelvik bağı ve uyluk atelini sırayla uygular; iki geniş IV, kan ve TXA başlatır.
+
+## Travma ekibi | Travma doktoru
+/me ATLS'ye göre A-B-C-D-E yapar; masif kanama kontrolü, E-FAST, pelvis grafisi ve 'tek geçişte' tüm vücut BT'sine gönderir.
+/do BT: sağ temporal lineer kırık ve kontüzyon, T12 burst kırık ve kanal daralması, sol femur şaft kırığı, pelvik halka stabil.
+
+## Beyin basıncı ve destek | Doktor / Yoğun bakım
+/me başı 30 derece yükseltir, boyun tasmasının sıkı olmamasına dikkat eder, SpO2'yi %94 üstünde, sistolik tansiyonu 110 üstünde tutar.
+/me GKS 8 ve altında ise entübe eder; hiperventilasyonu sadece herniasyon belirtisinde (geniş pupil, GKS düşüşü) kısa süreli kullanır.
+/me basınç arttığında %3 hipertonik salin veya mannitol 0,5-1 g/kg verir; nöbet profilaksisi için levetirasetam 20 mg/kg IV başlatır.
+/me 3 saat içinde ise traneksamik asit 1 g IV verir, ateş ve düşük sodyumdan kaçınır, kan şekeri ve elektrolitleri izler.
+/me hipotansiyondan kaçınır, nörojenik şok (bradikardi + hipotansiyon) varsa noradrenalini MAP 85+ hedefiyle başlatır.
+
+## Cerrahi sıralama | Nöroşirürji / Ortopedi
+/me öncelik: hayatı tehdit eden kanama, kafa içi kitle, sonra omurga stabilizasyonu, ardından uzuv fiksasyonu; hastanın fizyolojisi uygunsa tek anestezide yapar.
+/me T12 için posterior pedikül vidası ve çubuk ile T10-L2 füzyon, kanal dekompresyonu uygular.
+/me femura intramedüller çivi veya hasar kontrol fiksatörü uygular.
+
+## Yoğun bakım | Nöroşirürji / Hemşire
+/me hastayı yoğun bakıma alır, bilinç, pupil ve motor muayeneyi saatlik tekrarlar, başı 30 derece yüksek tutar.
+/me kontrol BT'yi 6-24 saatte çeker, nöbet, ateş, elektrolit ve sıvı dengesini izler, DVT profilaksisini kanama stabil olunca başlatır.
+/me omurilik ve kafa hasarı için nörolojik takip, basınç yarası ve DVT profilaksisi, erken rehabilitasyon planı yapar.
+@@
+## Başvuru | Doktor
+/do Hasta 24 yaşında koşucu, 3 haftadır artan ön ayak ağrısı; dinlenmekle azalıyor, zıplayınca artıyor.
+/me hasta eski antrenman yükünü, yeni ayakkabıyı, beslenmeyi, adet düzenini (kadın atletlerde), D vitamini ve eski kırıkları sorar.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do İlk grafi normal; 2. metatarsın başında hassasiyet, tek ayakla zıplama ağrılı.
+/me 10-14 gün sonra grafide periost reaksiyonu ve kallus görülebileceğini söyler, daha erken tanı için MR ister: kemik iliği ödemi ve çizgisel kırık hattı.
+
+## Risk sınıflaması | Ortopedi
+/me düşük riskli (metatars, kaval arka, kalkaneus) ve yüksek riskli (femur boynu gerilim yüzü, navikular, 5. metatars proksimal, patella) stres kırığını ayırır.
+/me yüksek riskli olanlarda yük vermeyi tamamen keser, femur boynunda yer değiştirme riskine karşı koltuk değneği veya cerrahi vida fiksasyonu planlar.
+
+## İlaç ve kontrol | Doktor
+/me yürüyen bot (walker) ile 4-6 hafta kısmi yük, bisiklet ve yüzmeyle çapraz antrenman önerir.
+/me ağrı için acetaminophen verir, NSAİİ'leri kemik iyileşmesini geciktirebileceği için sınırlı kullanır, D vitamini ve kalsiyum ekler.
+/me 6. haftada ağrı ve grafi kontrolü sonrası kademeli koşuya dönüşü planlar.
+@@
+## Başvuru | Doktor
+/do Hasta düşüp bileğini incitmiş, şişlik hafif, hareket kısıtlı ama ağrı katlanılabilir.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do İki yönlü grafide kemikte ince bir çizgi var, kayma yok; kırık hattı kemik korteksini yarım geçiyor.
+/me kırığın stabil, kayma olmayan (nondisplace) bir çatlak olduğunu ve genellikle atel ve gevşek dokuyla iyileştiğini söyler.
+
+## Tedavi | Ortopedi
+/me bölgeyi ince bir atel veya bandajla immobilize eder, 3 haftalık koruma önerir; yaralanmış uzvu yükseltip buz uygular.
+/me nokta hassasiyet sürerse 7-10 gün sonra tekrar grafi alır; çatlağın dışarıdan görünmeyen tam kırığa dönüşmediğini kontrol eder.
+
+## İlaç ve kontrol | Doktor
+/me acetaminophen 500 mg 6 saatte bir ve gerekirse ibuprofen 400 mg 8 saatte bir verir, 3 hafta sonra kontrole çağırır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Çocuk 8 yaşında, nabız 98, SpO2 %99; bisikletten düşüp koluna basmış, ağlıyor.
+/do Ön kolda hafif eğrilik, bilekte şişlik, parmak uçları pembe ve hareketli.
+/me kolu bulunduğu pozisyonda yastıkla destekler, buz uygulayıp atel ile bileği ve dirseği tespit eder.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Grafi: distal radiusta korteksin bir yüzü kırık, karşı yüz bükülmüş (greenstick); torus kırığında kortekste kabarıklık, kırık hattı yok.
+/me çocuk kemiğinin esnek olduğunu, periostun sağlam kaldığını ve hızlı iyileştiğini ailesine anlatır.
+
+## Tedavi | Ortopedi
+/me greenstick'te açılanma varsa hafif redüksiyon yapar; torusta 3 hafta kısa kol atel veya alçı yeterlidir.
+/me çocukta her büyüme plağı yaralanmasında Salter-Harris sınıflaması yapar ve plak şüphesinde atel koyar.
+
+## İlaç ve kontrol | Doktor
+/me ağrı için ibuprofen 10 mg/kg veya acetaminophen 15 mg/kg verir, 1 hafta sonra kontrol grafisi çeker, ailesine alçıyı ıslatmamasını söyler.
+@@
+## Başvuru | Doktor
+/do Hasta futbolda ani sprint sırasında kasığında çekilme hissi duymuş; yürürken ağrı var.
+/me ani kasılma sonrası ağrı ve zayıflığı sorar.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Pelvis grafisi: spina iliaca anterior inferiorda 1 cm kemik parçası ayrışmış; kayma 8 mm altında.
+/me ayak bileğinde 5. metatars tabanı (peroneus brevis), el parmağında mallet parmak (ekstansör tendon), diz tibial tüberkül gibi yerleri ayırıcı tanıda sayar.
+
+## Tedavi | Ortopedi
+/me küçük ve az kayma varsa konservatif: yük vermeden dinlenme, koltuk değneği, kasları gevşek tutan pozisyon.
+/me 2 cm ve üzeri kayma, ya da eklem içine uzanan parçada kemik parçasını vida veya dikiş çapasıyla cerrahi tespit eder.
+/me mallet parmakta ekstansör ateli ile 6-8 hafta kesintisiz tespit önerir.
+
+## İlaç ve kontrol | Doktor
+/me fizyoterapi ile 6-8 haftada güç ve hareketi geri kazandırır.
+@@
+## Başvuru | Doktor
+/do Hasta düşmüş, el bileğinin başparmak tarafında (anatomik enfiye çukuru) ağrı, şişlik, tutma gücü zayıf.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Grafide kırık görünmüyor ama enfiye çukurunda ve skafoid tüberkülünde hassasiyet var.
+/me tanı konulamayan skafoid şüphesinde başparmak spika atel uygular, 10-14 gün sonra tekrar grafi veya hemen MR/BT ister.
+
+## Teşhis ve tedavi | Ortopedi
+/me MR'da skafoid beli (waist) bölgesinde kemik iliği ödemi ve çizgisel kırık hattı görür, kayma yok.
+/me skafoidin kan akımı proksimalden geldiği için kaynamama ve avasküler nekroz riskini anlatır, 6-12 hafta başparmak spika alçı uygular.
+/me kayma varsa Herbert vidasıyla perkütan tespit eder.
+/me yaşlıda kalça ağrısı + normal grafide MR ile okült femur boynu kırığı arar ve bulursa cerrahi planlar.
+
+## İlaç ve kontrol | Doktor
+/me acetaminophen ile ağrı kontrolü ve 6 haftada kontrol grafisi/BT önerir.
+@@
+## Başvuru | Doktor
+/do Hasta 78 yaşında, evde hafif düşme sonrası kasık ve kalça ağrısı, yürürken zorlanıyor, bacağı kısalmamış.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Pelvis grafisi: sol üst pubik ramusta ince çizgisel kırık; kalçada kırık yok. BT'de sakrum kanadında yetmezlik kırığı.
+/me pelvik halka stabilitesini inceler, uyluk-bacak nabızlarını ve idrar yapmayı sorar.
+
+## Tedavi | Ortopedi / Geriatri
+/me stabil çatlakta cerrahi gerekmez; ağrı kontrolüyle erken mobilizasyon, walker ile yük taşıma.
+/me asıl sorunun kırık sonrası yatağa bağımlılık, pnömoni ve DVT olduğunu bilerek, enoksaparin profilaksisi ve erken fizyoterapi başlatır.
+/me osteoporoz tedavisini (zoledronik asit veya denosumab, D vitamini, kalsiyum) kemik yoğunluğu ölçümüyle planlar.
+
+## İlaç ve kontrol | Doktor
+/me acetaminophen ve gerekirse düşük doz tramadol verir, kabızlığı docusate-senna ile önler, ev güvenliğini ve düşme riskini değerlendirir.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 96, tansiyon 144/84, SpO2 %92, solunum 24; 82 yaşında, merdivenden düşme, derin nefes alamıyor.
+/do GKS 15, sol göğüste hassasiyet, kaburga kemiklerinde krepitasyon, solunum yüzeyel.
+/me oksijen verir, ağrıyı hafifletir, hastayı yarı oturur pozisyonda taşır.
+
+## Acil servis | Doktor
+/me steteskopla iki akciğeri karşılaştırarak dinler, göğüs duvarına hafif bastırıp sıkıştırma testi yapar, E-FAST ile pnömotoraks ve hemotoraks arar.
+/do Grafi: sol 5., 6., 7. kaburgada ince çizgisel kırık, kayma yok; akciğer ekspansiyonu iyi, hemotoraks yok.
+/me yaş, kaburga sayısı, oksijen ve antikoagülan kullanımına göre risk skorunu belirler: 3+ kaburga ve 65 yaş üstü yoğun bakım izlemi gerektirir.
+
+## Ağrı yönetimi | Doktor / Anestezi
+/me acetaminophen ve lidokain yama ile başlar, yetmezse serratus anterior veya erektör spina düzlem bloğu için ultrason eşliğinde bupivakain/ropivakain uygular.
+/me derin nefes ve öksürük için incentif spirometri verir, her saat 10 derin soluk ister; opioidden kaçınır veya düşük dozda tutar.
+
+## İlaç ve kontrol | Doktor
+/me 24-48 saat sonra çekilecek kontrol grafisinde geç hemotoraks ve pnömoni arar, antikoagülan kullanıyorsa kanama takibi yapar.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 88, tansiyon 126/78; elleri üstüne düşmüş, el bileği ve dirsek ağrılı.
+/do Sağ el bileği ve dirsek şiş, parmak hareketli, nabız alınıyor.
+/me kolu askıya alır, bileği ve dirseği ayrı ayrı atelleyip buz uygular.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Grafi: distal radiusta ince çatlak, radius başında fisür (dirsek), 5. parmak proksimal falankste kayma yok çatlak.
+/me dirsekte posterior yağ yastığı bulgusunu (fat pad) okült radius başı kırığının işareti olarak kaydeder.
+
+## Tedavi | Ortopedi
+/me bilek için kısa kol atel, dirsek için uzun kol posterior atel, parmak için buddy tape; her bölgeyi ayrı ayrı sabitler.
+/me 1 hafta sonra dirsek çatlağını erken hareketlendirir, bilek için 3-4 hafta atel/alçı, parmak için 3 hafta tespit planlar.
+
+## İlaç ve kontrol | Doktor
+/me kompartman ve sinir muayenesini her ziyarette tekrarlar, acetaminophen ile ağrıyı kontrol eder; 1. ve 3. haftada grafi tekrarlar.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 92, tansiyon 122/74, SpO2 %96; bisikletten yan düşme, sol omuz ve göğüs ağrısı.
+/do Köprücüğün üstünde şişlik, kol askıda; sol göğüste ağrı, solunum sesi eşit.
+/me kolu askıya alır, SpO2'yi izler, göğüse bası yapmadan taşır.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Grafi: sol köprücük orta üçte ince çatlak, humerus büyük tüberkülünde fisür, 4. ve 5. kaburgada çizgisel çatlak; pnömotoraks yok.
+
+## Tedavi | Ortopedi
+/me köprücük ve omuz için kol askısı 3-4 hafta, ağrıya göre erken pasif hareket, kaburga için ağrı kontrolü ve derin solunum egzersizi.
+/me köprücükte kayma artarsa, omuzda kemik parçası ayrışırsa cerrahi plak veya vida değerlendirir.
+
+## İlaç ve kontrol | Doktor
+/me 1 hafta sonra grafi tekrarı, solunum yetmezliği veya hemotoraks belirtilerinde hemen acile başvurmasını anlatır.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 94, tansiyon 130/78; iki metre yükseklikten ayakları üzerine inmiş, ayak ağrısı.
+/do Topuk ve ön ayakta şişme, yük veremiyor, parmak ucu pembe.
+/me ayağı yükseltir, ayak bileğine kadar yumuşak atel uygular, soğuk kompres koyar.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Grafi: kalkaneusta Böhler açısı normal, topukta çatlak, 2. ve 3. metatarsta stres benzeri fisür, 4. ayak parmağı falanksta çatlak.
+/me yüksekten düşmede bel omurgası kırığını da (aksiyel yükleme) mutlaka muayene eder, bel hassasiyetinde lomber grafi/BT ister.
+
+## Tedavi | Ortopedi
+/me yürüyen bot ile 6 hafta yük vermeden, ardından kısmi yükle; parmak için buddy tape ve sert tabanlı ayakkabı.
+/me topuk kırığında kayma, eklem basamağı ya da Böhler açısı bozulmuşsa cerrahi plak planlar.
+
+## İlaç ve kontrol | Doktor
+/me kompartman sendromu riskine karşı ilk 48 saat uyanıklıkla izler, enoksaparin profilaksisi gerekirse verir.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Nabız 90, tansiyon 128/76; merdivenden düşmüş, diz ve ayak bileği ağrılı, yürüyemiyor.
+/do Dizde şişlik, ayak bileğinde morarma, bacak nabızları alınıyor.
+/me bacağı uzun bacak ateliyle tespit eder, buz uygular, damar-sinir kontrolü yapar.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Grafi: patellada vertikal ince çatlak, tibia plato fisürü, fibula distalde fisür; kayma yok.
+/me diz ekstansiyonunu aktif kaldırıp kaldıramadığına bakar (ekstansör mekanizma sağlam mı).
+
+## Tedavi | Ortopedi
+/me stabil çatlaklarda diz immobilizer veya uzun bacak atel, koltuk değneği ile yük vermeden.
+/me tibia platoda eklem basamağı 2 mm üstüyse BT/MR ile değerlendirip cerrahi plak planlar; patella çatlağında ekstansör mekanizma sağlamsa konservatif.
+
+## İlaç ve kontrol | Doktor
+/me enoksaparin profilaksisi, acetaminophen, buz ve yükseltme ile ilk haftada izler; 1, 3 ve 6. haftalarda grafi tekrar eder.
+@@
+## Olay yeri ve birincil bakı | Paramedik
+/do Olay yeri güvenli mi? Başka yaralı, trafik veya tehlike var mı?
+/me nitril eldiven ve gözlüğünü takar, hastaya diz çöker, kafayı iki elle nötr pozisyonda sabit tutarak kendini tanıtır.
+/me hava yolunu çene itme (jaw thrust) ile açar, solunum ve karotis nabzını kontrol eder, kanamayı bası ile durdurur.
+/me GKS'yi (göz, sözel, motor) hesaplar, iki pupilin boyutuna ve ışık yanıtına bakar.
+/do Çocuk 6 yaşında, nabız 104, SpO2 %99; salıncaktan düşmüş, kolunu tutuyor, ağlıyor.
+/do Köprücüğün üstünde şişlik, ön kolda eğrilik, parmaklar pembe.
+/me kolu askıya alır, ağrı için acetaminophen verir.
+
+## Muayene ve grafi | Doktor
+/me yaralı bölgede şişlik, ekimoz, deformite ve nokta hassasiyetini ve distaldeki nabız-his-hareketi kontrol eder.
+/me iki yönlü grafi ve üst-alt eklemi içeren grafi ister; ilk grafi normalse klinik şüpheyi tanıyı dışlamak için yeterli saymaz.
+/do Grafi: köprücük orta üçte yeşil çubuk çatlak, distal radiusta torus, dirsekte büyüme plağında çizgi (Salter-Harris I şüphesi).
+/me çocukta büyüme plağı yaralanmasında grafi normal olsa bile klinik olarak atel koyar ve 7-10 gün sonra tekrar grafi çeker.
+
+## Tedavi | Ortopedi / Çocuk doktoru
+/me köprücük için 8 şekli sargı veya kol askısı, ön kol için kısa kol alçısı, dirsek için uzun kol atel kullanır.
+/me çocuk hakkında istismar şüphesi doğuran çoklu yaralanma varsa çocuk koruma ekibini bilgilendirir.
+
+## İlaç ve kontrol | Doktor
+/me ağrı için ibuprofen 10 mg/kg uygular, 1 hafta sonra grafi kontrolü yapar, 3-6 haftada alçıyı çıkarır.
