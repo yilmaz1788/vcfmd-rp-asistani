@@ -23,6 +23,12 @@
 /me Mannitol veya %3 salin, ardından Levetirasetam yükleme dozu uygulatır.
 /me sistolik tansiyonu 100'ün, oksijen satürasyonunu 94'ün üzerinde tutturur.
 /me Beyin Cerrahisi'ni acil çağırır.
+#am Kafa: katmanlar ve anatomik ilerleme | Beyin cerrahı 
+/me kafa derisinin beş katmanını sırayla izler: deri (S), bağ dokusu (C), galea aponeurotika (A), gevşek areolar doku (L), periost (P).
+/me temporal bölgede temporal kasın fasyasını yüzeyel ve derin yaprak olarak ayırıp fasiyal sinirin frontal dalını korumak için interfasiyal planda ilerler.
+/me kemiği pterion, koronal ve sagital sütürlere göre işaretler, orta meningeal arterin geçtiği temporal kemik oluğunu açığa çıkarır.
+/me bur deliği açar, dura mater ile kemik arasını Penfield no. 3 ile ayırıp epidural hematomu aspirasyonla boşaltır.
+/do Dura gergin ve mavimsi mi, sagital sinüs ve orta meningeal arter hattında kanama var mı?
 #am Kafa: pozisyon, alet seti ve kesi (kraniotomi) | Beyin cerrahı 
 /me hastayı sırtüstü yatırıp başı Mayfield üç pimli başlıkla sabitler, boynu nötr tutar.
 /me saçı kesip yarayı Klorheksidin-alkolle boyar, steril örtüyle sahayı sınırlar.
@@ -61,11 +67,12 @@
 /me galeayı 2-0 Vicryl ile, cildi stapler ile kapatır.
 /me kafa içi basınç kateteri takıp baş sargısını yapar.
 
-#am Kafa: kapatma katman katman | Beyin cerrahı 
-/me durayı 4-0 Vicryl veya Nurolon ile su geçirmez sürekli dikişle kapatır, gerekirse duraplasti yaması koyar.
-/me kemik flebini titanyum miniplak ve vidalarla yerine sabitler, epidural dren yerleştirir.
-/me galeayı 2-0 Vicryl ile, cildi zımbayla kapatır, basınçlı steril başlık pansumanı yapar.
-/me ameliyat sonunda pupilleri ve GKS'yi kontrol edip yoğun bakım için çıkarır.
+#am Kafa: dura, kemik ve katman katman kapatma | Beyin cerrahı 
+/me durayı 4-0 Nurolon veya 4-0 Vicryl ile sürekli su geçirmez dikişle kapatır, açık kalan alana duraplasti (galea veya yapay yama) ve fibrin yapıştırıcı uygular.
+/me epidural kanamayı Surgicel, kemik mumu ve bipolar koterle kontrol edip dura çekme dikişlerini (tenting) orta hatta bağlar.
+/me kemik flebini 4-6 mm titanyum vidalı mini plak ve kranyal klemp ile sabitler, bur deliklerini kapaklarla örter.
+/me epidural veya subgaleal Jackson-Pratt dreni yerleştirip temporal kası 2-0 Vicryl, galeayı 2-0 Vicryl ters düğümle kapatır.
+/me cildi 3-0 naylon ya da zımba ile ve 10. günde alınacak biçimde kapatır, başlık pansumanıyla örtüp pupil ve GKS kontrolünü saatlik yazar.
 
 @yuz|Yüz / çene
 #saha
@@ -85,6 +92,13 @@
 /me yüz kemikleri ve boyun damarları için BT ve BT anjiyografi ister.
 /do Kırık hatları ve damar yaralanması nerede?
 /me göz hareketlerini ve görmeyi kontrol edip Göz ve Plastik Cerrahi'ye danışır.
+#am Yüz: katmanlar ve anatomik ilerleme | Plastik / Çene cerrahı 
+/me yüz kesisini kozmetik birimlere ve Langer çizgilerine göre planlar; kaş ve vermilyon sınırı gibi işaretlere göre yara kenarını eşleştirmek için 6-0 Prolene ile ilk anahtar dikişi koyar.
+/me deri, cilt altı yağı, SMAS (yüzeyel müsküloaponörotik sistem), mimik kasları ve periost katmanlarını sırayla ayırarak ilerler.
+/me parotis bezi ve Stensen kanalını (masseter üstünde, ağız köşesine doğru) görür, kanal yaralanmasında 22G kateter üstünden onarır.
+/me fasiyal sinirin temporal, zigomatik, bukkal, mandibular marjinal ve servikal dallarını sinir stimülatörüyle bulur, ana gövde ve proksimal dallar kesikse 8-0 Naylonla epinöral onarır.
+/me alt çenede mentoniyal foramen ve inferior alveolar siniri koruyarak kırık hattını açar.
+/do Göz kapağı, burun kanadı ve dudak kenarı doğal hizada mı?
 #am Yüz: pozisyon, alet seti ve kesi | Plastik / Çene cerrahı 
 /me hastayı sırtüstü yatırır, nazal entübe etmeyi anesteziyle konuşur, gözleri korneal kalkanla örter.
 /me alet setini hazırlar: 15 numara bistüri, Iris makası, Adson-Brown cımbızı, cilt kancası, mini plak seti, arch bar, tel makası, bipolar koter, 5-0 / 6-0 Prolene.
@@ -105,6 +119,13 @@
 /me cildi 6-0 Prolene ile aralıklı veya sürekli ince dikişle kapatır, 5. günde alacağını söyler.
 /me yara üstüne yağlı pansuman ve hafif sıkı bandaj uygular, ödem için başı 30 derece yükseltir.
 
+#am Yüz: katman katman kapatma ve dikişler | Plastik / Çene cerrahı 
+/me ağız içi mukozayı 4-0 Vicryl Rapide ile, dudakta önce orbikülaris oris kasını 4-0 Vicryl ile, sonra kırmızı kenarı 6-0 ipek veya Vicryl Rapide ile kapatır.
+/me göz kapağı yaralarında tarsal plağı 6-0 Vicryl ile, kanal yaralanmasında Crawford sondası ve silikon tüp, kaşta kılı kesmeden 5-0 Monocryl kullanır.
+/me yüzde SMAS ve kas katmanını 4-0 Vicryl, dermisi 5-0 Monocryl ters düğümle, cildi 6-0 Prolene ile aralıklı veya sürekli dikip kenarları hafif dışa çevirir.
+/me burun kıkırdağını 5-0 PDS, burun mukozasını 5-0 kromik, burun cildini 6-0 Prolene ile kapatır, septal hematomu boşaltıp iç tamponla destekler.
+/me yüz dikişlerini 5. günde, göz kapağı dikişlerini 3-5. günde alacağını, kulak kıkırdağını 5-0 Prolene ile dikip 7-10. günde alacağını not eder.
+
 @boyun|Boyun
 #saha
 /me yaraya eldivenli eliyle doğrudan bası yapar ve basıyı bırakmaz.
@@ -123,6 +144,12 @@
 /me olmazsa krikotiroid membrandan cerrahi hava yolu açar.
 /me stabil hastada BT anjiyografi, yutma borusu ve nefes borusu değerlendirmesi ister.
 /do Damar, nefes borusu veya yemek borusu yaralanması var mı?
+#am Boyun: katmanlar, üçgenler ve anatomik ilerleme | Damar / Genel cerrah 
+/me boynu Zon I (klavikula-krikoid), Zon II (krikoid-mandibula açısı), Zon III (mandibula açısı üstü) olarak ayırıp hasarı bölgeye göre planlar.
+/me sternokleidomastoid kasın ön kenarını açıp omohyoid ve sternohyoid kasları ayırır, karotis kılıfını açar: iç juguler ven lateralde, ortak karotis arter medialde, vagus sinir arkada.
+/me Zon II'de ortak karotis bifurkasyonunu, internal ve eksternal karotis arteri, hipoglossal siniri ve süperior larengeal siniri bulup korur.
+/me trakeayı krikoid kıkırdağın altından izleyip tiroid istmusunu ayırır, rekürren larengeal siniri trakeoözofageal oluktan koruyarak ilerler.
+/me torasik duktusu (Zon I solda) görürse ligasyon yapar, şilöz sızıntı olursa bağlar.
 #am Boyun eksplorasyonu | Damar / Genel cerrah
 /me omuz altına rulo koyup başı karşı tarafa çevirir.
 /me sternokleidomastoid kasın ön kenarı boyunca kesi yapar.
@@ -137,10 +164,12 @@
 /me serum altında hava kaçağı kontrolü yapar.
 /me dren yerleştirir, platisma ve cildi kapatır.
 
-#am Boyun: kapatma katman katman | Damar / Genel cerrah 
-/me Penrose veya Jackson-Pratt dren yerleştirip platismayı 3-0 Vicryl ile kapatır.
-/me cilt altını 4-0 Monocryl, cildi 4-0 Monocryl intrakütanöz dikişle kapatır.
-/me hastayı boyun hematomu ve hava yolu açısından saatlik izleme alır.
+#am Boyun: katman katman kapatma | Damar / Genel cerrah 
+/me karotis kılıfını 4-0 Vicryl ile gevşekçe kapatır, onarım hattını sternokleidomastoid kasla örter.
+/me özofagus onarımını iki kat yapar: mukoza 4-0 Vicryl, kas katmanı 3-0 ipek veya PDS, üstüne sternokleidomastoid veya boyun kas flebi koyar.
+/me trakea yırtığını 4-0 PDS ile aralıklı yapar, hava sızdırmazlığını serum altında doğrular.
+/me Penrose veya 10F kapalı sistem dreni ayrı bir delikten çıkarıp 3-0 naylonla cilde tutturur.
+/me platismayı 3-0 Vicryl ile ayrı katman yapar, cilt altını 4-0 Vicryl, cildi 4-0 Monocryl subkutiküler dikişle kapatır.
 
 @gogus|Göğüs
 #saha
@@ -167,6 +196,13 @@
 /me Kelly klempiyle plevraya girip parmağıyla akciğeri kontrol eder.
 /me 32 Fr göğüs tüpünü yerleştirip su altı drenajına bağlar, ipekle sabitler.
 /do İlk gelen kan miktarı ne kadar? Drenaj sürüyor mu?
+#am Göğüs: katmanlar ve anatomik ilerleme | Göğüs cerrahı 
+/me kaburgaların alt kenarındaki interkostal damar-sinir paketinden kaçınarak kesiyi kaburganın üst kenarından yapar.
+/me torakotomide katmanları sırayla geçer: cilt, cilt altı, latissimus dorsi (gerekirse kesilir), serratus anterior (ayrılır, kesilmez), interkostal kaslar, paryetal plevra.
+/me sol anterolateral kesiyle 4-5. interkostal aralıktan girip kalp zarını (perikard) frenik sinirin önünden longitudinal açar.
+/me akciğerde sağ üst, orta, alt; sol üst ve alt lobu, hilusu (pulmoner arter, pulmoner ven, ana bronş) ve inferior pulmoner ligamanı tanımlar.
+/me kalbi sağ ventrikül, sol ventrikül, sol atriyal apendiks ve asendan aorta düzeyinde inceleyip koroner arterlere dikiş girmemeye dikkat eder.
+/me kaburga kırığı ve plevra defektini görüp interkostal arter kaynaklı kanamayı proksimalden ve distalden bağlar.
 #am Göğüs: ameliyat hazırlığı ve alet seti | Göğüs cerrahı 
 /me torakotomi seti hazırlatır: 10 numara bistüri, Metzenbaum, Debakey penset, Finochietto ekartörü, Rib spreader, Satinsky klemp, Duval akciğer forsepsi, Yankauer, lap-pad, 3-0 ve 4-0 Prolene, GIA stapler.
 /me hastaya ağız yoluyla çift lümenli tüp, sol radiyal arter hattı ve santral venöz kateter yerleştirilmesini doğrular.
@@ -201,6 +237,13 @@
 /me approximator ile kaburgaları yaklaştırıp perikostal dikişleri bağlar.
 /me kasları kat kat Vicryl ile kapatır, cildi zımbalar.
 
+#am Göğüs: katman katman kapatma ve dren | Göğüs cerrahı 
+/me iki adet 28-32F göğüs tüpünü (apikal ve bazal) ayrı kesilerden yerleştirir, 1-0 ipekle cilde tutturup su altı drenajına bağlar.
+/me interkostal sinir bloğunu bupivakainle 5-6 aralıkta yapar, kaburgaların altından 1 Vicryl veya 2 Vicryl pericostal dikişleri geçirip approximator ile yaklaştırıp bağlar.
+/me serratus anterior kasını 2-0 Vicryl, latissimus dorsiyi 0 Vicryl ile sürekli dikip katmanları sırayla kapatır.
+/me cilt altını 2-0 Vicryl, cildi 3-0 Monocryl subkutiküler dikiş veya zımbayla kapatır, steril kapalı pansuman yapar.
+/me kapatma öncesi akciğeri tam şişirip kaçak, atelektazi ve kanama olmadığını doğrular, sayımı iki kez onaylar.
+
 @karin|Karın
 #saha
 /me karnı açıp dört kadranı gözle ve hafif dokunuşla kontrol eder.
@@ -220,6 +263,13 @@
 /do Serbest kan veya serbest hava var mı?
 /me nazogastrik sonda ve idrar sondası takar, idrarda kan arar.
 /me Sefazolin ve Metronidazol başlatır, Genel Cerrahi'yi çağırır.
+#am Karın: katmanlar ve anatomik ilerleme | Genel cerrah 
+/me ksifoidden pubise orta hat kesisi yapar; linea alba'yı, iki rektus kası arasındaki beyaz hattı bulup keser.
+/me katmanları sırayla geçer: cilt, subkutan yağ, Camper ve Scarpa fasyası, linea alba, preperitoneal yağ, periton.
+/me göbek altında arkus semisirkülaris (linea Douglasi) ayrımını bilerek posterior rektus kılıfının zayıfladığını not eder.
+/me dört kadranı tamponlar; karaciğeri (segment I-VIII), safra kesesini, dalağı, midenin büyük ve küçük kurvaturunu, duodenumu, Treitz bağını, ince bağırsağı, çekum ve kolonu, mesaneyi sırayla yoklar.
+/me retroperitoneumda aort, vena kava inferior, pankreas başı, böbrekler ve mezenterik kök damarları (SMA, SMV) hematom yönünden kontrol eder.
+/me kanayan karaciğer parankiminde Pringle manevrası ile hepatoduodenal ligamanı bulbul klempiyle 15 dakikaya kadar klempler.
 #am Karın: ameliyat hazırlığı ve alet seti | Genel cerrah 
 /me laparotomi seti hazırlatır: 10 numara bistüri, Mayo ve Metzenbaum makası, DeBakey penset, Kelly, Allis, Babcock, Balfour ve Bookwalter ekartörleri, Satinsky, Yankauer, lap-padler, GIA ve TA staplerlar, Vicryl ve PDS dikişleri.
 /me sayım hemşiresiyle sünger, iğne ve alet sayımını başlangıçta kayda geçirir.
@@ -252,6 +302,14 @@
 /me uygunsa fasyayı loop PDS ile sürekli dikişle kapatır.
 /me cildi zımbalar, kirli yarada cildi açık bırakır.
 
+#am Karın: fasya, cilt altı ve cilt kapatma | Genel cerrah 
+/me fasyayı #1 PDS loop veya 0 PDS ile sürekli dikişle, fasya kenarından 1 cm uzakta, 5-8 mm aralıklı küçük ısırıklarla kapatır; dikiş uzunluğunun yara uzunluğuna oranının en az 4:1 olduğunu kontrol eder.
+/me peritonu ayrı kapatmaz veya fasyayla birlikte alır, dikişi kas içinden değil fasyadan geçirir, dikişi çok sıkmadan düğümler.
+/me cilt altı yağ 2 cm'den fazlaysa Scarpa fasyasını 3-0 Vicryl ile birkaç dikişle yaklaştırır, ölü boşluğu bırakmaz.
+/me temiz yarada cildi zımba veya 3-0 Monocryl subkutiküler dikişle kapatır; kirli yarada cildi açık bırakıp ıslak-kuru pansumana veya negatif basınçlı pansumana alır.
+/me hasta soğuk, asidotik ve koagülopatikse fasyayı kapatmaz; bogota torbası veya vakumlu geçici kapama yapıp 24-48 saat sonra planlı yeniden bakıya götürmeyi yazar.
+/me JP dreni ayrı bir delikten çıkarıp 2-0 ipek ile cilde sabitler.
+
 @pelvis|Pelvis / kalça
 #saha
 /me kalçayı bir kez nazikçe gözlemler, tekrar tekrar bastırmaz.
@@ -270,6 +328,12 @@
 /do Aktif arter sızıntısı var mı?
 /me arteriyel sızıntıda anjiyo embolizasyon ekibini çağırır.
 /me idrar yolu kanaması varsa sonda takmadan Üroloji'ye danışır.
+#am Pelvis: katmanlar ve anatomik ilerleme | Ortopedi / Genel cerrah 
+/me pelvis halkasının simfizis pubis, iki sakroiliak eklem ve asetabulum hattında kırık veya ayrılma olup olmadığını AP, inlet ve outlet grafileriyle değerlendirir.
+/me preperitoneal pelvik tamponlama için göbek altından 6-8 cm orta hat kesisi açar, linea albayı keser ve peritonu açmadan Retzius boşluğuna girer.
+/me mesane ve pubik damarları koruyarak iliak damarları, korona mortis anastomozunu ve internal iliak arter dallarını (superior gluteal, internal pudendal) kanama yönünden yoklar.
+/me ön fiksatör için iliak kanat krestinden krista iliaka boyunca iki 5 mm Schanz vidasını ayna, skopi ve kesi altı tabanı gözleyerek gönderir.
+/me posterior pelvik halkada sakroiliak vida için skopiyle S1 gövdesini ve sakral foramenleri işaretler.
 #am Pelvis: ameliyat hazırlığı ve alet seti | Ortopedi / Genel cerrah 
 /me pelvis seti hazırlatır: Schanz vidaları, eksternal fiksatör çubukları, Pfannenstiel kesi seti, Deaver ve Richardson ekartörleri, lap-padler, Kelly, DeBakey, 0 Vicryl.
 /me hastayı radyolusent masada sırtüstü yatırıp skopi görüntüsünü doğrular.
@@ -282,8 +346,11 @@
 /me rektum ve mesane yaralanmasını kontrol edip onarır, gerekirse stoma açar.
 /me fasyayı kapatır, paketleri 24-48 saat sonra çıkarmak üzere not eder.
 
-#am Pelvis: kapatma katman katman | Ortopedi / Genel cerrah 
-/me preperitoneal boşluğa bırakılan paketleri sayıp kayda geçirir, fasyayı 0 PDS, cilt altını 2-0 Vicryl, cildi zımbayla kapatır.
+#am Pelvis: katman katman kapatma | Ortopedi / Genel cerrah 
+/me preperitoneal paketleri sayıp kayda geçirir, Retzius boşluğuna 19F kapalı sistem dren koyar.
+/me rektus fasyasını 0 PDS ile sürekli, kasları kapatmadan fasya kenarlarından yaklaştırır, linea albayı onarır.
+/me cilt altını 2-0 Vicryl, cildi zımba veya 3-0 Monocryl subkutiküler dikişle kapatır.
+/me Schanz vidası çevresindeki cildi 3-0 naylonla gevşetir, pin bakım pansumanı yapar.
 
 @sirt|Sırt / omurga
 #saha
@@ -303,6 +370,12 @@
 /me metal mermi veya parça şüphesinde MR istemez.
 /do Omurilik basısı veya kararsız kırık var mı?
 /me ortalama tansiyonu yüksek tutup Beyin Cerrahisi'ne danışır.
+#am Sırt: katmanlar ve anatomik ilerleme | Beyin cerrahı 
+/me omurga seviyesini C1-C7, T1-T12, L1-L5 ve sakrum olarak skopiyle doğrular, spinöz çıkıntı ve iliak kanat çizgisi (Tuffier) ile L4 seviyesini tahmin eder.
+/me orta hat kesisinden supraspinöz ve interspinöz ligamanı ayırıp torakolomber fasyayı açar, paraspinal kasları (multifidus, longissimus, iliocostalis) subperiostal olarak lamina ve faset eklem hizasına kadar sıyırır.
+/me kırık yerde ligamentum flavumu, durayı, epidural yağ dokusunu ve kök manşetlerini görür; kemik parçası omurilik veya kauda ekuinayı bastırıyorsa laminektomi veya hemilaminektomi yapar.
+/me pedikül giriş noktasını transvers proses kökü ve faset eklem kesişiminden alır, pedikül probu ile 4-5 mm'lik kanalı ve 3,5-6,5 mm vida yolunu kontrol edip skopiyle doğrular.
+/do Omurilik veya kök basısı kalktı mı, dura bütünlüğü sağlam mı?
 #am Sırt: ameliyat hazırlığı ve alet seti | Beyin cerrahı 
 /me omurga seti hazırlatır: 10 numara bistüri, Cobb elevatör, Leksell rongeur, Kerrison, pedikül probu, vida ve rod seti, Penfield, bipolar koter, mikroskop.
 /me kesiden önce skopiyle seviye işaretler, nörofizyolojik monitörizasyon elektrotlarını yerleştirir.
@@ -315,9 +388,11 @@
 /me sağlam üst ve alt omurlara pedikül vidaları yerleştirip rodlarla bağlar.
 /me dren koyup kas, fasya ve cildi kapatır.
 
-#am Sırt: kapatma katman katman | Beyin cerrahı 
-/me vakumlu dren koyup lomber fasyayı 0 Vicryl, cilt altını 2-0 Vicryl, cildi 3-0 Monocryl veya zımbayla kapatır.
-/me hastayı log-roll ile sırtüstü çevirip nörolojik muayenesini tekrarlar.
+#am Sırt: katman katman kapatma | Beyin cerrahı 
+/me durotomiyi 5-0 veya 6-0 Prolene ile sürekli dikip Valsalva ile sızıntı testi yapar, fibrin yapıştırıcı ve DuraSeal uygular.
+/me vakumlu dren yerleştirip lomber fasyayı 0 Vicryl ile aralıklı ve sürekli (8 şeklinde) dikişle sızdırmaz kapatır.
+/me cilt altını 2-0 Vicryl, cildi 3-0 Monocryl subkutiküler dikiş veya zımbayla kapatır, steril ped ile pansuman yapıp hastayı log-roll ile çevirir.
+/me kapatma sonrası pozisyon değişince nörolojik fonksiyonu motor ve duyu düzeyinde kontrol eder.
 
 @omuz|Omuz
 #saha
@@ -338,6 +413,12 @@
 /me BT anjiyografiyle subklavian ve aksiller damarları, muayeneyle brakiyal pleksusu değerlendirir.
 /do Kırık, damar yaralanması veya akciğerde hava var mı?
 /me Sefazolin ve tetanos aşısı uygulatır.
+#am Omuz: bölgeye göre anatomik ilerleme | Ortopedi 
+/me deltopektoral aralıkta sefalik veni deltoidle birlikte lateral çekip pektoralis majörün üst kenarına geçer.
+/me korakoid çıkıntıyı ve ona yapışan konjoint tendonu (korakobrakiyalis ve biseps kısa başı) bulur, musculocutaneus siniri 5-8 cm distalde bulup korur.
+/me rotator manşeti (supraspinatus, infraspinatus, teres minor, subskapularis) ve biseps uzun başı tendonunu bisipital olukta tanımlar.
+/me aksiller siniri ve posterior sirkumfleks humeral arteri kuadrangüler boşlukta, deltoidin altında koruyarak ilerler.
+/me skapula, akromiyon, korakoid, glenoid ve proksimal humerusu AP, skapular Y ve aksiller grafilerle değerlendirir.
 #am Omuz: kurşunun yeri ve ameliyat kararı | Ortopedi | lokal
 /me omuz ön-arka, skapula Y ve aksiller röntgeni ile BT'yi inceler, kurşunun eklem içinde, kemikte veya yumuşak dokuda kaldığını belirler.
 /me aksiller ve radial nabzı Doppler ile, aksiller ve brakiyal pleksus dallarını kol kaldırma, dirsek bükme ve his testiyle kontrol eder.
@@ -370,6 +451,10 @@
 /me dren koyup deltoid fasyasını 0 Vicryl, cilt altını 2-0 Vicryl, cildi 3-0 Monocryl ile kat kat kapatır.
 /me kolu abdüksiyon yastıklı omuz askısına alır.
 
+#am Omuz: kapsül, manşet ve kapatma ayrıntıları | Ortopedi 
+/me kapsülü 0 Vicryl ile, subskapularis tenotomisini #2 FiberWire ile, deltoid fasyasını 0 Vicryl ile onarır.
+/me cilt altı için 2-0 Vicryl, cilt için 3-0 Monocryl subkutiküler dikiş veya zımba kullanır, dikişleri 10-14 günde alır.
+
 @kol|Kol / el
 #saha
 /me kolu açıp fışkıran kanama arar.
@@ -387,6 +472,11 @@
 /me iki yönlü röntgen ve damar için Doppler ister.
 /do Kırık, damar veya sinir hasarı var mı?
 /me Sefazolin ve tetanos aşısı uygulatır.
+#am Kol: bölgeye göre anatomik ilerleme (üst kol, ön kol, el) | Ortopedi / Plastik cerrah
+/me üst kolda ön kompartmanı (biseps brakii, brakiyalis, korakobrakiyalis) ve arka kompartmanı (triseps) ayrı katmanlar olarak tanımlar; brakiyal arter ve median siniri medial bisipital oluktan, radial siniri humerusun spiral olukta izler.
+/me ön kolda volar yaklaşımda fleksör karpi radialis ile brakiyoradialis arasından radial arteri, fleksör karpi ulnaris altından ulnar arter ve siniri bulur, dorsal yüzde ekstansör kompartmanı ayırır.
+/me elde tenar ve hipotenar kasları, fleksör retinakulumu, karpal tüneli, yüzeyel ve derin palmar arkusu ve parmakların fleksör tendon kılıflarını (A1-A5 pulley) koruyarak ilerler.
+/me kurşun yolundaki fasyayı kesmeden önce kompartman basıncını ölçer, ön kol volar ve dorsal kompartman, el interosseöz kompartmanları gergin mi bakar.
 #am Kol: kurşunun yeri ve ameliyat kararı | Ortopedi / Plastik cerrah | lokal
 /me kolun ön-arka ve yan iki yönlü röntgenini ve kurşun çevresindeki kırığı, eklemi ve kemik parçalarını inceler.
 /me C-kollu skopiyle kurşunun derinliğini, kasa mı kemiğe mi yakın olduğunu ve eklem içine girip girmediğini ölçer.
@@ -446,6 +536,11 @@
 /me cilt altını 2-0 Vicryl ile, kapatılabilen yerde cildi 3-0 Naylon veya zımbayla kapatır, dren (Hemovac) koyar.
 /me kolu uzun kol atelle 90 derece dirsek fleksiyonunda sabitleyip yükseltir.
 
+#am Kol: tendon, sinir ve cilt kapatma ayrıntıları | Ortopedi / Plastik cerrah | agir
+/me fleksör tendon kesisinde çekirdek dikişi 3-0 veya 4-0 çok telli Prolene ile modifiye Kessler veya dört iplikli core suture olarak, çevre dikişini 6-0 Prolene ile epitenon olarak koyar.
+/me sinir uçlarını 9-0 Naylonla epinöral dikişle birleştirir, gerilim yoksa 3-4 dikişle yetinir.
+/me cilt altını 4-0 Vicryl, cildi 4-0 veya 5-0 Naylonla aralıklı yatay şilte dikişle kapatır, el ve parmakta dikişleri 10-14 günde, üst kolda 10-14, ön kolda 10-14 günde alacağını yazar.
+
 @bacak|Bacak
 #saha
 /me pantolonu boydan kesip bacağın ön ve arka yüzünü tarar.
@@ -465,6 +560,12 @@
 /me iki yönlü röntgen, damar şüphesinde BT anjiyografi ister.
 /do Kırık veya arter kesisi var mı? Baldır gergin mi?
 /me Sefazolin ve tetanos aşısı uygulatır.
+#am Bacak: bölgeye göre anatomik ilerleme (uyluk, diz, baldır, ayak) | Ortopedi / Cerrah
+/me uyluğu ön (kuadriseps femoris: rektus femoris, vastus lateralis, medialis, intermedius), medial (adduktorlar) ve arka (hamstring: biseps femoris, semitendinosus, semimembranosus) kompartman olarak ayırır.
+/me femoral damar paketini femoral üçgende (inguinal ligaman, sartorius, adduktor longus) bulur, derin femoral arteri ayırır, adduktor (Hunter) kanalında yüzeyel femoral arteri izler.
+/me siyatik siniri biseps femoris altında tanır, popliteal fossada tibial ve ortak peroneal dala ayrıldığını, ortak peroneal sinirin fibula boynunu dolandığını görüp korur.
+/me baldırda dört kompartmanı sayar: anterior (tibialis anterior), lateral (peroneus longus ve brevis), yüzeyel posterior (gastroknemius, soleus) ve derin posterior (tibialis posterior); fasiyotomiyi iki kesiyle yapar.
+/me ayakta dorsalis pedis arteri ve posterior tibial arteri, medial malleol arkasında Doppler ile doğrular.
 #am Bacak: kurşunun yeri ve ameliyat kararı | Ortopedi / Cerrah | lokal
 /me bacağın ön-arka ve yan röntgenini çekirip kurşunun yerini, kırığı ve kemikle ilişkisini inceler.
 /me ayak ve ayak bileği nabızlarını Doppler ile dinleyip ayak bileği-kol basınç indeksini (ABI) hesaplar, 0,9 üstünde olduğu için damar onarımı gerekmediğine karar verir.
@@ -501,3 +602,7 @@
 /me baldırda dört kompartman fasiyotomisini medial ve lateral iki kesiyle fasya boyunca Metzenbaum ile açar.
 /me onarılan damarı kasla örter, fasiyotomi yaralarını negatif basınçlı pansumanla kapatır.
 /me bacağı uzun bacak atelle yükseltir, saatlik nörovasküler kontrol order eder.
+#am Bacak: tendon, kemik ve cilt kapatma ayrıntıları | Ortopedi / Cerrah | agir
+/me kuadriseps tendon yırtığında Krackow dikişini #2 FiberWire ile patellaya transosseöz tünelden bağlar.
+/me Aşil tendonunu #2 FiberWire ile Krackow dikişiyle yaklaştırıp paratenonu 3-0 Vicryl ile kapatır.
+/me fasya ve cilt altını 2-0 Vicryl ile, cildi 3-0 Naylon veya zımbayla kapatır, uyluk ve baldırda dikişleri 14 günde, eklem üzerinde 14-21 günde alacağını yazar.
