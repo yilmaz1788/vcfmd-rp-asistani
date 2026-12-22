@@ -504,7 +504,7 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <script src="detay.js"></script>
 <script src="nakil.js"></script>
 <script src="tibbi.js"></script>
-<script src="kirik2.js"></script><script src="kirik.js"></script><script src="kalp.js"></script>
+<script src="kirik2.js"></script><script src="kirik.js"></script><script src="kalp.js"></script><script src="hafif.js"></script>
 <script src="yol.js"></script>
 <script src="teshis.js"></script>
 <script>
@@ -570,11 +570,11 @@ async function pano(t){
 }
 async function kopyala(p,id){await pano(p);if(navigator.vibrate)navigator.vibrate(15);if(id){bitti.add(id);const n=isaretle();if(n&&n.b){const c=$('chat');c.scrollTop+=n.b.getBoundingClientRect().top-c.getBoundingClientRect().top-c.clientHeight/3}}kaydet()}
 function kaydet(){if(ham)store.set('rp.son',{ham,ad,b:[...bitti],k:[...kapali]})}
-function goster(t,h){if(!h.startsWith("## "+t.replace(/\n/g,' ')+"\n"))h=YOL.akis(t,h);else h=YOL.metin(h);ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;setTimeout(()=>yukle(),600);$('sonrow').hidden=true;ekranDurum(true);$('chat').scrollTop=0;kaydet()}
+function goster(t,h){if(!h.startsWith("## "+t.replace(/\n/g,' ')+"\n"))h=YOL.akis(t,h);else h=YOL.temiz(YOL.metin(h));ad=t;teshisPanel(t);ham=h;bitti=new Set();kapali=new Set();$('baslik').textContent=t;$('sonuc').hidden=false;setTimeout(()=>yukle(),600);$('sonrow').hidden=true;ekranDurum(true);$('chat').scrollTop=0;kaydet()}
 
 function ekranDurum(a){ekranAcik=a;$('ekran').textContent=a?"Siyah ekranı gizle":"Siyah ekranı göster";$('ekran').classList.toggle('on',a);ciz()}
 const gecik=(f,ms=220)=>{let z;return()=>{clearTimeout(z);z=setTimeout(f,ms)}};
-const GRUP=["Tekli kurşun","Saplanmalar","Uzuv kopmaları","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar ve çatlaklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye","Organ nakli","Çeşitli kırıklar","Kalp"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
+const GRUP=["Tekli kurşun","Saplanmalar","Uzuv kopmaları","Çoklu yaralanma","Ameliyatlı kurşun","Kırıklar ve çatlaklar","Travma","Ameliyat","Dikiş rehberi","Madde krizleri","Tıbbi acil","İtfaiye","Organ nakli","Çeşitli kırıklar","Kalp","Darp ve incinme"],ESKI={"Ev yangını + içeride yaralı":"İtfaiye","Trafik kazası, araçta sıkışma":"İtfaiye","Kalp durması (CPR + ACLS)":"Tıbbi acil","Opioid doz aşımı":"Tıbbi acil"};
 SENARYOLAR.forEach(s=>s.g=s.g||ESKI[s.ad]||"Travma");
 const ac=s=>{if(ctl)return;$('vaka').value=s.ad;$('durum').textContent="";goster(s.ad,s.m.trim());$('sonuc').scrollIntoView({block:'start'})};
 function hazirCiz(){
@@ -593,8 +593,8 @@ function hazirCiz(){
 $('hf').oninput=gecik(hazirCiz);hazirCiz();
 const EKSIZ=new Set(["var","bir","iki","ile","icin","hasta","oldu","ama"]);
 function eslestir(q,filtre){
-  const w=norm(q).replace(/\bon kol/g,'onkol').split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
-  const kfq=/kafa|kranyal|cokme|bebek|temporal|epidural|rakun|battle|\bbos\b|le fort|politravma/.test(norm(q)),ck=/coklu|cift|birden|iki |dort|omurga|vertebra|servikal|lomber|torakal|chance|sakrum|koksiks|kuyruk|omurilik|burst|jefferson|odontoid|hangman|osteoporotik/.test(norm(q)),nk=/nakil|nakli|bagis|rejeksiyon|verici|donor|swap|kok hucre|kornea|beyin olumu/.test(norm(q)),H=SENARYOLAR.filter(s=>!s.sap&&(s.g!=="Organ nakli"||nk)&&(!s.kf||kfq)&&(s.g!=="Çeşitli kırıklar"||ck)&&(!filtre||filtre(s))).map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
+  const w=norm(q).replace(/\bon kol/g,'onkol').replace(/\b(el|ayak) bile/g,(m,x)=>x+'bilek '+x+' bile').split(/\W+/).filter(x=>x.length>2&&!EKSIZ.has(x));
+  const kfq=/kafa|kranyal|cokme|bebek|temporal|epidural|rakun|battle|\bbos\b|le fort|politravma/.test(norm(q)),ck=/coklu|cift|birden|iki |dort|omurga|vertebra|servikal|lomber|torakal|chance|sakrum|koksiks|kuyruk|omurilik|burst|jefferson|odontoid|hangman|osteoporotik/.test(norm(q)),dk=/darp|dayak|burkul|incin|ezil|kontuz|yumruk|tekme|sopa|zorlan|hamstring|asil|rotator|manset|ac eklem|akromiyo|kamci|whiplash|bel agri|bacak ezil|diz bag|capraz bag|lachman|ottawa/.test(norm(q)),nk=/nakil|nakli|bagis|rejeksiyon|verici|donor|swap|kok hucre|kornea|beyin olumu/.test(norm(q)),H=SENARYOLAR.filter(s=>!s.sap&&(s.g!=="Organ nakli"||nk)&&(!s.kf||kfq)&&(s.g!=="Çeşitli kırıklar"||ck)&&(s.g!=="Darp ve incinme"||dk)&&(!filtre||filtre(s))).map(s=>({s,h:norm(s.k+" "+s.ad).split(/\W+/).filter(y=>y.length>2&&!EKSIZ.has(y))}));
   const var_=(h,x)=>h.some(y=>y.startsWith(x.slice(0,5))||x.startsWith(y));
   const agirlik=w.map(x=>1/(1+H.filter(o=>var_(o.h,x)).length));
   let best=null,sk=0;

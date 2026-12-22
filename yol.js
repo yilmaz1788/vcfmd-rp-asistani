@@ -132,13 +132,70 @@ hemoglobin, trombosit, INR, fibrinojen, potasyum ve ısıyı kontrol eder.
 verilen her ünitenin numarasını, başlama ve bitiş saatini dosyaya yazar.
 `.trim().split('\n').map(x=>x[0]==='='?"## Kan nakli: "+x.slice(1):x[0]==='?'?"/do "+x.slice(1):"/me "+x);
 // kan ürünü verilen senaryolarda, o aşamadan hemen sonraya ayrıntılı nakil eklenir
+// vaka ağırlığı: A = masif kanama (eritrosit+TDP+trombosit dengeli), B = yalnızca eritrosit (gerekirse TDP/trombosit), C = kan ürünü yok
+function agirlik(ad,m){
+  const n=norm(ad),ic=/ic kanama/.test(n);
+  if(/darp|dayak|kafa travmasi|yuksekten dusme|omurga/.test(n)&&!ic)return"C";
+  if(/rejeksiyon/.test(n))return"C";
+  if(/karaciger nakli|kalp nakli|akciger nakli|kok hucre|kemik iligi|canli vericiden karaciger/.test(n))return"B";
+  if(/nakli|bagis/.test(n))return"C";
+  if(/fiskir|atardamar|kopan|politravma|taranma|bomba: (gogus|karin)/.test(n))return"A";
+  const bol=(n.match(/gogus|karin|pelvis|kasik|bacak|kol\b|omuz|boyun|kafa|yuz|sirt/g)||[]).length;
+  if(/ameliyatli/.test(n+" "+((window.SENARYOLAR.find(x=>x.ad===ad)||{}).g||"").toLowerCase()))return/gogus|karin|pelvis/.test(n)?"A":"B";
+  if(ic&&/gogus|karin|pelvis|kasik/.test(n))return"A";
+  if(ic&&bol>=3)return"A";
+  if(ic)return"B";
+  if(/(gogus|karin|pelvis).*\+.*(gogus|karin|pelvis|bacak)|taran/.test(n)&&/kursun|bicak/.test(n))return"A";
+  if(/tek kursun: (gogus|karin|boyun|sirt)/.test(n))return"B";
+  if(/kursun|bicak|kaza/.test(n)&&bol>=2&&!/yuz \+ kafa/.test(n))return"B";
+  if(/cok parcali/.test(n)&&/uyluk|kalca|pelvis|dort uzuv|cift bacak|femur/.test(n))return"B";
+  return"C";
+}
+const KS=(()=>{const o={};let c;for(const x of KAN){if(x.startsWith('## Kan nakli: ')){c=x.slice(14).split(' | ')[0];o[c]=[x]}else if(c)o[c].push(x)}return o})();
+function kanSec(ad,m,t){
+  const n=norm(ad+" "+m),adn=norm(ad);
+  const tdp=t==="A"||/varfarin|antikoag|koagulopati|dic|karaciger nakli|karaciger yetmez/.test(n);
+  const trom=t==="A"||/trombositopeni|antiagregan|losemi|kok hucre|kemik iligi|dic/.test(n);
+  const adlar=["İstem ve kan örneği","Çift kişi doğrulaması","Hat ve set hazırlığı","Eritrosit süspansiyonu verme"];
+  if(tdp)adlar.push("Taze donmuş plazma (TDP) verme");
+  if(trom)adlar.push("Trombosit verme");
+  adlar.push("İzlem ve reaksiyon","Bitiş ve takip");
+  const r=[];
+  for(const a of adlar){
+    for(let x of KS[a]){
+      if(t!=="A"){
+        if(/masif kanamada|masif transfüzyonda/.test(x))continue;
+        x=x.replace("0 Rh negatif eritrosit ve AB plazma ister","0 Rh negatif eritrosit ister");
+        if(!tdp&&!trom)x=x.replace("plazma ve trombosit","eritrosit");
+      }
+      r.push(x);
+    }
+  }
+  return r;
+}
+function duzelt(m,t){
+  if(t==="A")return m;
+  const o=[];
+  for(const l of m.split('\n')){
+    if(/Masif Transfüzyon Protokolü başlat/.test(l)){if(t==="B")o.push("/me Hb ve laktata göre kanama sürerse veya Hb 7 g/dL altına inerse eritrosit süspansiyonu verilmek üzere 2 ünite hazır tutturur.");continue}
+    if(/kan, plazma ve trombositi eşit|bir ünite kan, bir ünite plazma/.test(l)){if(t==="B")o.push("/me tansiyon düşerse önce ısıtılmış eritrosit süspansiyonunu verir; plazma ve trombosit endikasyonu yoktur.");continue}
+    if(/eritrosit ve taze donmuş plazma hazırlatıp/.test(l)){if(t==="B")o.push("/me gerekirse eritrosit hazırlatır, kanama sürüyorsa Traneksamik Asit verir.");continue}
+    if(/Transfüzyona rağmen tansiyon/.test(l)){if(t==="B")o.push("/do Eritrosit sonrası tansiyon ve hemoglobin yükseliyor mu?");continue}
+    if(/otolog transfüzyon cihazına/.test(l))continue;
+    if(t==="C"&&/kan ürünlerini ayırtır, çapraz karşılaştırma/.test(l)){o.push("/me kan grubu tayinini bankada kayıtlı tutturur, transfüzyon beklenmediği için ürün ayırtmaz; takıları, protezi ve lensleri çıkarttırır.");continue}
+    o.push(l);
+  }
+  return o.join('\n');
+}
 function kan(ad,m){
   if(m.includes('## Kan nakli: '))return m;
-  const s=m.split('\n');let i=s.findIndex(x=>/plazma|trombosit|Transfüzyon Protokolü|\bTDP\b/.test(x));
+  const t=agirlik(ad,m);m=duzelt(m,t);
+  if(t==="C")return m;
+  const s=m.split('\n');let i=s.findIndex(x=>/plazma|trombosit|eritrosit|Transfüzyon Protokolü|\bTDP\b/.test(x));
   if(i<0&&/kopan (kol|bacak|el|ayak)|kesilen bacak|ampütasyon|sıkışan (bacak|kol)/i.test(ad))i=s.findIndex(x=>/kan ürünlerini ayırtır/.test(x));
   if(i<0)return m;
   let j=s.findIndex((x,k)=>k>i&&x.startsWith('## '));if(j<0)j=s.length;
-  s.splice(j,0,...KAN);return s.join('\n');
+  s.splice(j,0,...kanSec(ad,m,t));return s.join('\n');
 }
 function sivi(ad,m,g,anahtar){
   if(g==="Dikiş rehberi"||g==="Ameliyat"||m.includes('## Sıvı: '))return m;
@@ -150,5 +207,16 @@ function sivi(ad,m,g,anahtar){
   s.splice(j,0,"## Sıvı: serum / bolus / Ringer | Paramedik",...r[1].map(x=>"/me "+x));
   return s.join('\n');
 }
-window.YOL={satir,metin:t=>t.split('\n').map(satir).join('\n'),KAN,sivi:(ad,m,g,k)=>kan(ad,sivi(ad,m,g,k)),akis:(ad,m)=>{const s=window.SENARYOLAR.find(x=>x.ad===ad);return YOL.metin(YOL.sivi(ad,m,s&&s.g,s&&s.k))}};
+// aynı uzun /me satırı bir senaryoda ikinci kez yazılmaz; boş kalan aşama başlığı atılır
+function temiz(m){
+  const g=new Set(),o=[];
+  for(const l of m.split('\n')){
+    if(l.startsWith('/me ')&&l.length>45){if(g.has(l))continue;g.add(l)}
+    if(l.startsWith('## ')&&o.length&&o[o.length-1].startsWith('## '))o.pop();
+    o.push(l);
+  }
+  while(o.length&&o[o.length-1].startsWith('## '))o.pop();
+  return o.join('\n');
+}
+window.YOL={agirlik,temiz,satir,metin:t=>t.split('\n').map(satir).join('\n'),KAN,sivi:(ad,m,g,k)=>kan(ad,sivi(ad,m,g,k)),akis:(ad,m)=>{const s=window.SENARYOLAR.find(x=>x.ad===ad);return temiz(YOL.metin(YOL.sivi(ad,m,s&&s.g,s&&s.k)))}};
 })();

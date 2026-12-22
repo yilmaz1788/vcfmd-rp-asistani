@@ -1,0 +1,654 @@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Saldırgan hâlâ orada mı, polis geldi mi?
+/me nitril eldiven ve maske takıp hastaya yaklaşır, kendini tanıtır, ağrısını sorar.
+/do Bilinç açık mı? Bilinç kaybı, kusma, çift görme, baş dönmesi var mı?
+/me hava yolu, solunum ve nabzı kontrol eder, ABCDE sırasıyla baştan ayağa travma muayenesi yapar.
+/me SpO2, nabız, tansiyon, solunum sayısı ve kan şekerine bakar.
+/do Nabız, tansiyon, satürasyon ve solunum sayısı normal sınırlarda mı?
+/me ne ile, nereye, kaç kez vurulduğunu ve vurulduktan sonraki şikâyetleri sorup adli olay olarak not eder.
+## Saha: yüzeyel yaralar | Paramedik
+/me kanayan sıyrıkları steril gazlı bezle 5 dakika bastırır, kanamanın durduğunu görür.
+/me şişen ve morarmış bölgelere soğuk kompres koyar.
+/do Baş, boyun, göğüs veya karında ağrı, bilinç kaybı, kusma var mı? Hayır, yalnızca yüzeyel yaralar.
+/me hastayı oturur pozisyonda acile nakil için sedyeye alır.
+## Acil servis muayenesi | Uzman Doktor
+/me baştan ayağa ekimoz, şişlik, sıyrık, kesik ve hassas noktaları sırayla muayene eder.
+/me kafa derisini, yüzü, burun kemiğini ve çeneyi palpe eder; göz hareketlerini ve görmeyi kontrol eder.
+/do Boyun omurgasında orta hat hassasiyeti, nörolojik defisit veya bilinç değişikliği var mı? Hayır.
+/me göğüs kafesine iki yandan sıkıştırma yapıp kaburga hassasiyeti arar, akciğeri dinler.
+/me karnı dört kadranda palpe eder, kas gerginliği ve defans olmadığını görür.
+/me uzuvların hareket açıklığını, nabzını ve hissini kontrol eder.
+/do Kırık, ciddi iç organ yaralanması veya kafa travması bulgusu yok. Röntgen gerekli mi?
+/me kırık şüphesi olan hassas noktaya direkt grafi ister, sonuçta kırık görmez.
+## Pansuman: sıyrıklar ve yüzeyel yaralar | Hemşire / Doktor
+/me ellerini yıkayıp steril eldiven giyer, pansuman arabasını yaklaştırır, hastaya işlemi anlatır.
+/me yaranın çevresindeki kanı ve kiri serum fizyolojik ile ıslattığı gazlı bezle içten dışa temizler.
+/me yara içini 20 mL şırınga ve 18G kateterle 250-500 mL serum fizyolojikle basınçla yıkar.
+/me yaranın içinde yabancı cisim, cam, çakıl veya kir artığı olup olmadığını steril cımbızla kontrol eder.
+/me yara çevresini Povidon-iyot ile merkezden dışa doğru boyar, yaranın içine sürmez.
+/me yüzeyel sıyrığa Bacitracin merhemi sürer, üstüne yağlı gazlı bez (Vazelinli tül) koyar.
+/me üstünü steril kuru kompresle örter, yapışkan flasterle veya sargı bezi ile sabitler.
+/me pansuman tarihini ve saatini pansumanın üstüne yazar.
+/do Pansuman sızdırıyor mu, çevresinde kızarıklık veya ısı artışı var mı?
+/me evde pansumanın her gün veya ıslandığında yenilenmesini, 48 saat suya sokmamasını anlatır.
+## Analjezi ve gözlem | Uzman Doktor
+/me Parasetamol 1 gram ve Ibuprofen 400 mg ağızdan verir.
+/me ekimozlu bölgeye ilk 48 saat 20 dakika soğuk, sonra ılık kompres uygulamasını anlatır.
+/me tetanos aşı durumunu sorar, 10 yıldan fazlaysa Tdap yapar.
+/me 2 saat gözlemler, vital bulgular stabil kalır.
+## Adli işlem ve rapor | Doktor
+/me yaralanmaların yerini, boyutunu, rengini ve şeklini vücut şemasında tek tek işaretleyip adli rapora yazar.
+/me hastanın anlattığı olayı, saati ve fail bilgisini hasta beyanı olarak kaydeder.
+/me yaraları fotoğraflatıp cetvelle ölçekler, hasta onamıyla dosyaya ekler.
+/me iş göremezlik süresini ve basit tıbbi müdahaleyle giderilip giderilemediğini rapora işler.
+/me VCPD'ye bildirim formunu doldurup raporu teslim eder.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me gece boyunca kusma, şiddetli baş ağrısı, bilinç bulanıklığı, karın ağrısı veya idrarda kan olursa hemen dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Saldırgan hâlâ orada mı, polis geldi mi?
+/me nitril eldiven ve maske takıp hastaya yaklaşır, kendini tanıtır, ağrısını sorar.
+/do Bilinç açık mı? Bilinç kaybı, kusma, çift görme, baş dönmesi var mı?
+/me hava yolu, solunum ve nabzı kontrol eder, ABCDE sırasıyla baştan ayağa travma muayenesi yapar.
+/me SpO2, nabız, tansiyon, solunum sayısı ve kan şekerine bakar.
+/do Nabız, tansiyon, satürasyon ve solunum sayısı normal sınırlarda mı?
+/me ne ile, nereye, kaç kez vurulduğunu ve vurulduktan sonraki şikâyetleri sorup adli olay olarak not eder.
+## Saha: yüz ve burun | Paramedik
+/me hastayı öne eğik oturtup kanın yutulmasını önler, burun kanatlarını başparmak ve işaret parmağıyla 10 dakika sıkıştırır.
+/me kaş ve dudaktaki kesikleri steril nemli gazlı bezle bastırarak kanamayı durdurur.
+/me boyun omurgasında hassasiyet olmadığını görür, gerekirse boyunluk takar.
+/do Burun şekli bozuk mu? Dişler yerinde mi? Çene kapanıyor mu?
+## Acil servis: yüz muayenesi | Uzman Doktor
+/me burun köprüsünü, orbita kenarlarını, zigoma ve çeneyi iki elle karşılaştırmalı palpe eder, krepitasyon arar.
+/me göz hareketlerini (yukarı bakışta kısıtlama), çift görmeyi ve infraorbital his kaybını sorar.
+/me burun içine rinoskop ve ışıkla bakıp septumda mavi-mor şişlik (septal hematom) olup olmadığına bakar.
+/do Septumda hematom var mı? Burun kıkırdağı kırık mı?
+/me septal hematom varsa kıkırdak nekrozunu önlemek için hemen insizyonla boşaltır; yoksa burun içine nemli pamukla %0,05 Oksimetazolin koyup bekletir.
+/me kanama sürerse iki burun deliğine Merocel ile anterior tampon koyar, antibiyotik başlar.
+/me yüz kemikleri için kontrastsız yüz BT'si ister; kırık varsa Plastik ve KBB'ye danışır.
+## Yara temizliği ve dikiş: kaş / dudak kesiği | Uzman Doktor
+/me yara kenarlarını ve derinliğini steril cımbızla yoklayıp tendon, kas ve kemik açığa çıkıp çıkmadığına bakar.
+/do Yara temiz mi, kirli mi? Kaç saatlik? Kenarlar canlı mı?
+/me %1 Lidokain'i (adrenalinsiz veya adrenalinli) yara kenarlarından 25-27G iğneyle ince ince infiltre eder, 3-5 dakika bekler.
+/me yarayı 500 mL serum fizyolojikle basınçla yıkar, ölü doku ve kir artığı varsa Adson cımbız ve Iris makasıyla kenarlardan 1-2 mm alır.
+/me çevresini Povidon-iyot ile boyayıp delikli steril örtü serer.
+/me 5-0 Prolene (kaşta kılı kesmeden, ince) ile aralıklı basit dikiş koyar; dikişleri kenarları hafif dışa bakacak şekilde, aralarında 5 mm boşlukla atar.
+/me kanamayı kompresle basıp durdurur, yaranın son halini kontrol eder.
+/me Bacitracin sürüp steril pansumanla kapatır, dikişlerin alınma gününü (yüz 5. gün, gövde ve uzuv 10-14. gün) hastaya yazar.
+## Pansuman: yüz yarası ve burun | Hemşire / Doktor
+/me ellerini yıkayıp steril eldiven giyer, pansuman arabasını yaklaştırır, hastaya işlemi anlatır.
+/me yaranın çevresindeki kanı ve kiri serum fizyolojik ile ıslattığı gazlı bezle içten dışa temizler.
+/me yara içini 20 mL şırınga ve 18G kateterle 250-500 mL serum fizyolojikle basınçla yıkar.
+/me yaranın içinde yabancı cisim, cam, çakıl veya kir artığı olup olmadığını steril cımbızla kontrol eder.
+/me yara çevresini Povidon-iyot ile merkezden dışa doğru boyar, yaranın içine sürmez.
+/me yüzeyel sıyrığa Bacitracin merhemi sürer, üstüne yağlı gazlı bez (Vazelinli tül) koyar.
+/me üstünü steril kuru kompresle örter, yapışkan flasterle veya sargı bezi ile sabitler.
+/me pansuman tarihini ve saatini pansumanın üstüne yazar.
+/do Pansuman sızdırıyor mu, çevresinde kızarıklık veya ısı artışı var mı?
+/me evde pansumanın her gün veya ıslandığında yenilenmesini, 48 saat suya sokmamasını anlatır.
+## Burun kırığı ve sonrası | Uzman Doktor
+/me burun kırığında şişlik inince (3-5 gün) KBB kontrolünde redüksiyon için randevu verir.
+/me burun üzerine buz, başı yüksek yastıkla uyumayı, burun silmemeyi anlatır.
+/me Parasetamol, Ibuprofen ve Bacitracin yazar.
+## Adli işlem ve rapor | Doktor
+/me yaralanmaların yerini, boyutunu, rengini ve şeklini vücut şemasında tek tek işaretleyip adli rapora yazar.
+/me hastanın anlattığı olayı, saati ve fail bilgisini hasta beyanı olarak kaydeder.
+/me yaraları fotoğraflatıp cetvelle ölçekler, hasta onamıyla dosyaya ekler.
+/me iş göremezlik süresini ve basit tıbbi müdahaleyle giderilip giderilemediğini rapora işler.
+/me VCPD'ye bildirim formunu doldurup raporu teslim eder.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me dikişlerin 5. günde alınacağını, kan pıhtısı gelirse bastırmasını, ateş ve kızarıklıkta dönmesini anlatır.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Saldırgan hâlâ orada mı, polis geldi mi?
+/me nitril eldiven ve maske takıp hastaya yaklaşır, kendini tanıtır, ağrısını sorar.
+/do Bilinç açık mı? Bilinç kaybı, kusma, çift görme, baş dönmesi var mı?
+/me hava yolu, solunum ve nabzı kontrol eder, ABCDE sırasıyla baştan ayağa travma muayenesi yapar.
+/me SpO2, nabız, tansiyon, solunum sayısı ve kan şekerine bakar.
+/do Nabız, tansiyon, satürasyon ve solunum sayısı normal sınırlarda mı?
+/me ne ile, nereye, kaç kez vurulduğunu ve vurulduktan sonraki şikâyetleri sorup adli olay olarak not eder.
+## Saha: göğüs | Paramedik
+/me gömleği keserek göğsü açar, ön, yan ve arka yüzü şişlik ve ekimoz yönünden tarar.
+/me iki akciğeri stetoskopla üstten ve alttan dinleyip solunum seslerini karşılaştırır.
+/do Solunum sesleri eşit mi? Boyun venleri dolgun mu? Trakea orta hatta mı?
+/me kaburgalara yandan sıkıştırma yapıp krepitasyon ve nokta hassasiyetini kontrol eder.
+/me NRB maskeyle 10-15 L/dk oksijen verir, ağrı için Fentanil uygular, hastayı yarı oturur taşır.
+## Acil servis: tanı | Uzman Doktor
+/me E-FAST ile iki göğüs boşluğunda sıvı ve akciğer kayması (lung sliding) ile pnömotoraksı tarar, kalp çevresine bakar.
+/do Pnömotoraks, hemotoraks veya perikardiyal sıvı var mı? Hayır.
+/me ayakta PA akciğer grafisi çektirir; kaburga kırığı için oblik kaburga grafisi ekler.
+/me troponin ve EKG ile kalp kontüzyonunu dışlar.
+/me kırık kaburgaların sayısını, yelken göğüs olup olmadığını ve akciğer kontüzyonunu not eder.
+/me kırık görünmeyen ama nokta hassasiyeti olan alanı 'kaburga çatlağı' olarak değerlendirir (grafi her çatlağı göstermez).
+## Ağrı kontrolü ve solunum egzersizi | Uzman Doktor
+/me Parasetamol 1 g ve Naproxen 500 mg ağızdan verir, mide koruması için Famotidine ekler.
+/me ağrı yetersizse ağrılı kaburga düzeyinde interkostal sinir bloğu yapar: kaburganın alt kenarından 3-5 mL %0,5 Bupivakain.
+/me Lidokain yamayı ağrılı bölgeye yapıştırır.
+/me insentif spirometreyi gösterip saatte 10 derin nefes alıp öksürmesini söyler, göğsü sıkı bandajlamaz.
+/me 2-4 saat gözlem sonrası tekrar SpO2 ve solunum sesi bakar, kötüleşme olmaz.
+## Pansuman: göğüs duvarı sıyrıkları | Hemşire / Doktor
+/me ellerini yıkayıp steril eldiven giyer, pansuman arabasını yaklaştırır, hastaya işlemi anlatır.
+/me yaranın çevresindeki kanı ve kiri serum fizyolojik ile ıslattığı gazlı bezle içten dışa temizler.
+/me yara içini 20 mL şırınga ve 18G kateterle 250-500 mL serum fizyolojikle basınçla yıkar.
+/me yaranın içinde yabancı cisim, cam, çakıl veya kir artığı olup olmadığını steril cımbızla kontrol eder.
+/me yara çevresini Povidon-iyot ile merkezden dışa doğru boyar, yaranın içine sürmez.
+/me yüzeyel sıyrığa Bacitracin merhemi sürer, üstüne yağlı gazlı bez (Vazelinli tül) koyar.
+/me üstünü steril kuru kompresle örter, yapışkan flasterle veya sargı bezi ile sabitler.
+/me pansuman tarihini ve saatini pansumanın üstüne yazar.
+/do Pansuman sızdırıyor mu, çevresinde kızarıklık veya ısı artışı var mı?
+/me evde pansumanın her gün veya ıslandığında yenilenmesini, 48 saat suya sokmamasını anlatır.
+## Adli işlem ve rapor | Doktor
+/me yaralanmaların yerini, boyutunu, rengini ve şeklini vücut şemasında tek tek işaretleyip adli rapora yazar.
+/me hastanın anlattığı olayı, saati ve fail bilgisini hasta beyanı olarak kaydeder.
+/me yaraları fotoğraflatıp cetvelle ölçekler, hasta onamıyla dosyaya ekler.
+/me iş göremezlik süresini ve basit tıbbi müdahaleyle giderilip giderilemediğini rapora işler.
+/me VCPD'ye bildirim formunu doldurup raporu teslim eder.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me pnömoni riskine karşı derin nefes ve yürüyüşü, nefes darlığı, kanlı balgam veya artan ağrıda dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Saldırgan hâlâ orada mı, polis geldi mi?
+/me nitril eldiven ve maske takıp hastaya yaklaşır, kendini tanıtır, ağrısını sorar.
+/do Bilinç açık mı? Bilinç kaybı, kusma, çift görme, baş dönmesi var mı?
+/me hava yolu, solunum ve nabzı kontrol eder, ABCDE sırasıyla baştan ayağa travma muayenesi yapar.
+/me SpO2, nabız, tansiyon, solunum sayısı ve kan şekerine bakar.
+/do Nabız, tansiyon, satürasyon ve solunum sayısı normal sınırlarda mı?
+/me ne ile, nereye, kaç kez vurulduğunu ve vurulduktan sonraki şikâyetleri sorup adli olay olarak not eder.
+## Saha: kafa | Paramedik
+/me kalem fenerle iki göz bebeğinin boyutunu ve ışığa tepkisini kontrol eder.
+/me göz açma, sözel yanıt ve motor yanıt ile Glasgow skorunu hesaplar.
+/do Glasgow 15 mi? Bilinç kaybı oldu mu, kaç dakika? Amnezi var mı?
+/me saçlı deriyi parmaklarıyla tarayıp kırık, çökme ve ele gelen şişlik arar.
+/do Kulak veya burundan kan ya da berrak sıvı geliyor mu?
+/me başı 30 derece yükseltip boyunluk takar, saçlı deri kanamasına bası yapar.
+## Acil servis: kafa muayenesi ve BT kararı | Uzman Doktor
+/me kranyal sinirleri, yürüyüşü, parmak-burun testini ve Romberg'i muayene eder.
+/me Kanada Kafa BT Kuralı'na göre değerlendirir: 65 yaş üstü, Glasgow 15'in altı 2 saatte, kırık şüphesi, 2'den fazla kusma, tehlikeli mekanizma.
+/do BT kriterlerinden biri var mı? Hayır: 2 saat gözlem planlanır. Evet: kontrastsız beyin BT'si.
+/me kusma, baş ağrısı ve bilinç değişikliği olduğu için kontrastsız beyin BT'si çektirir.
+/do BT'de kanama, kırık veya orta hat kayması var mı? Hayır.
+/me kan alkol düzeyini ve kan şekerini bakar, antikoagülan veya antiagregan kullanımını sorar.
+## Gözlem ve sarsıntı (konküsyon) bakımı | Uzman Doktor
+/me 2 saat arayla Glasgow ve pupilleri izler, durumda değişiklik olmaz.
+/me bulantı için Ondansetron 4 mg ağızdan verir, baş ağrısına Parasetamol verir; NSAİİ'den kaçındırır.
+/me ilk 24 saat uyandırılarak bilinç kontrolünü ve eşlik edecek bir yakınının olmasını sağlar.
+/me ekran, alkol ve ağır efordan 2 hafta kaçınmasını söyler.
+## Pansuman: saçlı deri yarası ve yüz | Hemşire / Doktor
+/me ellerini yıkayıp steril eldiven giyer, pansuman arabasını yaklaştırır, hastaya işlemi anlatır.
+/me yaranın çevresindeki kanı ve kiri serum fizyolojik ile ıslattığı gazlı bezle içten dışa temizler.
+/me yara içini 20 mL şırınga ve 18G kateterle 250-500 mL serum fizyolojikle basınçla yıkar.
+/me yaranın içinde yabancı cisim, cam, çakıl veya kir artığı olup olmadığını steril cımbızla kontrol eder.
+/me yara çevresini Povidon-iyot ile merkezden dışa doğru boyar, yaranın içine sürmez.
+/me yüzeyel sıyrığa Bacitracin merhemi sürer, üstüne yağlı gazlı bez (Vazelinli tül) koyar.
+/me üstünü steril kuru kompresle örter, yapışkan flasterle veya sargı bezi ile sabitler.
+/me pansuman tarihini ve saatini pansumanın üstüne yazar.
+/do Pansuman sızdırıyor mu, çevresinde kızarıklık veya ısı artışı var mı?
+/me evde pansumanın her gün veya ıslandığında yenilenmesini, 48 saat suya sokmamasını anlatır.
+## Adli işlem ve rapor | Doktor
+/me yaralanmaların yerini, boyutunu, rengini ve şeklini vücut şemasında tek tek işaretleyip adli rapora yazar.
+/me hastanın anlattığı olayı, saati ve fail bilgisini hasta beyanı olarak kaydeder.
+/me yaraları fotoğraflatıp cetvelle ölçekler, hasta onamıyla dosyaya ekler.
+/me iş göremezlik süresini ve basit tıbbi müdahaleyle giderilip giderilemediğini rapora işler.
+/me VCPD'ye bildirim formunu doldurup raporu teslim eder.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me kafa travması bilgi formunu verir; şiddetli baş ağrısı, tekrarlayan kusma, nöbet, kol-bacakta güçsüzlük, çift görme, bilinç bulanıklığı olursa hemen dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Saldırgan hâlâ orada mı, polis geldi mi?
+/me nitril eldiven ve maske takıp hastaya yaklaşır, kendini tanıtır, ağrısını sorar.
+/do Bilinç açık mı? Bilinç kaybı, kusma, çift görme, baş dönmesi var mı?
+/me hava yolu, solunum ve nabzı kontrol eder, ABCDE sırasıyla baştan ayağa travma muayenesi yapar.
+/me SpO2, nabız, tansiyon, solunum sayısı ve kan şekerine bakar.
+/do Nabız, tansiyon, satürasyon ve solunum sayısı normal sınırlarda mı?
+/me ne ile, nereye, kaç kez vurulduğunu ve vurulduktan sonraki şikâyetleri sorup adli olay olarak not eder.
+## Saha: karın | Paramedik
+/me gömleği açıp karnı ekimoz, şişlik ve ayakkabı izi (tekme izi) yönünden inceler.
+/do Karında şişlik, defans ve rijidite var mı? Omuza yayılan ağrı (Kehr belirtisi) var mı?
+/me tansiyon ve nabzı 5 dakikada bir tekrarlar, damar yolu açıp serum fizyolojik takar.
+/me hastayı sırtüstü, dizleri bükülü yatırıp sedyeye alır, oksijen verir.
+## Acil servis: karın değerlendirmesi | Uzman Doktor
+/me karnı dört kadranda hafif ve derin palpe eder, rebound, defans ve karın duvarı ekimozunu not eder.
+/me E-FAST ile Morison cebi, dalak çevresi, Douglas boşluğu ve perikardı serbest sıvı yönünden tarar.
+/do Serbest sıvı var mı? Hayır.
+/me tam kan sayımı, amilaz-lipaz, karaciğer enzimleri, kreatinin, idrar tahlili ve kan grubu ister; hemoglobin 13, idrarda kan yok.
+/me hemodinami stabil olduğu için karın hassasiyeti sürerse kontrastlı karın BT'si ister.
+/do BT'de organ yaralanması veya serbest sıvı var mı? Hayır.
+## Gözlem | Uzman Doktor
+/me 4-6 saat gözlem planlar; 2 saatte bir muayene eder, hemoglobini 6 saat sonra tekrar ölçer.
+/me oral almayı kısıtlayıp izotonik sıvı verir, ağrıyı Parasetamol ile kontrol eder; NSAİİ ve opioidden kaçınır (muayeneyi maskeler).
+/me Hb düşmediğini ve karnın yumuşak kaldığını görüp taburcu kararı verir.
+## Pansuman: karın duvarı sıyrıkları | Hemşire / Doktor
+/me ellerini yıkayıp steril eldiven giyer, pansuman arabasını yaklaştırır, hastaya işlemi anlatır.
+/me yaranın çevresindeki kanı ve kiri serum fizyolojik ile ıslattığı gazlı bezle içten dışa temizler.
+/me yara içini 20 mL şırınga ve 18G kateterle 250-500 mL serum fizyolojikle basınçla yıkar.
+/me yaranın içinde yabancı cisim, cam, çakıl veya kir artığı olup olmadığını steril cımbızla kontrol eder.
+/me yara çevresini Povidon-iyot ile merkezden dışa doğru boyar, yaranın içine sürmez.
+/me yüzeyel sıyrığa Bacitracin merhemi sürer, üstüne yağlı gazlı bez (Vazelinli tül) koyar.
+/me üstünü steril kuru kompresle örter, yapışkan flasterle veya sargı bezi ile sabitler.
+/me pansuman tarihini ve saatini pansumanın üstüne yazar.
+/do Pansuman sızdırıyor mu, çevresinde kızarıklık veya ısı artışı var mı?
+/me evde pansumanın her gün veya ıslandığında yenilenmesini, 48 saat suya sokmamasını anlatır.
+## Adli işlem ve rapor | Doktor
+/me yaralanmaların yerini, boyutunu, rengini ve şeklini vücut şemasında tek tek işaretleyip adli rapora yazar.
+/me hastanın anlattığı olayı, saati ve fail bilgisini hasta beyanı olarak kaydeder.
+/me yaraları fotoğraflatıp cetvelle ölçekler, hasta onamıyla dosyaya ekler.
+/me iş göremezlik süresini ve basit tıbbi müdahaleyle giderilip giderilemediğini rapora işler.
+/me VCPD'ye bildirim formunu doldurup raporu teslim eder.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me gecikmiş dalak kanaması riskine karşı 1-2 hafta ağır efor yapmamasını, artan karın ağrısı, baş dönmesi, soğuk terleme, siyah dışkı olursa hemen dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Saldırgan hâlâ orada mı, polis geldi mi?
+/me nitril eldiven ve maske takıp hastaya yaklaşır, kendini tanıtır, ağrısını sorar.
+/do Bilinç açık mı? Bilinç kaybı, kusma, çift görme, baş dönmesi var mı?
+/me hava yolu, solunum ve nabzı kontrol eder, ABCDE sırasıyla baştan ayağa travma muayenesi yapar.
+/me SpO2, nabız, tansiyon, solunum sayısı ve kan şekerine bakar.
+/do Nabız, tansiyon, satürasyon ve solunum sayısı normal sınırlarda mı?
+/me ne ile, nereye, kaç kez vurulduğunu ve vurulduktan sonraki şikâyetleri sorup adli olay olarak not eder.
+## Saha: darbe alanları | Paramedik
+/me kolu ve sırtı açıp çift çizgili 'tramvay hattı' ekimozlarını, şişliği ve açık yaraları tarar.
+/me elin renk, sıcaklık, kapiller dolum ve radial nabzını kontrol eder.
+/do Parmakları oynatabiliyor mu? Hissi normal mi? Kol gergin ve çok mu ağrılı?
+/me açık yaraları steril bezle kapatır, kolu askıya alıp soğuk kompres koyar, damar yolu açar.
+## Acil servis: ezilme ve kompartman muayenesi | Uzman Doktor
+/me şişen ön kolu ve elini palpe eder; kas kompartmanlarında gerginlik ve pasif parmak gerdirmede ağrıyı sorar.
+/do Pasif gerdirmede ağrı artıyor mu, ağrı dış görünümle orantısız mı (kompartman sendromu şüphesi)? Hayır.
+/me grafi çeker, ön kol ve kaburgalarda kırık görmez.
+/me kreatin kinaz, kreatinin, potasyum ve idrar tahlili ister (rabdomiyoliz); CK normal sınırın 5 katının altında.
+/me vücut yüzeyinin büyük kısmında ezilme olsaydı IV sıvı ve idrar takibi planlayacağını not eder, bu hastada gerekmez.
+/me büyük hematomu USG ile ölçer, boşaltma gerektirmediğine karar verir.
+## Pansuman: ezilmiş yara ve hematom | Hemşire / Doktor
+/me ellerini yıkayıp steril eldiven giyer, pansuman arabasını yaklaştırır, hastaya işlemi anlatır.
+/me yaranın çevresindeki kanı ve kiri serum fizyolojik ile ıslattığı gazlı bezle içten dışa temizler.
+/me yara içini 20 mL şırınga ve 18G kateterle 250-500 mL serum fizyolojikle basınçla yıkar.
+/me yaranın içinde yabancı cisim, cam, çakıl veya kir artığı olup olmadığını steril cımbızla kontrol eder.
+/me yara çevresini Povidon-iyot ile merkezden dışa doğru boyar, yaranın içine sürmez.
+/me yüzeyel sıyrığa Bacitracin merhemi sürer, üstüne yağlı gazlı bez (Vazelinli tül) koyar.
+/me üstünü steril kuru kompresle örter, yapışkan flasterle veya sargı bezi ile sabitler.
+/me pansuman tarihini ve saatini pansumanın üstüne yazar.
+/do Pansuman sızdırıyor mu, çevresinde kızarıklık veya ısı artışı var mı?
+/me evde pansumanın her gün veya ıslandığında yenilenmesini, 48 saat suya sokmamasını anlatır.
+## Analjezi ve takip | Uzman Doktor
+/me Parasetamol ve Naproxen verir, soğuk kompres ve elevasyonu anlatır.
+/me elastik bandajı gevşek sarar, parmak ucunun morarmasında gevşetmesini söyler.
+/me 24 saat içinde kompartman ve yara kontrolü için tekrar gelmesini planlar.
+## Adli işlem ve rapor | Doktor
+/me yaralanmaların yerini, boyutunu, rengini ve şeklini vücut şemasında tek tek işaretleyip adli rapora yazar.
+/me hastanın anlattığı olayı, saati ve fail bilgisini hasta beyanı olarak kaydeder.
+/me yaraları fotoğraflatıp cetvelle ölçekler, hasta onamıyla dosyaya ekler.
+/me iş göremezlik süresini ve basit tıbbi müdahaleyle giderilip giderilemediğini rapora işler.
+/me VCPD'ye bildirim formunu doldurup raporu teslim eder.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me parmaklarda uyuşma, renk değişimi veya orantısız ağrıda hemen dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Saldırgan hâlâ orada mı, polis geldi mi?
+/me nitril eldiven ve maske takıp hastaya yaklaşır, kendini tanıtır, ağrısını sorar.
+/do Bilinç açık mı? Bilinç kaybı, kusma, çift görme, baş dönmesi var mı?
+/me hava yolu, solunum ve nabzı kontrol eder, ABCDE sırasıyla baştan ayağa travma muayenesi yapar.
+/me SpO2, nabız, tansiyon, solunum sayısı ve kan şekerine bakar.
+/do Nabız, tansiyon, satürasyon ve solunum sayısı normal sınırlarda mı?
+/me ne ile, nereye, kaç kez vurulduğunu ve vurulduktan sonraki şikâyetleri sorup adli olay olarak not eder.
+## Saha: ağız ve diş | Paramedik
+/me ağız içini ışık ve aspiratörle temizler, gevşek dişleri ve parçaları kontrol eder.
+/me çıkan dişi kökünden değil kuronundan tutar, sütle veya serum fizyolojikle nemli kapta saklar, kuru bırakmaz.
+/me dudak yırtığına steril nemli gazlı bezle bası yapar.
+/do Dişler birbirine kapanıyor mu? Çene yana kayıyor mu?
+## Acil servis: diş ve çene muayenesi | Uzman Doktor
+/me dişleri tek tek yoklayıp mobilite, sınıflama ve kırık seviyesini (mine, dentin, pulpa) not eder.
+/me çeneyi iki elle palpe edip basamak oluşumu, krepitasyon ve ağız açma kısıtlığı arar.
+/me panoramik grafi veya çene BT'si çektirir.
+/do Mandibula kırığı var mı? Hayır, yalnızca diş kırığı ve avülsiyon.
+/me avülse dişi 30 dakika içinde alveole yerleştirir, süt içinde bekletilmişse yıkamadan yerine oturtur, Diş Hekimi'ne ateller.
+/me dudak yırtığını Lidokain sonrası kırmızı hattı eşleştirerek 5-0 Vicryl Rapide ile mukozaya, 6-0 Prolene ile cilde diker.
+## Enfeksiyon ve ağrı önleme | Uzman Doktor
+/me Penicillin V verir, Chlorhexidine gargarayı yazar, sıcak ve sert yemekten kaçındırır.
+/me Tdap durumunu sorar.
+## Pansuman: ağız ve çene çevresi | Hemşire / Doktor
+/me ellerini yıkayıp steril eldiven giyer, pansuman arabasını yaklaştırır, hastaya işlemi anlatır.
+/me yaranın çevresindeki kanı ve kiri serum fizyolojik ile ıslattığı gazlı bezle içten dışa temizler.
+/me yara içini 20 mL şırınga ve 18G kateterle 250-500 mL serum fizyolojikle basınçla yıkar.
+/me yaranın içinde yabancı cisim, cam, çakıl veya kir artığı olup olmadığını steril cımbızla kontrol eder.
+/me yara çevresini Povidon-iyot ile merkezden dışa doğru boyar, yaranın içine sürmez.
+/me yüzeyel sıyrığa Bacitracin merhemi sürer, üstüne yağlı gazlı bez (Vazelinli tül) koyar.
+/me üstünü steril kuru kompresle örter, yapışkan flasterle veya sargı bezi ile sabitler.
+/me pansuman tarihini ve saatini pansumanın üstüne yazar.
+/do Pansuman sızdırıyor mu, çevresinde kızarıklık veya ısı artışı var mı?
+/me evde pansumanın her gün veya ıslandığında yenilenmesini, 48 saat suya sokmamasını anlatır.
+## Adli işlem ve rapor | Doktor
+/me yaralanmaların yerini, boyutunu, rengini ve şeklini vücut şemasında tek tek işaretleyip adli rapora yazar.
+/me hastanın anlattığı olayı, saati ve fail bilgisini hasta beyanı olarak kaydeder.
+/me yaraları fotoğraflatıp cetvelle ölçekler, hasta onamıyla dosyaya ekler.
+/me iş göremezlik süresini ve basit tıbbi müdahaleyle giderilip giderilemediğini rapora işler.
+/me VCPD'ye bildirim formunu doldurup raporu teslim eder.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me Diş Hekimi kontrolünü 24 saat içinde planlar.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: ayak bileği | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me yaralının ayakkabısını ve çorabını kesmeden çıkarıp ayağı elevasyona alır.
+/me ayak bileğinin etrafında lateral malleol önünde şişlik ve ekimoz arar.
+/me dış yan bağ üzerine buz torbası koyup vakum veya hava atel ile sabitler, hastayı ağrı ile yürütmez, sedye ile taşır.
+## Teşhis: Ottawa ayak bileği kuralları | Uzman Doktor
+/me ağrılı bölgeyi sırayla palpe eder: lateral malleol arka kenarı (6 cm), medial malleol arka kenarı (6 cm), 5. metatars tabanı, navikular kemik.
+/do Bu dört noktadan biri hassas mı veya hasta ayağına dört adım basamıyor mu?
+/me kemik hassasiyeti ve yük verememe varsa ayak bileği ve ayak grafisi (AP, lateral, mortis) ister; yoksa grafiye gerek duymaz.
+/me proksimal fibulayı diz altında palpe edip Maisonneuve kırığı olasılığını dışlar.
+/do Grafide malleol kırığı, sindesmoz açılması veya 5. metatars tabanı kırığı var mı? Hayır.
+## Teşhis: bağ stabilitesi testleri | Ortopedi / Uzman Doktor
+/me hastayı oturtup dizini 90 derece bükerek baldırı ve ayağı gevşetir.
+/me ön çekmece testi: tibiayı sabitleyip topuğu öne çeker, öne kayma ve karşı taraftan fazla gevşeklik anterior talofibular bağ (ATFL) yırtığını gösterir.
+/me talar tilt testi: ayağı nötr tutup inversiyona zorlar, kalkaneofibular bağ (CFL) gevşekliği aranır.
+/me sindesmoz için 'squeeze testi' (baldırı orta düzeyde sıkma) ve dış rotasyon stres testi yapar.
+/do Ön çekmece (+), talar tilt (+/-), sıkma testi (-). Dereceleme?
+/me dereceyi belirler: derece I (bağ gerilmesi, mikroskobik yırtık, şişlik hafif, yük verir), derece II (kısmi yırtık, ekimoz ve orta gevşeklik, yük vermek ağrılı), derece III (tam yırtık, belirgin gevşeklik, yük veremez).
+## Atel ve bandaj uygulaması | Hemşire / Ortopedi
+/me derece I için elastik bandajı ayak parmak köklerinden başlayıp topuğu 8 şeklinde sararak diz altına kadar uygular, yük verdirir.
+/me derece II için aralıklı hava atel veya bağcıklı ayak bileği ortezi takar, koltuk değneği verir.
+/me derece III için posterior atel yapar: dizin 90 derece altına, ayak 90 derece nötr pozisyonda iken pamuk sargı ve alçı lonketi koyup elastik bandajla sarar.
+/me ayak parmaklarının görünür kaldığını, hareket ve kapiller dolumunu kontrol eder.
+/me koltuk değneği boyunu ayarlar, yük vermeden yürüme tekniğini gösterir.
+## PRICE tedavisi | Hemşire / Doktor
+/me korumayı (Protection) yapar: yük vermeyi azaltacak bandaj veya atel uygular.
+/me dinlenmeyi (Rest) anlatır, ilk 48-72 saat zorlamamasını söyler.
+/me buzu (Ice) ince bezle sararak 15-20 dakika uygular, günde 4-6 kez tekrarlar.
+/me kompresyonu (Compression) elastik bandajla distalden proksimale %50 bindirerek, sıkmadan sarar.
+/me elevasyonu (Elevation) bölgeyi kalp seviyesinin üstünde tutarak yaptırır.
+/do Bandaj altında parmak ucunda morarma, uyuşma veya soğukluk var mı? Hayır.
+/me Ibuprofen veya Naproxen ve Parasetamol verir, Diclofenac jelin ağrılı bölgeye uygulanmasını anlatır.
+## Kontrol ve rehabilitasyon | Doktor / Fizyoterapist
+/me 3-5 gün sonra tekrar muayene planlar, derece III veya tekrarlayan burkulmada Ortopedi'ye yönlendirir, 1-2 haftada propriosepsiyon ve ayak bileği çevresi kuvvet egzersizlerini anlatır.
+/me yük vermeye ağrı eşiğine göre başlanmasını, spora dönüşte 2-6 hafta gerektiğini anlatır.
+/me geç evrede kronik instabilite ve kıkırdak hasarı için MR gerekebileceğini söyler.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me ağrının artması, parmaklarda uyuşma, ayağın morarması veya şişliğin diz altına yayılması durumunda hemen dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: diz | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me dizi nötr pozisyonda destekleyip hava atel veya yastık ile sabitler, zorla düzeltmeye çalışmaz.
+/do Dizde çıtırtı veya pat sesi, dizin boşalması, anında şişme (hemartroz) var mı?
+/me buz uygular, kapiller dolum ve ayak nabzını kontrol edip sedye ile taşır.
+## Teşhis: görünüm, şişlik ve hemartroz | Uzman Doktor
+/me dizi iki yandan karşılaştırarak şişlik, ekimoz, deformite ve efüzyon yönünden inceler.
+/me patella çevresinde 'balotman testi' ile eklem içi sıvıyı belirler.
+/do Şişlik ilk saatte mi oldu? Hızlı şişme hemartroz ve ön çapraz bağ (ACL) yırtığı lehinedir.
+/me ağrılı bölgeyi eklem aralığı, bağ yapışma noktaları ve patellar tendonda tek tek palpe eder.
+## Teşhis: bağ ve menisküs testleri | Ortopedi / Uzman Doktor
+/me Lachman testi: dizi 20-30 derece bükerek femuru sabitleyip tibiayı öne çeker, yumuşak durma ACL yırtığını gösterir.
+/me ön çekmece testi: 90 derece fleksiyonda tibiayı öne çeker, ön gevşeklik ACL için yardımcıdır.
+/me arka çekmece testi: tibiayı arkaya iterek arka çapraz bağı (PCL) test eder.
+/me valgus stres testi: 0 ve 30 derecede diz dışa doğru açılır, 30 derecede açılma medial kollateral bağ (MCL) yırtığını gösterir.
+/me varus stres testi: 0 ve 30 derecede içe açılma lateral kollateral bağı (LCL) test eder.
+/me McMurray testi: dizi bükerek tibiaya iç veya dış rotasyon verip uzatırken eklem hattında tıkırtı veya ağrı menisküs yırtığını düşündürür.
+/do Lachman (+), valgus 30 derecede gevşek (+), McMurray (-)? Hangi bağ ve derece?
+/me MCL için dereceler: I (ağrı, gevşeklik yok), II (kısmi gevşeklik, net son nokta), III (tam gevşeklik, son nokta yok).
+## Görüntüleme | Uzman Doktor
+/me Ottawa diz kuralına göre 55 yaş üstü, fibula başı hassasiyeti, patella hassasiyeti, 90 dereceye bükememe veya yük verememe varsa direkt diz grafisi (AP, lateral) ister.
+/do Grafide kırık, Segond kırığı veya tibial plato kırığı var mı? Hayır.
+/me bağ yırtığı veya menisküs şüphesinde MR ister; acilde zorunlu değildir, ortopedi poliklinik planlar.
+## Atelleme ve yük verme | Hemşire / Ortopedi
+/me diz immobilizerini (alüminyum dayanaklı diz ateli) dizi 0-10 derece bükülü tutacak şekilde bacağın arkasına yerleştirip velcro bantlarla sarar.
+/me MCL derece I-II için menteşeli diz ortezi kullanır, kısmi yük verdirir.
+/me koltuk değneği boyunu ayarlayıp yürüme eğitimi verir, yük vermemesini ve tam kilitlenme olursa acile başvurmasını anlatır.
+## PRICE tedavisi | Hemşire / Doktor
+/me korumayı (Protection) yapar: yük vermeyi azaltacak bandaj veya atel uygular.
+/me dinlenmeyi (Rest) anlatır, ilk 48-72 saat zorlamamasını söyler.
+/me buzu (Ice) ince bezle sararak 15-20 dakika uygular, günde 4-6 kez tekrarlar.
+/me kompresyonu (Compression) elastik bandajla distalden proksimale %50 bindirerek, sıkmadan sarar.
+/me elevasyonu (Elevation) bölgeyi kalp seviyesinin üstünde tutarak yaptırır.
+/do Bandaj altında parmak ucunda morarma, uyuşma veya soğukluk var mı? Hayır.
+/me Parasetamol ve Naproxen yazar, DVT riskinde Enoxaparin düşünür.
+## Kontrol ve rehabilitasyon | Doktor / Fizyoterapist
+/me ACL şüphesi, menisküs kilitlenmesi veya derece III MCL için Ortopedi poliklinik ve MR randevusu verir.
+/me quadriseps ve hamstring kuvvetlendirme, hareket açıklığı egzersizlerine 1-2 hafta içinde başlanmasını anlatır.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me diz kilitlenmesi, ayakta durmama, baldır ağrısı veya şişliği, ateş durumunda hemen dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: el bileği | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me yüzüğü ve saati şişlik artmadan çıkarır.
+/me el bileğini düz tutup yastıklı atelle sabitler, elevasyona alır, buz uygular.
+## Teşhis: skafoid ve bağ muayenesi | Uzman Doktor
+/me tabakiyer (anatomik snuffbox) üzerine baskı yapıp ağrı varlığını sorar.
+/me skafoid tüberkülünü avuç içi tarafında palpe eder.
+/me başparmak ekseni boyunca uzunlamasına sıkıştırır; ağrı skafoid kırığı lehinedir.
+/do Tabakiyer hassasiyeti (+), skafoid tüberkül hassasiyeti (+)? Yeni kırık olasılığı yüksek.
+/me distal radius ve ulnayı, DRUJ eklemini, sapmalı fleksör ve ekstansörleri ayrı ayrı kontrol eder.
+/me radial ve ulnar nabzı, median, ulnar ve radial sinir duyusunu ve kuvvetini test eder.
+## Görüntüleme | Uzman Doktor
+/me PA, lateral, oblik ve skafoid (ulnar deviasyonlu) özel grafiyi birlikte ister.
+/do Grafide kırık görünüyor mu? İlk grafi %20'ye kadar skafoid kırığını kaçırabilir.
+/me grafi normal ama klinik şüphe varsa başparmak spika atelle 10-14 gün sabitleyip tekrar grafi veya MR ister.
+/me skafolunat aralığında 3 mm üstü açılma (Terry Thomas) bağ yırtığını düşündürür.
+## Başparmak spika atelleme | Ortopedi / Hemşire
+/me atel malzemesini el bileğinin arkasından başparmak ucuna kadar ölçüp keser.
+/me pamuk sargı sarar, başparmağı ve parmakları açıkta bırakır, el bileğini hafif ekstansiyonda tutar.
+/me alçı lonketini ıslatıp atelin altına yerleştirir, ön kolu ve başparmağı sarar, elastik bandajla sıkmadan sabitler.
+/me parmak ucu rengini ve hareketini kontrol eder, kalp seviyesinde elevasyonu anlatır.
+## PRICE tedavisi | Hemşire / Doktor
+/me korumayı (Protection) yapar: yük vermeyi azaltacak bandaj veya atel uygular.
+/me dinlenmeyi (Rest) anlatır, ilk 48-72 saat zorlamamasını söyler.
+/me buzu (Ice) ince bezle sararak 15-20 dakika uygular, günde 4-6 kez tekrarlar.
+/me kompresyonu (Compression) elastik bandajla distalden proksimale %50 bindirerek, sıkmadan sarar.
+/me elevasyonu (Elevation) bölgeyi kalp seviyesinin üstünde tutarak yaptırır.
+/do Bandaj altında parmak ucunda morarma, uyuşma veya soğukluk var mı? Hayır.
+/me Parasetamol ve Ibuprofen verir, parmak egzersizlerini anlatır.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me Ortopedi kontrolünü 7-10 gün sonra planlar; uyuşma, parmak renk değişimi veya artan ağrıda dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: parmak | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me yüzükleri hemen çıkarır, parmağı nötr pozisyonda atelle ve gazlı bezle destekler, buz koyar.
+## Teşhis: parmak muayenesi | Uzman Doktor
+/me PIP, DIP ve MCP eklemlerini ayrı ayrı palpe edip şişlik ve kemik hassasiyetini tarar.
+/me kollateral bağları yandan stres ederek gevşeklik arar.
+/me fleksör ve ekstansör tendon kontrolü: parmağı bükmesini, düzeltmesini ve DIP ekleminde aktif uzatmayı ister.
+/do DIP uzatılamıyor mu? (mallet parmak şüphesi) Volar plak yaralanması var mı?
+/me kapiller dolum ve iki nokta ayrımı ile sinir muayenesi yapar.
+/me iki yönlü parmak grafisi ister: kırık, çıkık ve avülsiyon parçası aranır.
+## Atel ve buddy taping | Hemşire / Ortopedi
+/me çıkık varsa parmağa traksiyon uygulayıp dorsal çıkığı redükte eder, lokal anestezi (digital blok: %1 Lidokain 1-2 mL) uygulayıp tekrar kontrol grafisi alır.
+/me derece I-II burkulmada yaralı parmağı komşusuna yastıklı gazlı bezle flasterle sabitler (buddy taping).
+/me mallet parmakta DIP'i hafif ekstansiyonda tutan stack atelini 6-8 hafta tam gün takar.
+/me PIP eklem yaralanmasında alüminyum atelle 3 hafta sabitler.
+## PRICE tedavisi | Hemşire / Doktor
+/me korumayı (Protection) yapar: yük vermeyi azaltacak bandaj veya atel uygular.
+/me dinlenmeyi (Rest) anlatır, ilk 48-72 saat zorlamamasını söyler.
+/me buzu (Ice) ince bezle sararak 15-20 dakika uygular, günde 4-6 kez tekrarlar.
+/me kompresyonu (Compression) elastik bandajla distalden proksimale %50 bindirerek, sıkmadan sarar.
+/me elevasyonu (Elevation) bölgeyi kalp seviyesinin üstünde tutarak yaptırır.
+/do Bandaj altında parmak ucunda morarma, uyuşma veya soğukluk var mı? Hayır.
+/me Parasetamol ve Ibuprofen verir, hareketi erken tekrar başlatmayı anlatır.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me kırık, tendon yaralanması veya kapanmayan çıkık için El Cerrahisi kontrolü planlar.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Olay yeri ve ilk değerlendirme | Paramedik
+/do Olay yeri güvenli mi? Saldırgan hâlâ orada mı, polis geldi mi?
+/me nitril eldiven ve maske takıp hastaya yaklaşır, kendini tanıtır, ağrısını sorar.
+/do Bilinç açık mı? Bilinç kaybı, kusma, çift görme, baş dönmesi var mı?
+/me hava yolu, solunum ve nabzı kontrol eder, ABCDE sırasıyla baştan ayağa travma muayenesi yapar.
+/me SpO2, nabız, tansiyon, solunum sayısı ve kan şekerine bakar.
+/do Nabız, tansiyon, satürasyon ve solunum sayısı normal sınırlarda mı?
+/me ne ile, nereye, kaç kez vurulduğunu ve vurulduktan sonraki şikâyetleri sorup adli olay olarak not eder.
+## Saha: boyun | Paramedik
+/me hastaya kıpırdamamasını söyleyip başı iki eliyle nötr sabitler, boyunluk takar.
+/do Boyunda orta hat ağrısı, kol veya bacakta uyuşma, güçsüzlük var mı?
+/me omurga tahtasına log-roll ile alıp başı bantla sabitler.
+## Teşhis: boyun muayenesi | Uzman Doktor
+/me NEXUS kriterlerini sorar: orta hat hassasiyeti, fokal nörolojik defisit, bilinç değişikliği, zehirlenme, dikkat dağıtıcı ağrılı yaralanma.
+/do NEXUS'un beş maddesi de negatif mi? Evet: boyun grafisine gerek yok. Hayır: BT.
+/me Kanada C-omurga kuralını uygular: 65 yaş üstü, tehlikeli mekanizma veya kol parestezisi varsa görüntüleme gerekir; basit arkadan çarpma ve oturur pozisyonda ayağa kalkabilme düşük riskli sayılır.
+/me boyunluğu açıp spinöz çıkıntıları palpe eder, orta hat hassasiyeti olmadığını ve yalnızca paraspinal kas spazmı olduğunu görür.
+/me aktif rotasyonu 45 dereceye, fleksiyon ve ekstansiyonu ağrıyla dener.
+/me kol kuvvetini (C5-C8: omuz abdüksiyonu, dirsek fleksiyonu, el bileği ekstansiyonu, parmak açma) ve refleksleri kontrol eder.
+/do Nörolojik defisit yok. Boyun BT'sinde kırık yok. Kamçı yaralanması (Quebec derece I-II).
+## Tedavi: erken hareket | Doktor / Fizyoterapist
+/me yumuşak boyunluğu en çok 1-3 gün, rahatlama için sınırlı kullandırır, uzun süre kullandırmaz.
+/me ılık kompres, hafif aktif hareket ve rotasyon egzersizi başlatır.
+/me Naproxen, Cyclobenzaprine geceleri, Parasetamol yazar.
+## Adli işlem ve rapor | Doktor
+/me yaralanmaların yerini, boyutunu, rengini ve şeklini vücut şemasında tek tek işaretleyip adli rapora yazar.
+/me hastanın anlattığı olayı, saati ve fail bilgisini hasta beyanı olarak kaydeder.
+/me yaraları fotoğraflatıp cetvelle ölçekler, hasta onamıyla dosyaya ekler.
+/me iş göremezlik süresini ve basit tıbbi müdahaleyle giderilip giderilemediğini rapora işler.
+/me VCPD'ye bildirim formunu doldurup raporu teslim eder.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me kol veya bacakta uyuşma, güçsüzlük, şiddetli baş ağrısı veya yutma güçlüğünde hemen dönmesini söyler; 1-2 haftada fizyoterapi planlar.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: omuz | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me kolu gövdeye yakın tutarak üçgen sargı ile askıya alır, omuz üstüne buz koyar.
+/me köprücük kemiğinin dış ucunda çıkıntı (basamak) arar.
+## Teşhis: omuz muayenesi | Uzman Doktor
+/me omuzları baktan karşılaştırır; AC eklem üzerinde şişlik ve köprücük ucunda yukarı çıkıntı olup olmadığına bakar.
+/me AC ekleme baskıda ağrı ve 'piyano tuşu belirtisi' (köprücük ucuna bastırınca kalkıp geri gelme) arar.
+/me çapraz kol adüksiyonu testini yapar: ağrı AC eklem patolojisini gösterir.
+/do Aksiller sinir duyusu, radial nabız ve brakiyal pleksus normal mi? Evet.
+## Görüntüleme ve derecelendirme | Ortopedi / Uzman Doktor
+/me bilateral AP omuz ve Zanca (10-15 derece sefalik açılı) grafisi ister, aksiller grafi ekler.
+/me Rockwood sınıflamasını belirler: tip I (sprain), tip II (AC bağ yırtığı, kısmi), tip III (AC ve korakoklaviküler bağ yırtığı, köprücükte tam yükselme), tip IV-VI (daha ağır).
+/do Rockwood kaç? Tip I-II genelde tedavi, tip III tartışmalı, tip IV-VI cerrahi.
+## Kol askısı ve tedavi | Hemşire / Ortopedi
+/me kol askısını dirsek 90 derece bükülü olacak şekilde boyuna asıp kolu destekler.
+/me buz, Parasetamol, Naproxen verir.
+/me 1-2 hafta sonra pasif sarkaç egzersizi ve hareket açıklığına başlanmasını anlatır.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me ağır tip için Ortopedi poliklinik kontrolü planlar; uyuşma, el renk değişimi olursa dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: uyluk arkası | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me yaralıyı yatırıp bacağı hafif bükülü destekler, uyluk arkasına buz koyar.
+## Teşhis: uyluk arkası muayenesi | Uzman Doktor
+/me uyluğun arkasını boyunca palpe edip ağrı noktasını, boşluk (defekt) ve ekimozu belirler.
+/do Koşarken ani yırtılma hissi ve pat sesi oldu mu?
+/me diz fleksiyonunu direnç karşı test eder, gücü ve ağrıyı karşılaştırır.
+/me 'düz bacak kaldırma' ile hamstring gerginliğini ve siyatik sinir ilişkisini ayırır.
+/me kalça ve diz hareket açıklığını, kalça kemiğine yapışan proksimal tendonu (ischial tuberosite) palpe eder.
+## Görüntüleme ve derece | Uzman Doktor
+/me direkt grafi ile ischial tuberosite avülsiyon kırığını dışlar.
+/me yaygın ekimoz veya boşluk varsa USG ile kas liflerinde kopma ve hematom boyutunu görür; kesin yırtık için MR gerekebilir.
+/me dereceler: I (az sayıda lif gerilmesi, yürüyebilir), II (kısmi yırtık, ağrılı topallama), III (tam yırtık, defekt, yürüyemez).
+## Tedavi | Doktor / Hemşire
+/me PRICE uygular, ilk 48-72 saatte ağır masaj ve ısıdan kaçındırır.
+/me Parasetamol ve kısa süreli Naproxen verir, ilk günlerde NSAİİ'nin iyileşmeyi geciktirebileceğini not eder.
+/me derece I-II için koltuk değnekle yük azaltır, derece III veya tendon avülsiyonunda Ortopedi'ye yönlendirir.
+/me 2-3. günden itibaren hafif germe ve yürüme, 2 haftada güçlendirme, spora 3-8 haftada dönüş planlar.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me ağrı çok artarsa, bacak şişerse veya baldırda ağrı olursa DVT açısından dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: bel | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me yaralıyı yan yatırıp dizlerinin altına destek koyar, bel bölgesini düz tutar.
+## Teşhis: bel muayenesi | Uzman Doktor
+/me spinöz çıkıntıları ve paraspinal kasları palpe edip nokta ağrısı ve spazmı arar.
+/do Kırmızı bayrak var mı? Bilinç kaybı, ateş, kanser öyküsü, bağırsak veya mesane kontrol kaybı, eyer tarzı uyuşma, kol-bacakta güçsüzlük, ciddi travma?
+/me düz bacak kaldırma (SLR) testi: 30-70 derece arasında bacak ağrısı lomber kök basısını (L5-S1) düşündürür.
+/me kuvvet (ayak bileği dorsifleksiyon L4-L5, plantar fleksiyon S1), diz ve aşil refleksi ve his muayenesi yapar.
+/do Kauda ekuina belirtisi yok. Nörolojik muayene normal.
+## Görüntüleme ve derece | Uzman Doktor
+/me kırmızı bayrak yoksa ilk 6 hafta görüntüleme gerekmez.
+/me ciddi travma, 50 yaş üstü ilk atak, osteoporoz, kortikosteroid kullanımı veya kırmızı bayrakta lomber grafi veya BT ister.
+/me disk fıtığı veya kök basısı şüphesinde MR planlar.
+## Tedavi | Doktor / Hemşire
+/me hastayı aktif tutar, yatak istirahatinden kaçındırır.
+/me ısıtıcı yastık, Naproxen, Methocarbamol veya Cyclobenzaprine, Lidokain yaması yazar.
+/me doğru kaldırma tekniği ve bel germe egzersizlerini anlatır.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me bağırsak-mesane kontrol kaybı, bacak güçsüzlüğü, eyer bölgesi uyuşması olursa hemen acile dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: bacak | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me morarmış bölgeye buz uygulayıp bacağı yükseltir, damar yolu gerekmez.
+## Teşhis: bacak muayenesi | Uzman Doktor
+/me ekimoz ve şişliği ölçüp kasın ortasında sert bir 'kütle' (hematom) olup olmadığına bakar.
+/do Dizi 90 dereceye bükebiliyor mu? Bükememe derin quadriseps kontüzyonunu gösterir.
+/me kompartman gerginliğini ve pasif gerdirmede ağrıyı kontrol eder, distal nabzı yoklar.
+/do Kompartman sendromu belirtisi yok.
+## Görüntüleme ve derece | Uzman Doktor
+/me USG ile hematomun boyutunu ve kas içi mi kas arası mı olduğunu belirler.
+/me kemik hassasiyeti varsa direkt grafi çeker; kırık görmez.
+## Tedavi | Doktor / Hemşire
+/me PRICE uygular, ilk 48 saat dinlendirir; elastik bandaj sarar.
+/me Parasetamol verir, NSAİİ'nin kanamayı artırabileceğini dikkate alıp ilk 24-48 saat Ibuprofen'den kaçınır.
+/me büyük, gerilmiş hematomda iğne ile aspirasyonu veya kısa süreli dren kullanımını Ortopedi ile tartışır.
+/me 2 hafta sonra masajın kemikleşme (myositis ossificans) riskini arttıracağını söyler.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me şişlik artarsa, baldır ağrısı gelirse veya ayakta his azalırsa dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: aşil tendonu | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me hastayı yüzüstü yatırıp ayağı plantar fleksiyonda destekler, buz koyar.
+## Teşhis: aşil tendonu muayenesi | Uzman Doktor
+/me topuğun 2-6 cm üstünde tendon boyunca palpe edip boşluk (gap) ve şişlik arar.
+/do Arkadan tekme yedim gibi pat sesi duydu mu? Parmak ucunda yükselemiyor mu?
+/me Thompson (Simmonds) testi: hastayı yüzüstü yatırıp dizini 90 derece büker, baldır kasını sıkar; ayakta plantar fleksiyon olmaması tam yırtığı gösterir.
+/do Thompson (+). Tek ayakta parmak ucunda yükselme yok. Tam yırtık?
+/me ayak bileği hareket açıklığını ve distal nörovasküler durumu kontrol eder.
+## Görüntüleme ve derece | Uzman Doktor
+/me USG ile tendon devamlılığını ve boşluğu ölçer; MR gereksinimi yoktur.
+/me grafi ile kalkaneus avülsiyon kırığını dışlar.
+## Tedavi | Doktor / Hemşire
+/me ayak bileğini plantar fleksiyonda posterior atel (ekin pozisyonu) ile sabitler, yük vermesini yasaklar.
+/me cerrahi (açık veya perkütan tamir) veya ekin atelle 8 haftalık konservatif tedaviyi Ortopedi ile belirler.
+/me Parasetamol, Etodolac ve DVT profilaksisi için Enoxaparin yazar.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me ağrı kontrolü ve Ortopedi poliklinik randevusunu 3-5 gün içinde planlar.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.
+@@
+## Saha: omuz | Paramedik
+/do Olay yeri güvenli mi? Nasıl düştü veya burkuldu, çıtırtı duydu mu?
+/me eldiven takıp yaralı bölgeyi açar, şişlik, ekimoz, şekil bozukluğu ve açık yara arar.
+/do Distal nabız, kapiller dolum ve his normal mi?
+/me kolu gövdeye yakın askıya alır, omuz üstüne buz koyar.
+## Teşhis: omuz muayenesi | Uzman Doktor
+/me omuzu iki yandan karşılaştırıp atrofi ve deformite arar, palpasyonda akromiyon, büyük tüberkül ve bisipital oluğu değerlendirir.
+/me aktif ve pasif hareket açıklığını (fleksiyon, abdüksiyon, dış ve iç rotasyon) ölçer.
+/me Neer testi: kolu içe dönük yukarı kaldırır; ağrı subakromiyal sıkışmayı gösterir.
+/me Hawkins-Kennedy testi: kolu 90 derece öne, dirseği bükülü iç rotasyona getirir; ağrı impingementtır.
+/me 'drop arm' testi: kolu 90 dereceye kaldırıp yavaşça indirmesini ister; kolun düşmesi büyük manşet yırtığı demektir.
+/me supraspinatus için 'boş kutu' (empty can) testi, infraspinatus için dış rotasyon, subskapularis için 'lift-off' testi yapar.
+/do Drop arm (+), empty can zayıf. Tam kat yırtık düşünülür?
+## Görüntüleme ve derece | Uzman Doktor
+/me AP, skapular Y ve aksiller omuz grafisi ile kırık ve humerus başı yüksekliğini inceler.
+/me USG ile supraspinatus tendonunda yırtık ve bursit; MR ile kesin yırtık boyutunu belirler.
+## Tedavi | Doktor / Hemşire
+/me kısa süre kol askısı, Parasetamol ve Naproxen, Lidokain yaması yazar.
+/me kısmi yırtık veya tendinitte fizyoterapi, pendulum egzersizi ve subakromiyal kortikosteroid enjeksiyonunu tartışır.
+/me tam kat yırtıkta Ortopedi'ye artroskopik onarım için yönlendirir.
+## Taburcu ve eğitim | Doktor / Hemşire
+/me gece ağrısı, kol kaldıramama veya uyuşma olursa dönmesini söyler.
+/me reçeteyi yazar, kontrol randevusunu ve geri dönüş uyarılarını sözlü anlatıp onam kağıdını imzalatır.

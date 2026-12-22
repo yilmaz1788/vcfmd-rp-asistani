@@ -330,6 +330,35 @@ Tramadol/Acetaminophen (Ultracet)|orta-şiddetli kırık ağrısı|37,5/325 mg t
 Tapentadol (Nucynta)|şiddetli ağrı (kontrollü)|50 mg tablet|4-6 saatte bir 1 tablet|#20
 Bisacodyl|opioid ve hareketsizlik kabızlığı|5 mg tablet veya 10 mg fitil|günde 1-2 tablet veya 1 fitil|#10
 Diclofenac jel (Voltaren)|kırık çevresi ve kas ağrısı|%1 jel|ağrılı bölgeye günde 3-4 kez ince sür|1 tüp
+@R Nakil, kalp, yara ve burkulma (ek 2)
+Tacrolimus (Prograf)|nakil sonrası rejeksiyonu önleme (kan düzeyiyle ayarlanır)|1 mg kapsül|12 saatte bir; doz kan düzeyine göre, greyfurt yok|#60
+Mycophenolate mofetil (CellCept)|nakil sonrası rejeksiyonu önleme|500 mg tablet|12 saatte bir 1-2 tablet, tok|#120
+Cyclosporine (Neoral)|nakil sonrası rejeksiyonu önleme|100 mg kapsül|12 saatte bir; kan düzeyine göre|#60
+Azathioprine (Imuran)|bağışıklığı baskılama (nakil, romatizma)|50 mg tablet|günde 1-2 tablet, tok|#60
+Sirolimus (Rapamune)|böbrek nakli sonrası rejeksiyonu önleme|1 mg tablet|günde 1 tablet; kan düzeyiyle ayarlanır|#30
+Everolimus (Zortress)|karaciğer ve böbrek nakli sonrası|0,75 mg tablet|12 saatte bir; kan düzeyiyle ayarlanır|#60
+Voriconazole (Vfend)|akciğer nakli, mantar önleme|200 mg tablet|12 saatte bir 1 tablet, aç karnına|#60
+Ursodiol (Urso)|karaciğer ve safra yolu koruması|250 mg tablet|günde 2-3 kez 1 tablet|#90
+Ranolazine (Ranexa)|kronik angina|500 mg uzun etkili tablet|12 saatte bir 1 tablet|#60
+Ivabradine (Corlanor)|kalp yetmezliğinde nabzı yavaşlatma|5 mg tablet|12 saatte bir, yemekle|#60
+Eplerenone (Inspra)|kalp yetmezliği, kalp krizi sonrası|25 mg tablet|günde 1 tablet; potasyum izlenir|#30
+Isosorbide dinitrate (Isordil)|angina, kalp yetmezliği|10 mg tablet|8 saatte bir 1 tablet|#90
+Flecainide (Tambocor)|ritim bozukluğu (yapısal kalp hastalığı yoksa)|50 mg tablet|12 saatte bir 1 tablet|#60
+Sotalol (Betapace)|ritim bozukluğu (hastanede başlanır)|80 mg tablet|12 saatte bir 1 tablet|#60
+Diclofenac yama (Flector)|burkulma ve kas incinmesi|%1,3 yama|günde 2 kez ağrılı yere 1 yama|#30
+Nabumetone (Relafen)|eklem ve tendon ağrısı|750 mg tablet|günde 1-2 tablet, tok|#30
+Etodolac (Lodine)|burkulma ve incinme|400 mg tablet|12 saatte bir 1 tablet, tok|#20
+Indomethacin (Indocin)|tendinit, akut ağrı|25 mg kapsül|8 saatte bir 1 kapsül, tok, en çok 7 gün|#21
+Metaxalone (Skelaxin)|kas spazmı|800 mg tablet|8 saatte bir 1 tablet|#21
+Mentol/Metil salisilat krem (Bengay)|kas ve eklem ağrısı|%10/%30 krem|günde 3-4 kez ince tabaka, yara üstüne sürme|1 tüp
+Lidocaine krem|yüzeysel ağrı ve kaşıntı|%4 krem|günde 3 kez ince tabaka|1 tüp
+Povidon-iyot solüsyonu (Betadine)|yara çevresi temizliği|%10 solüsyon|pansumanda yara çevresine sür|1 şişe
+Petrolatum yağlı gazlı bez (Vazelin gazı)|yara ve sıyrık pansumanı|gazlı bez|her pansumanda yara üstüne, günde 1 kez|#10
+Tdap aşısı (Boostrix)|tetanos profilaksisi|0,5 mL kas içi|tek doz, hastanede|1 doz
+Burun tuzlu su spreyi|burun kırığı ve kanaması sonrası nem|%0,65 sprey|günde 4 kez her buruna 2 püskürtme|1 şişe
+Ibuprofen/Famotidine (Duexis)|iltihap ağrısı + mide koruması|800/26,6 mg tablet|günde 3 kez, tok|#42
+Psyllium (Metamucil)|kabızlık, lif desteği|1 çay kaşığı toz|günde 1-2 kez bir bardak suyla|1 kutu
+Fitomenadion (Vitamin K)|varfarin etkisini geri çevirme|5 mg tablet|doktor kararıyla tek doz|#2
 @P Kurşun yaralanması / ameliyat sonrası
 Amoxicillin/Clavulanate,Acetaminophen,Oxycodone,Docusate,Pantoprazole,Enoxaparin
 @P Bıçak / saplanma sonrası
@@ -462,6 +491,82 @@ Acetaminophen,Ibuprofen,Cholecalciferol,Kalsiyum + D
 Cephalexin,Acetaminophen,Oxycodone,Enoxaparin,Docusate
 @P Şiddetli ağrı: kırıkta çok yönlü ağrı tedavisi
 Acetaminophen,Etoricoxib,Tapentadol,Gabapentin,Diclofenac jel
+@P Ayak bileği burkulması: derece I-II (elastik bandaj)
+Ibuprofen,Acetaminophen,Diclofenac jel
+@P Ayak bileği burkulması: derece III (atel veya bot)
+Naproxen,Acetaminophen,Diclofenac yama,Famotidine
+@P Diz bağ burkulması (MCL / ön çapraz bağ şüphesi)
+Naproxen,Acetaminophen,Diclofenac jel,Famotidine
+@P El bileği ve parmak burkulması
+Ibuprofen,Acetaminophen,Diclofenac jel
+@P Boyun burkulması (kamçı, whiplash)
+Naproxen,Cyclobenzaprine,Acetaminophen
+@P Bel incinmesi (kas zorlanması)
+Naproxen,Methocarbamol,Acetaminophen,Lidocaine yama
+@P Uyluk arkası ve baldır kas zorlanması
+Ibuprofen,Acetaminophen,Diclofenac yama
+@P Omuz incinmesi (rotator manşet, AC eklem)
+Naproxen,Acetaminophen,Lidocaine yama,Famotidine
+@P Aşil tendonu zorlanması veya yırtığı
+Acetaminophen,Etodolac,Enoxaparin
+@P Darp: hafif kontüzyon ve sıyrık (pansuman)
+Acetaminophen,Ibuprofen,Bacitracin,Petrolatum yağlı gazlı bez,Tdap aşısı
+@P Darp: yüzde kesik, dikiş ve burun kanaması
+Acetaminophen,Ibuprofen,Bacitracin,Burun tuzlu su spreyi,Tdap aşısı
+@P Darp: kaburga kontüzyonu / çatlak
+Acetaminophen,Naproxen,Lidocaine yama,Famotidine
+@P Darp: diş kırığı veya yerinden çıkma
+Penicillin V,Ibuprofen,Acetaminophen,Chlorhexidine gargara
+@P Darp: künt karın travması gözlem sonrası
+Acetaminophen,Ondansetron
+@P Darp: ağır (kraniyotomi + yüz + torakotomi) sonrası
+Levetiracetam,Acetaminophen,Oxycodone,Pantoprazole,Enoxaparin,Docusate
+@P Böbrek nakli sonrası
+Tacrolimus,Mycophenolate mofetil,Prednisone,Sulfamethoxazole/Trimethoprim,Valganciclovir,Pantoprazole,Amlodipine
+@P Karaciğer nakli sonrası
+Tacrolimus,Mycophenolate mofetil,Prednisone,Sulfamethoxazole/Trimethoprim,Valganciclovir,Pantoprazole,Ursodiol
+@P Kalp nakli sonrası
+Tacrolimus,Mycophenolate mofetil,Prednisone,Aspirin,Pravastatin,Sulfamethoxazole/Trimethoprim,Valganciclovir
+@P Akciğer nakli sonrası
+Tacrolimus,Mycophenolate mofetil,Prednisone,Azithromycin,Sulfamethoxazole/Trimethoprim,Valganciclovir,Voriconazole
+@P Kök hücre / kemik iliği nakli sonrası
+Acyclovir,Fluconazole,Levofloxacin,Sulfamethoxazole/Trimethoprim,Ondansetron
+@P Koroner bypass (CABG) sonrası
+Aspirin,Metoprolol tartrate,Atorvastatin,Furosemide,Acetaminophen,Docusate
+@P Atriyal fibrilasyon (çarpıntı) taburcu
+Metoprolol succinate,Apixaban
+@P Kalp yetmezliği taburcu (dörtlü tedavi)
+Sacubitril/Valsartan,Carvedilol,Eplerenone,Furosemide,Empagliflozin
+@P Aort darlığı: TAVI sonrası
+Aspirin,Atorvastatin,Amoxicillin
+@P Akciğer embolisi taburcu
+Apixaban,Acetaminophen
+@P Perikardit taburcu
+Ibuprofen,Colchicine,Pantoprazole
+@P Kafatası kırığı (kapalı, gözlem)
+Acetaminophen,Ondansetron,Docusate
+@P Kafatası kırığı / kraniyotomi sonrası
+Levetiracetam,Dexamethasone,Pantoprazole,Acetaminophen,Docusate
+@P Yüz / çene kırığı ameliyatı sonrası
+Amoxicillin/Clavulanate,Ibuprofen,Acetaminophen,Chlorhexidine gargara,Oxycodone
+@P Boyun yaralanması ameliyatı sonrası
+Cephalexin,Acetaminophen,Ibuprofen
+@P Pelvis kırığı ameliyatı sonrası
+Enoxaparin,Oxycodone,Acetaminophen,Docusate,Kalsiyum + D
+@P Torakotomi sonrası (göğüs kurşun / bıçak)
+Acetaminophen,Gabapentin,Lidocaine yama,Docusate
+@P Laparotomi + kolostomi sonrası
+Acetaminophen,Loperamide,Pantoprazole,Enoxaparin
+@P Dalak çıkarılması (splenektomi) sonrası
+Penicillin V,Acetaminophen,Oxycodone,Enoxaparin
+@P Kol / bacak kurşun: serbest kurşun çıkarıldı (lokal)
+Cephalexin,Acetaminophen,Ibuprofen,Tdap aşısı
+@P Tendon onarımı sonrası (el, ön kol, Aşil)
+Acetaminophen,Cephalexin,Ibuprofen
+@P Sinir yaralanması sonrası ağrı
+Gabapentin,Amitriptyline,Lidocaine yama
+@P Kompartman sendromu: fasiyotomi sonrası
+Cephalexin,Acetaminophen,Oxycodone,Enoxaparin
 @I Sıvılar ve kan
 %0,9 SF (serum fizyolojik)|sıvı kaybı, ilaç sulandırma|500 ml bolus|şoktaysa 250-500 ml bolus, her seferinde yeniden ölç|kalp yetmezliğinde dikkat|nabız, tansiyon, kapiller dolum ve akciğer sesine bak; kanama varsa önce kanamayı durdur; şok bulgusu varsa ver
 Ringer Laktat|travma, yanık|500 ml bolus|yanıkta saatlik hıza göre|kan ile aynı hatta verme|kanama, yanık veya dehidratasyon bulgusu; potasyum yüksekliği ve karaciğer yetmezliğinde dikkat

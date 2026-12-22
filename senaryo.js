@@ -314,8 +314,8 @@ window.SENARYOLAR.push(...[
 },
 {
 "g": "Travma",
-"ad": "Darp / dayak",
-"k": "darp dayak yumruk tekme kavga kaburga",
+"ad": "Darp / dayak: kraniyotomi + yüz onarımı + torakotomi (ameliyatlı)",
+"k": "darp dayak yumruk tekme kavga kaburga ameliyatlı ağır kafa yüz göğüs kraniyotomi torakotomi",
 "m": "## Değerlendirme | Paramedik\n/do Olay yeri güvenli mi? Kavga bitti mi?\n/me eldiven takar, baştan ayağa travma muayenesi yapar.\n/do Bilinç açık mı? Neresi ağrıyor? Burun veya kulaktan kan geliyor mu?\n/me kanayan yerlere bası yapıp pansuman uygular.\n/me göğsü dinler, karnı dört bölgede elle kontrol eder.\n/me kafa darbesi varsa boyunluk takar.\n/me nakleder.\n## Hastane | Doktor\n/me gerekli röntgen ve BT'leri ister, FAST yapar.\n/me kesikleri temizleyip diker.\n/me bulguları darp raporuna ayrıntılı yazar, VCPD'ye bildirir."
 },
 {
