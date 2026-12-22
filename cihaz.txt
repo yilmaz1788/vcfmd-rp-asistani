@@ -1,0 +1,165 @@
+@HASAR
+## Hasar kontrol cihazları ve hızlı infüzyon | Anestezi / Hemşire / Cerrah
+/me hızlı infüzyon cihazını (Belmont veya Level 1) açar, kan ürünlerini ısıtıcıdan geçirerek dakikada 500-750 mL hızla verir, hava kabarcığı dedektörünü kontrol eder.
+/me hastanın altına ve üstüne sıcak hava üfleyen ısıtıcı battaniye (Bair Hugger) serer, oda ısısını yükseltir, hedef vücut ısısını 36 derece olarak tutar (soğuk, asidoz ve pıhtılaşma bozukluğu üçlüsünü önler).
+/me tromboelastografi (TEG) veya ROTEM için kan örneği alır, 10-15 dakikada pıhtılaşma eğrisine bakıp TDP, trombosit ve fibrinojen ihtiyacını belirler.
+/me arter hattından ardışık kan gazı, laktat, iyonize kalsiyum ve hemoglobin takibini ister.
+/me enfekte alan (bağırsak yaralanması) olmadığı sürece hücre kurtarma cihazını (Cell Saver) devreye alır: kanı aspiratörle heparinli serum ile toplar, santrifüjle yıkar, eritrositleri geri verir.
+/do Hemodinami stabil olmadığı için laparoskopi veya robot yerine açık cerrahi (hasar kontrol) uygulanır.
+/me gerekirse resüsitatif endovasküler balon (REBOA) için femoral arterden 7F kılıf yerleştirir, balonu zon 1 (diyafram altı) veya zon 3 (pelvis) hizasında şişirir.
+/me abdomen kapatılamıyorsa vakumlu geçici kapama (ABThera) uygulayıp planlı ikinci ameliyatı 24-48 saat sonraya bırakır.
+@LAPARO
+## Laparoskopi ve robotik cerrahi (stabil hasta) | Genel cerrah / Hemşire
+/do Hemodinami stabil mi, peritonit veya organ dışarı çıkması yok mu? (stabil değilse açık cerrahi)
+/me laparoskopi kulesini yerleştirir: 30 derece 10 mm optik, ışık kaynağı, CO2 insuflatörü, monitör, koter ve aspiratör-irrigatör hazırlar.
+/me göbek altından açık (Hasson) tekniğiyle girip 10 mm trokar koyar, pnömoperitoneumu 12-15 mmHg basınçla kurar.
+/me 5 mm yan portları doğrudan gözle yerleştirip kameradan dört kadranı ve yaranın yolunu tarar.
+/me karaciğer, dalak, ince ve kalın bağırsak, mezenter ve diyaframı atravmatik graspir ile yoklayıp yaralanmayı arar.
+/me küçük bağırsak yarasını laparoskopik 3-0 Vicryl ile onarır, mezenter kanamasını LigaSure veya harmonik skalpelle kapatır.
+/me hastane robotik sistemi (da Vinci) varsa robotu hastaya yaklaştırır (docking), dört kolu portlara bağlar, cerrah konsoldan 3 boyutlu görüntü ve tremor filtresiyle çalışır.
+/me bağırsak perfüzyonunu indosiyanin yeşili (ICG) ve yakın kızılötesi kamerayla kontrol eder.
+/me karnı yıkayıp aspire eder, portları çıkarırken yeniden kanama ve gaz kaçağı kontrolü yapar.
+/do Laparoskopik olarak tamamlanabildi mi, yoksa açık cerrahiye dönülmesi gerekti mi?
+/me açığa dönüş kriterleri (kontrol edilemeyen kanama, geniş bağırsak hasarı, hemodinami bozulması) olursa portları çıkarıp orta hat kesisiyle laparotomiye geçer.
+@VATS
+## Torakoskopi (VATS) ve ek cihazlar | Göğüs cerrahı
+/do Hastanın hemodinamisi stabil mi, hemotoraks yeni kanama göstermiyor mu? (aktif kanamada açık torakotomi)
+/me çift lümenli tüp ile tek akciğer ventilasyonu kurar, ameliyat tarafındaki akciğeri söndürür.
+/me yan yatış pozisyonu verip 5. interkostal aralıktan 10 mm 30 derece torakoskopi kamerasını yerleştirir.
+/me iki çalışma portu (3 ve 5 cm) açıp plevra boşluğundaki pıhtıyı aspiratör ve ring forseps ile boşaltır.
+/me akciğer yırtığını endostapler (GIA) ile veya 4-0 Prolene ile onarır, interkostal arter kanamasını klip ve koterle durdurur.
+/me akciğeri bronkoskopla havalandırıp hava kaçağını serum altında doğrular.
+/me bronkoskopla bronş ağacını kan, mukus ve yabancı cisim için aspire eder.
+/me çift lümenli tüpü kapatıp kamerayı çıkarır, 28 Fr göğüs tüpünü portlardan yerleştirir.
+@NEURO
+## Nöronavigasyon, mikroskop ve izlem cihazları | Beyin cerrahı / Anestezi
+/me Mayfield başlık ile başı sabitler, nöronavigasyon (Brainlab) referans çerçevesini yerleştirip hasta-BT eşlemesi yapar.
+/me kesiyi navigasyon işaretçisiyle planlar, kemik flebini ve hematom yerini ekranda doğrular.
+/me cerrahi mikroskobu getirir, steril örtüyle kaplar, 6-10x büyütme ile çalışır, ödemi ve kanamayı yakından izler.
+/me ultrasonik aspiratör (CUSA) ile ezilmiş beyin dokusunu ve pıhtıyı aspire edip debridman yapar.
+/me bipolar koterle (damla sulamalı) küçük damarları kapatır, hemostatik (Surgicel, Gelfoam) kullanır.
+/me kafa içi basınç (ICP) probunu parankime yerleştirir, hedef ICP 22 mmHg altı, serebral perfüzyon basıncı 60-70 mmHg arasında tutulur.
+/me ameliyat sırasında EEG ve derin anestezi monitörünü (BIS) izler, hiperventilasyonu (PaCO2 35) ve mannitol 0,5-1 g/kg ile beyin ödemini yönetir.
+/me ameliyat sonunda kontrol için ameliyathane içi BT (O-arm) çektirir, rezidü hematom ve yeni kanama yok mu bakar.
+/do Kontrol BT'de rezidü hematom, orta hat kayması veya yeni kanama var mı?
+@OMURGA
+## Omurga cerrahisi cihazları: navigasyon ve nöromonitörizasyon | Beyin / Ortopedi cerrahı
+/me hastayı Jackson (açık çerçeveli) masaya yüzüstü yatırır, göğüs ve pelvisi destekler, karın serbest bırakır, gözleri ve yüzü baskıdan korur.
+/me intraoperatif nöromonitörizasyonu kurar: motor uyarılmış potansiyel (MEP), somatosensoriyel uyarılmış potansiyel (SSEP) ve serbest EMG; tam kas gevşetici kullanmaz.
+/me O-arm veya C-kollu skopi ile seviyeyi doğrular, referans çerçevesini spinöz çıkıntıya bağlayıp navigasyonu kalibre eder.
+/me navigasyon eşliğinde pedikül vidalarını (5,5-6,5 mm) yerleştirir, EMG ile vida eşiğini (stimülasyon 10 mA üstü güvenli) ve skopi ile konumu kontrol eder.
+/me mikroskop altında laminektomi yapıp Kerrison ile omurilik üzerindeki kemik parçasını alır, kök manşetlerini serbestler.
+/me MEP ve SSEP amplitüdünde %50 üstü kayıp olursa cerrahi manevrayı durdurur, ortalama arter basıncını 85 mmHg üstüne çıkarır, steroid ve gevşetici ayarlar.
+/me rod (çubuk) yerleştirip kompresyon-distraksiyon ile sabitler, kapatmadan önce son skopi veya O-arm ile vida ve rod konumunu doğrular.
+@ORTO
+## Ortopedi cerrahi cihazları (C-kollu skopi, traksiyon masası, çivi) | Ortopedi cerrahı / Skopi teknisyeni
+/me hastayı kırık masasına (traksiyon ayaklı) yatırıp radyolusent yüzey üzerinde kırık tarafa traksiyon verir, karşı tarafı jinekolojik tarzda destekler.
+/me C-kollu skopiyi AP ve lateral planda yerleştirir, steril kılıfla örter, radyasyon için kurşun önlüğü, tiroid koruyucuyu ve doz ölçeri kontrol eder.
+/me kırık redüksiyonunu skopide dizilimi, rotasyonu ve uzunluğu doğrulayarak yapar.
+/me kılavuz teli kırık hattından geçirip skopide doğrular, kanalı sırayla rayba ile genişletir, intramedüller çivi uygun çapla ve boyda yerleştirir.
+/me nişan alma cihazıyla (distal kilitleme jig) kilitleme vidalarını ve proksimal vidayı yerleştirir, skopi ile doğrular.
+/me pnömatik turnike cihazını (üst kolda 250, uyluk 300-350 mmHg) kurar, süreyi saatle ve sesli uyarıyla takip eder.
+/me açık kırıkta pulsatil lavaj cihazıyla en az 3 litre (Gustilo tip I) ile 9 litre (tip III) serum yıkar, ölü dokuyu debride eder.
+/me gerekiyorsa eksternal fiksatörü (Schanz vidaları ve karbon çubuklar) hasar kontrol amacıyla yerleştirir, skopide diziliş sağlar.
+/me kapanıştan önce son skopi görüntülerini kayıt altına alır.
+@MIKRO
+## Cerrahi mikroskop ve replantasyon cihazları | El / Mikrocerrah
+/me kopan parçayı soğuk saklama zincirinden alır: serumlu gazlı beze sarılı parça, plastik torba içinde buz suyuna konmuş (buzla doğrudan temas yok); iskemi süresini kaydeder.
+/me iki ekip eş zamanlı çalışır: biri kopan parçayı mikroskop altında hazırlar (damar, sinir, tendon işaretleme), diğeri kütükte debridman yapar.
+/me cerrahi mikroskobu (10-25x büyütme) ve çift başlı gözlem aparatı ile mikro pensetler ve mikro makasları hazırlar.
+/me kemik kısaltma ve fiksasyonu (Kirschner teli veya mini plak) yapar, ardından sırayla ekstansör tendon, fleksör tendon, arter, sinir ve ven onarımını uygular.
+/me arter ve veni 9-0 veya 10-0 Naylon ile mikroskop altında uç uca onarır, damar dışını Heparinli serumla yıkar, açıklığı 'milking' testiyle kontrol eder.
+/me akımı lazer Doppler ve ICG floresan görüntüleme ile doğrular.
+/me bölgesel anestezi kateteri ve ısıtma lambası ile vazospazmı azaltır, parçada kapiller dolum ve renk takibini saatlik yazar.
+/me Heparin infüzyonu veya düşük doz Aspirin ve sıvı yönetimi order eder.
+@KALP
+## Kalp-akciğer pompası (CPB), TEE ve ek cihazlar | Kalp cerrahı / Perfüzyonist / Anestezi
+/me perfüzyonist kalp-akciğer pompasını (CPB) kurar: oksijenatör, rezervuar, arter ve ven kanülleri, kardiyopleji hattı ve ısı değiştiriciyi hazırlar.
+/me aktif pıhtılaşma zamanı (ACT) bakıp Heparin 300-400 IU/kg verir, ACT 400-480 saniye olunca kanülasyona başlar.
+/me aort ve sağ atriyumdan kanülasyon yaptıktan sonra pompayı açar, aort klempini koyar ve antegrad soğuk kan kardiyoplejisi verir.
+/me transözofageal ekokardiyografi (TEE) probunu yerleştirip ventrikül fonksiyonunu, kapak durumunu ve havayı izler.
+/me hasta ısısını 32-34 derece orta hipotermiye soğutur, ortalama arter basıncını pompada 60-80 mmHg tutar.
+/me ameliyat bitince ısıtır, klempi açar, pacing teli bağlar, pompadan ayırırken inotrop ve TEE ile sol ventrikül fonksiyonunu doğrular.
+/me Protamin ile Heparini ters çevirir, ACT'yi kontrol eder, hücre kurtarma cihazıyla pompada kalan kanı yıkayıp geri verir.
+/me gerekirse intraaortik balon pompası (IABP) femoral arterden 7-8 Fr ile yerleştirir, EKG tetikli 1:1 pompalar.
+@KALPROBOT
+## Robot yardımlı kalp cerrahisi | Kalp cerrahı
+/do Hasta stabil, tek veya iki damar hastalığı veya mitral onarımı için uygun mu? (robot acil ve ağır şokta kullanılmaz)
+/me çift lümenli tüp ile tek akciğer ventilasyonu kurar, hastayı hafif yan pozisyona alır.
+/me robotik kolları (da Vinci) göğüs duvarındaki 3-4 küçük porta bağlar, cerrah konsoldan 3 boyutlu yüksek çözünürlüklü görüntüyle çalışır.
+/me robotla sol iç göğüs arterini (LIMA) kemik kırmadan hazırlar, sol ön inen koroner artere (LAD) küçük torakotomiden 7-0 Prolene ile anastomoz yapar.
+/me mitral onarımında perkütan femoral CPB kanülasyonu ile pompaya girer, robotla halkayı (annuloplasti) yerleştirir, yapay kordaları dikip TEE ile yetmezliği ölçer.
+/me ICG anjiyografi veya akım ölçer (transit time flow) ile greft akımını doğrular.
+@KORONER
+## Kateter laboratuvarı cihazları (skopi, IVUS/OCT, FFR) | Girişimsel kardiyolog
+/me anjiyo ünitesinde biplan skopi cihazını yerleştirir, radyasyon koruması ve kontrast böbrek korumasını planlar.
+/me radiyal arterden 6F kılıf ve kılavuz kateter ile koroner damara girer, 0,014 inç kılavuz teli lezyonun ötesine geçirir.
+/me gerekirse intravasküler ultrason (IVUS) veya optik koherens tomografi (OCT) ile plak ve stent boyutunu ölçer, fraksiyonel akım rezervi (FFR) ile lezyonun hemodinamik önemini belirler (FFR 0,80 altı anlamlıdır).
+/me balonla ön dilatasyon yapar, ilaç salınımlı stenti nominal basınçla (12-16 atm) açar, yüksek basınçlı balonla post-dilatasyon yapar.
+/me kardiyojenik şokta Impella (sol ventrikül destek pompası) veya IABP, ağır dolaşım çöküşünde venöz-arteriyel ECMO kurar.
+/me TAVI için transözofageal ekokardiyografi veya intrakardiyak ekokardiyografi, hızlı ventriküler pacing (180/dk) ve kapağı balonla genişletip yerleştirir; ASD kapatmada kapağı TEE ile doğrular.
+@PIL
+## Elektrofizyoloji cihazları: ICD, kalp pili ve ablasyon | Elektrofizyolog
+/me skopi altında subklavian veya aksiller venden elektrot kılavuz teli girer, sağ ventrikül apeksine veya septuma aktif fiksasyonlu elektrot yerleştirir.
+/me programlayıcı (programmer) ile elektrot eşiğini, algılamayı ve empedansı ölçer, ICD için defibrilasyon eşiğini test eder.
+/me ablasyonda üç boyutlu elektroanatomik haritalama sistemi (CARTO) ile atriyum haritası çıkarır, radyofrekans veya kriyoablasyon ile pulmoner ven izolasyonu yapar.
+/me TEE ile sol atriyal apendiks trombüsünü dışlar, transseptal ponksiyonu intrakardiyak ekokardiyografi (ICE) ile yönlendirir.
+/me elektrokardiyografi ve pace-map ile giriş ve çıkış bloğunu doğrular.
+@YUZ
+## Yüz-çene cerrahisi cihazları | Çene / Plastik cerrah
+/me 3 boyutlu BT planlamasından hazırlanan kesim kılavuzlarını ve önceden bükülmüş titanyum plakları (Le Fort ve zigoma için) açar.
+/me navigasyon sistemi ile orbita tabanı ve kırık hatlarını doğrular, endoskopla sinüs ve orbita içi kontrol yapar.
+/me mini plak ve vidalarla (1,5-2,0 mm) kırık hatlarını sabitler, intermaksiller fiksasyonu (arch bar) tel ile oklüzyona göre kurar.
+/me piezoelektrik cerrahi aletiyle kemiği ve sinire yakın dokuyu hasar vermeden keser.
+/me ameliyat sonunda kontrol BT veya O-arm ile redüksiyonu ve vida uzunluklarını doğrular.
+@BOYUN
+## Boyun cerrahisi cihazları | Damar / KBB cerrahı
+/me hasta pozisyonunda başı geriye ekstansiyona alıp omuz altına rulo koyar, gerekirse fiberoptik bronkoskopla uyanık entübasyon yapar.
+/me sinir monitörü (NIM) ile rekürren larengeal siniri ve vagusu ameliyat boyunca uyarıp izler.
+/me harmonik skalpel ve LigaSure ile kanamayı kontrollü kesip kapatır.
+/me ameliyat içi Doppler ile karotis akımını ölçer, ICG ile perfüzyonu doğrular.
+/me özofagus yaralanmasından şüphe edilirse rijit özofagoskop veya fleksibl endoskopla mukozayı doğrudan inceler.
+@LOKAL
+## Ekstremite cerrahisi yardımcı cihazları (turnike, skopi, artroskopi) | Ortopedi
+/me pnömatik turnike cihazını manşon altına pamuk koyup yerleştirir, basıncı hastanın sistolik basıncının 100 mmHg üstüne ayarlar, süre alarmı kurar (üst kol 90, uyluk 120 dakika).
+/me mini C-kollu skopiyi (el, ayak ve kol için) AP ve lateral planda getirir, kurşun veya yabancı cismin yerini ve derinliğini işaretler.
+/me omuz yaralanmasında artroskopi kulesini kurar, pompa basıncını 40-60 mmHg tutup 30 derece 4 mm optikle eklem içini tarar.
+/me kolu ve bacağı ultrason eşliğinde bölgesel bloğa alır, sinir ve damarı ekranda doğrulayarak iğneyi yönlendirir.
+/me lup (büyüteç gözlüğü) veya mikroskop ile sinir ve damarı yakından kontrol eder.
+@NAKIL
+## Organ nakli cihazları: makine perfüzyonu, Cell Saver, Doppler | Nakil cerrahı / Perfüzyonist
+/me organı donörden soğuk statik saklama (buz, UW solüsyonu) veya makine perfüzyon sisteminde (böbrek: LifePort; karaciğer: HOPE/OrganOx; kalp ve akciğer: OCS) taşıyıp ameliyathaneye getirir.
+/me iskemi sürelerini (soğuk ve sıcak) not eder, anastomoz sırasında organı buz çamuru içinde soğuk tutar.
+/me hücre kurtarma cihazı (Cell Saver) ve hızlı infüzyon cihazı ile kan kaybını geri kazandırır, TEG/ROTEM ile pıhtılaşmayı izler.
+/me anastomoz sonrası intraoperatif Doppler ultrasonla arter ve ven akımını, safra yolunu ve kanama noktalarını kontrol eder.
+/me ICG floresan görüntüleme ile organ perfüzyonunu doğrular, böbrekte idrar gelişini bekler.
+/me robotik sistem varsa alıcı iliyak damar anastomozunu robotla yapar, donör nefrektomisini robotik veya laparoskopik olarak tamamlar.
+/me organ çıkarıldıktan sonra torbaya koyup Pfannenstiel küçük kesiden çıkarır.
+@KORNEA
+## Göz cerrahisi cihazları | Göz cerrahı
+/me operasyon mikroskobunu steril kılıfla örter, koaksiyel ışık ve yüksek büyütmeyle çalışır.
+/me önce ön segment optik koherens tomografi (OCT) ile kornea kalınlığını ölçer.
+/me femtosaniye lazerle alıcı korneada kesiyi hazırlar veya DMEK/DSAEK için endotel tabakasını ön kamaraya yerleştirir, hava veya SF6 gazı ile yapıştırır.
+/me 10-0 Naylon ile kornea greftini aralıklı veya sürekli dikip keratometre ile astigmatı kontrol eder.
+@APENDIS
+## Laparoskopi cihazları | Genel cerrah
+/me laparoskopi kulesi, CO2 insuflatörü ve 30 derece optik ile göbekten 10 mm, sağ alt kadrandan ve suprapubik bölgeden 5 mm portlar yerleştirir.
+/me pnömoperitoneumu 12 mmHg basınçla kurar, apendiksi grasper ile tutup mezoapendiksi LigaSure veya harmonik skalpelle kapatır.
+/me apendiks tabanını endostapler (GIA 45) veya Hem-o-lok klipsleriyle kapatıp keser, endo-torba ile çıkarır.
+/me karnı serum ile yıkayıp aspire eder, portları kapatır.
+@DAMAR
+## Damar cerrahisi ve endovasküler cihazlar | Damar cerrahı / Girişimsel radyolog
+/me hibrit ameliyathanede sabit skopi (anjiyo ünitesi) ve kontrast enjektörünü hazırlar, radyasyon korumasını ve kontrast böbrek korumasını planlar.
+/me ameliyat içi anjiyografi ile damar yaralanma yerini, kaçağı ve distal akımı gösterir, 0,035 inç hidrofilik tel ve kateterle lezyonu geçer.
+/me gerektiğinde balon dilatasyon ve kaplı stent greft (örneğin 6-8 mm) ile kanamayı içeriden kapatır, skopide kaçağın bittiğini doğrular.
+/me açık onarımda ameliyat içi Doppler (el tipi) ve dupleks ultrason ile akım hızını ve anastomoz darlığını ölçer.
+/me ICG floresan görüntüleme ile kas ve cilt perfüzyonunu değerlendirir.
+/me Heparin 100 IU/kg verip ACT 250-300 saniye tutar, Fogarty kateter (3-4F) ile distal trombüsü çeker.
+/me gerekiyorsa kompartman sendromu riskini önlemek için fasiyotomi yapar, intrakompartman basıncını ölçer (30 mmHg üstü veya diyastolik basınçtan 30 altı).
+@BAGIS
+## Organ bağışı ve koruma cihazları | Bağış koordinatörü / Cerrah / Yoğun bakım
+/me beyin ölümünü doğrulamak için apne testi ve doğrulayıcı test (EEG veya serebral anjiyografi) bulgularını ve iki bağımsız hekim kararını dosyada kontrol eder.
+/me donörde ventilatör, vazopressör, hormon replasmanı (Levotiroksin, Vazopressin) ve sıvı yönetimini 'donör bakımı' hedeflerine göre ayarlar.
+/me bronkoskopla akciğeri aspire eder, ekokardiyografi ile kalp fonksiyonunu (EF 45 üstü) ölçer.
+/me organları aortadan soğuk koruyucu solüsyonla (UW, HTK) perfüze edip buzla örter, normotermik bölgesel perfüzyon (NRP) veya ECMO kullanılacaksa donör ECMO hattını bağlar.
+/me organlar makine perfüzyon sistemleriyle taşınma sırasında izlenir; iskemi süreleri not edilir.

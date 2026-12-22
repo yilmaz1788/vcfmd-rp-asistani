@@ -132,6 +132,54 @@ hemoglobin, trombosit, INR, fibrinojen, potasyum ve ısıyı kontrol eder.
 verilen her ünitenin numarasını, başlama ve bitiş saatini dosyaya yazar.
 `.trim().split('\n').map(x=>x[0]==='='?"## Kan nakli: "+x.slice(1):x[0]==='?'?"/do "+x.slice(1):"/me "+x);
 // kan ürünü verilen senaryolarda, o aşamadan hemen sonraya ayrıntılı nakil eklenir
+// gelişmiş ameliyathane cihazları: senaryoya göre blok seçilir, cihaz.txt'den ilk kullanımda yüklenir
+let CB;const cihazMetni=()=>{if(!CB){CB={};let t="";try{if(typeof XMLHttpRequest!=="undefined"){const x=new XMLHttpRequest();x.open("GET","cihaz.txt",false);x.send();t=x.responseText}else t=require("fs").readFileSync("/home/claude/rp/cihaz.txt","utf8")}catch(e){}t.split(/\n(?=@)/).forEach(b=>{const i=b.indexOf("\n");if(i>0)CB[b.slice(1,i).trim()]=b.slice(i+1).trim()})}return CB};
+function cihazlar(ad,m,t){
+  const n=norm(ad),r=[],ek=x=>{if(!r.includes(x))r.push(x)};
+  const ameliyat=/## [^\n|]*(ameliyat|torakotomi|laparotomi|kraniyotomi|fiksasyon|civileme|onar|replantasyon|nakli|girisim|bypass|ablasyon|kapama)/i.test(norm(m).replace(/\n/g,"\n"));
+  if(/dikis|matress|zimba|kapama|lokal anestezi|yara hazirligi|tendon onarimi|damar dikisi|katli|yapistirici|sacli deri|subkutikuler|derin kat|kose \(|yuz ve dudak|dikis rehber|ameliyat hazirligi|uyandirma|sezaryen|kalp durmasi|rosc|goguste ag|ayirici tani|yetmezligi \/ akciger|ritim|carpinti|bradikardi|stabil angina|miyokardit|hipertrofik|uzun qt|vt firtinasi|kalp krizi$|pulmon|embolisi|boyun burkul|burkulma|incinme/.test(n)||(/darp/.test(n)&&!/ameliyatli/.test(n)))return[];
+  if(/apandisit/.test(n))return["APENDIS"];
+  if(/kornea/.test(n))return["KORNEA"];
+  if(/kalp|kapak|aort|mitral|cabg|bypass|lvad|asd|tavi|stemi|angina|koroner|av blok|dilate|ablasyon|fibrilasyon|icd|tamponad|kardiyojenik|rosc/.test(n)){
+    if(/cabg|bypass/.test(n)){ek("KALP");ek("KALPROBOT")}
+    else if(/mitral/.test(n)){ek("KALP");ek("KALPROBOT")}
+    else if(/tip a|diseksiyon|lvad|kalp nakli|kalp yaralan/.test(n)){ek("KALP");if(/kalp yaralan/.test(n))ek("HASAR")}
+    else if(/asd|tavi|aort darl|stemi|nstemi|koroner damar|kardiyojenik/.test(n))ek("KORONER");
+    else if(/icd|pil|av blok|dilate|ablasyon|fibrilasyon/.test(n))ek("PIL");
+    else if(/tamponad/.test(n))ek("KALP");
+    return r;
+  }
+  if(/bagis|beyin olumu/.test(n))return["BAGIS"];
+  if(/nakli|nakil|rejeksiyon|kok hucre/.test(n)){if(/rejeksiyon|kok hucre|acilde/.test(n))return[];ek("NAKIL");if(/karaciger|kalp|akciger/.test(n)&&/kalp nakli/.test(n))ek("KALP");return r}
+  if(!ameliyat&&!/kursun|bicak|demir|sarapnel|bomba|kopma|kopan|kesilen|sikisan|kirik|cikik|kafatasi|karin|goguste|omurga|dusme|ameliyatli|ameliyat/.test(n))return[];
+  if(t==="A"&&!/kopan|kopma|kesilen/.test(n))ek("HASAR");
+  const kopan=/kopan|kopma|kesilen|ampute/.test(n);
+  if(kopan){ek("MIKRO");if(/patlama|sikisan|bacak/.test(n)||t==="A")ek("HASAR")}
+  if(/kafa|beyin|kraniyotomi|kafatasi|temporal/.test(n)){ek("NEURO")}
+  if(/sirt|omurga|servikal|torakal|lomber|chance|sakrum|vertebra|c1|odontoid|spinal/.test(n)){ek("OMURGA")}
+  if(/\byuz\b|\bcene\b|le fort|zigoma|mandibula|yuz onarimi/.test(n)){ek("YUZ")}
+  if(/boyun/.test(n)){ek("BOYUN")}
+  if(/gogus/.test(n)&&t!=="A")ek("VATS");
+  if(/karin/.test(n)&&t!=="A")ek("LAPARO");
+  if(/femur|uyluk|bacak|kalca|pelvis|tibia|humerus|\bkol\b|on kol|el bilegi|ayak bilegi|\bdiz\b|civileme|omuz|kopruck|uzuv/.test(n)&&!kopan&&!/damar|atardamar/.test(n))ek("ORTO");
+  if(/damar ameliyat|atardamar/.test(n)){ek("DAMAR")}
+  if(/kraniyotomi/.test(n))ek("NEURO");
+  if(/kol|bacak|omuz|el\b|elden/.test(n)&&/kursun|bicak|demir|sarapnel|bomba/.test(n)&&t!=="A")ek("LOKAL");
+  if(!r.length&&ameliyat&&t!=="C")ek("LOKAL");
+  return r.slice(0,4);
+}
+function cihazEkle(ad,m,t){
+  const ids=cihazlar(ad,m,t);if(!ids.length)return m;
+  const B=cihazMetni(),blok=ids.map(i=>B[i]).filter(Boolean);if(!blok.length)return m;
+  const L=m.split('\n');
+  const bas=l=>l.startsWith('## ')&&/^## (Steril saha|Ameliyathane ve anestezi|Anestezi)\b/.test(l);
+  let k=-1;for(let i=L.length-1;i>=0;i--)if(bas(L[i])){k=i;break}
+  if(k>=0){k++;while(k<L.length&&!L[k].startsWith('## '))k++}
+  else k=L.findIndex(l=>l.startsWith('## ')&&/ameliyat|torakotomi|laparotomi|kraniyotomi|fiksasyon|çivileme|onarım|replantasyon|nakli|girişim|bypass|ablasyon|kapama|ICD|pil|anjiyo|kateter|stent|implant|kardiyoversiyon|işlem/i.test(l)&&!/hazırlığı|kararı|nakil\b|sonu|sonrası|devir|taburcu|rehabilitasyon/i.test(l.split(' | ')[0]));
+  if(k<0)return m;
+  L.splice(k,0,...blok.join('\n').split('\n'));
+  return L.join('\n');
+}
 // vaka ağırlığı: A = masif kanama (eritrosit+TDP+trombosit dengeli), B = yalnızca eritrosit (gerekirse TDP/trombosit), C = kan ürünü yok
 function agirlik(ad,m){
   const n=norm(ad),ic=/ic kanama/.test(n);
@@ -187,7 +235,7 @@ function duzelt(m,t){
   }
   return o.join('\n');
 }
-function kan(ad,m){
+function kan0(ad,m){
   if(m.includes('## Kan nakli: '))return m;
   const t=agirlik(ad,m);m=duzelt(m,t);
   if(t==="C")return m;
@@ -197,6 +245,7 @@ function kan(ad,m){
   let j=s.findIndex((x,k)=>k>i&&x.startsWith('## '));if(j<0)j=s.length;
   s.splice(j,0,...kanSec(ad,m,t));return s.join('\n');
 }
+function kan(ad,m){const t=agirlik(ad,m);return cihazEkle(ad,kan0(ad,m),t)}
 function sivi(ad,m,g,anahtar){
   if(g==="Dikiş rehberi"||g==="Ameliyat"||m.includes('## Sıvı: '))return m;
   const n=norm(ad+" "+(anahtar||"")),r=S.find(x=>x[0].test(norm(ad)))||S.find(x=>x[0].test(n));
