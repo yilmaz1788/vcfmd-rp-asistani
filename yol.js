@@ -187,6 +187,7 @@ function agirlik(ad,m){
   if(/rejeksiyon/.test(n))return"C";
   if(/karaciger nakli|kalp nakli|akciger nakli|kok hucre|kemik iligi|canli vericiden karaciger/.test(n))return"B";
   if(/nakli|bagis/.test(n))return"C";
+  if(/kalp yaralan|tamponad/.test(n)&&/yaralan/.test(n))return"A";
   if(/fiskir|atardamar|kopan|politravma|taranma|bomba: (gogus|karin)/.test(n))return"A";
   const bol=(n.match(/gogus|karin|pelvis|kasik|bacak|kol\b|omuz|boyun|kafa|yuz|sirt/g)||[]).length;
   if(/ameliyatli/.test(n+" "+((window.SENARYOLAR.find(x=>x.ad===ad)||{}).g||"").toLowerCase()))return/gogus|karin|pelvis/.test(n)?"A":"B";
@@ -261,6 +262,7 @@ function kan0(ad,m){
   m=urunDuzelt(m,t,urunPlan(ad,m,t));
   const s=m.split('\n');let i=s.findIndex(x=>/plazma|trombosit|eritrosit|Transfüzyon Protokolü|\bTDP\b/.test(x));
   if(i<0&&/kopan (kol|bacak|el|ayak)|kesilen bacak|ampütasyon|sıkışan (bacak|kol)/i.test(ad))i=s.findIndex(x=>/kan ürünlerini ayırtır/.test(x));
+  if(i<0&&/kalp yaralan/i.test(ad))i=s.findIndex(x=>/^## Acil servis/.test(x));
   if(i<0)return m;
   let j=s.findIndex((x,k)=>k>i&&x.startsWith('## '));if(j<0)j=s.length;
   s.splice(j,0,...kanSec(ad,m,t));return s.join('\n');
@@ -313,6 +315,7 @@ function cerrahiEkle(ad,m,t){
   // orta: kapatma aşamasından önce
   let km=-1;
   if(ilk>=0)km=L.findIndex((l,i)=>i>ilk&&l.startsWith('## ')&&!/^## Kan nakli/.test(l)&&/kapat|kapanış|sayım|uyandırma|devir/i.test(ad0(l)));
+  if(km<0&&k>=0)km=k;
   if(km>=0)ek.push([km,G(c.mid)]);
   // anestezi aşamasından sonra izlem ve RSI; steril saha sonrası alet açılışı
   let z=L.findIndex(l=>/^## (Ameliyat hazırlığı ve anestezi|Anestezi)\b/.test(l));
