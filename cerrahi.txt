@@ -151,3 +151,91 @@
 /me yara boşluğunda kan birikmesin diye hortumlu Hemovac veya Jackson-Pratt dren yerleştirir; ipek ile cilde sabitler.
 /me derin kas ve cilt altı dokuyu Vicryl 2-0 ile sekiz (8) dikişi tekniğiyle, fasyayı ayrı dikişle kapatır.
 /me cildi zımba ile veya zaman varsa deri altı eriyen dikiş ve Dermabond ile kapatır; üstünü steril kompres ve flasterle örter.
+@YATIS_A
+## Yatış sonrası: yoğun bakımda hasar kontrol takibi | Yoğun bakım doktoru / Hemşire
+/me hastayı ventilatörde, sedasyonla ve arter hattı ile yoğun bakıma alır; ısıyı 36 derece üstüne çıkartmak için ısıtıcı battaniye kullanır.
+/me asidoz, soğuk ve pıhtılaşma bozukluğu (ölümcül üçlü) düzelene kadar saatlik kan gazı, laktat, iyonize kalsiyum ve TEG/ROTEM bakar.
+/me hedefleri yazar: hemoglobin 7 üstü, trombosit 50 bin üstü, INR 1,5 altı, fibrinojen 150 üstü, laktat düşüyor; ürün yalnızca eksik olana verilir.
+/me karın açık veya vakumlu kapalıysa mesane basıncını ölçer; 20 mmHg üstünde karın içi kompartman sendromunu düşünüp cerrahı çağırır.
+/me 24-48 saat içinde planlı ikinci bakış ameliyatı için ekibi ve kan hazırlığını ayarlar.
+/me stres ülseri profilaksisi ve erken enteral beslenme planını yazar.
+@YATIS_GOGUS
+## Yatış sonrası: servis vizitesi (göğüs, gün 1-3) | Göğüs cerrahı / Hemşire
+/me göğüs tüpündeki drenajın miktarını, rengini ve hava kaçağını (su altı sistemde kabarcık) vizitede kaydeder.
+/me su altı sistemde solunumla dalgalanmayı (swing) kontrol eder, tüpün kıvrılmadığını ve sistemin göğüs seviyesinin altında durduğunu doğrular.
+/me günlük akciğer grafisi ister; akciğerin tam genişlediğini ve sıvı kalmadığını kontrol eder.
+/me insentif spirometri, derin nefes ve öksürük egzersizini hastaya gösterir; ağrı kontrolü için Parasetamol ve gerekirse opioid planlar.
+/me kanama durduysa 24-48 saat sonra Enoksaparin ile pıhtı profilaksisi başlatır, erken mobilizasyon ister.
+/do Dren 24 saatte 200 mL'nin altında, hava kaçağı yok ve akciğer tam açık.
+/me bu kriterler sağlanınca hastaya derin nefes tuttururken tüpü hızla çeker, kese ağzı (purse-string) dikişi bağlar, kapalı pansuman yapar.
+/me tüp çekildikten sonra kontrol akciğer grafisi ile pnömotoraksı dışlar.
+## Yatış sonrası: pansuman ve yara takibi (göğüs) | Hemşire / Cerrah
+/me ilk pansumanı 48 saat sonra steril koşulda açar; yarada kızarıklık, akıntı ve ısı artışı arar.
+/me cilt zımba veya dikişlerini 10-14. günde aldırır, aralarda ateşi ve yara kokusunu not eder.
+## Yatış sonrası: taburculuk kriterleri ve kontrol (göğüs) | Doktor
+/do Ateş yok, ağrı ağızdan ilaçla kontrol altında, oda havasında satürasyon yüzde 92 üstünde, dren çekilmiş ve oral beslenme tamam.
+/me 7-10 gün sonra kontrol muayenesi yazar; dört-altı hafta ağır kaldırmamayı ve sigarayı bırakmayı söyler.
+/me nefes darlığı, ani göğüs ağrısı, ateş veya yaradan akıntı olursa hemen acile gelmesini yazar.
+@YATIS_KARIN
+## Yatış sonrası: servis vizitesi (karın, gün 1-3) | Genel cerrah / Hemşire
+/me nazogastrik sondayı ve drenajı izler; bağırsak sesini, gaz çıkışını ve karın şişliğini her vizitede kaydeder.
+/me JP veya Hemovac drenin miktarını ve rengini (kan, safra, bağırsak içeriği, pus) yazar.
+/me idrar sondasını 24-48 saatte çıkarır, saatlik idrar ve sıvı dengesini takip eder.
+/me gaz veya gaita çıkınca önce sıvı, sonra yumuşak diyete geçirir; bulantı veya kusma olursa beslenmeyi durdurur.
+/me Enoksaparin ile pıhtı profilaksisi, derin nefes ve erken mobilizasyon (ilk gün yatak kenarı, ikinci gün yürüme) ister.
+/do Ateş, artan karın ağrısı, taşikardi veya drenden bağırsak içeriği gelirse anastomoz kaçağı düşünülür; BT ve cerrah çağrılır.
+## Yatış sonrası: pansuman, dren ve dikiş takibi (karın) | Hemşire / Cerrah
+/me yara pansumanını 48 saat sonra açar, fasya kenarında şişlik veya akıntı arar.
+/me dren 24 saatte 30 mL'nin altına inip berrak olunca çeker, sabitleme ipini keser.
+/me cilt zımba veya dikişlerini 10-14. günde aldırır; fıtık riskine karşı karın bandı önerir.
+## Yatış sonrası: taburculuk kriterleri ve kontrol (karın) | Doktor
+/do Gaz ve gaita çıkıyor, oral beslenme tolere ediliyor, ateş yok, dren çekilmiş.
+/me patoloji ve kültür sonuçlarını kontrol muayenesine bırakır, 7-10 gün sonra poliklinik yazar.
+/me altı hafta ağır kaldırmamayı, ateş, kusma, şişlik veya yaradan akıntı olursa acile gelmesini yazar.
+@YATIS_UZUV
+## Yatış sonrası: servis vizitesi (uzuv, gün 1-3) | Cerrah / Hemşire
+/me saatlik nörovasküler kontrol yapar: nabız, kapiller dolum, ısı, renk, his ve parmak hareketi.
+/me uzvu kalp seviyesinin biraz üstünde tutar, buz uygular; ağrı orantısız artarsa veya pasif parmak germe ağrısı yaparsa kompartman sendromunu düşünüp cerrahı çağırır.
+/me kapalı yaralanmada 24 saat, açık yaralanmada 72 saat Sefazolin planlar; tetanoz aşı durumunu sorar ve gerekiyorsa yapar.
+/me alt uzuvda pıhtı profilaksisi için Enoksaparin ve erken mobilizasyon, ağırlık verme kuralını yazar.
+/me dreni 24-48 saatte, miktar azalınca çeker.
+## Yatış sonrası: pansuman ve dikiş takibi (uzuv) | Hemşire / Cerrah
+/me pansumanı 48 saat sonra ilk kez açar, yaranın kenar rengini ve akıntısını not eder.
+/me atel veya alçıyı sıkı olup olmadığı yönünden kontrol eder; parmak uçlarının ve başparmağın hareketini sorar.
+/me dikişleri 10-14. günde, eklem üzerindekileri 14. günde aldırır.
+## Yatış sonrası: taburculuk kriterleri ve kontrol (uzuv) | Doktor
+/do Nörovasküler muayene normal, ağrı ağızdan ilaçla kontrol altında, ateş yok ve hasta yardımsız veya koltuk değneğiyle mobilize.
+/me fizik tedavi planı yazar, 10-14 gün sonra kontrol verir.
+/me parmakta renk veya ısı değişimi, uyuşma, artan ağrı ya da ateş olursa hemen gelmesini yazar.
+@YATIS_BOYUNYUZ
+## Yatış sonrası: servis vizitesi (boyun / yüz) | Cerrah / Hemşire
+/me başı 30 derece yukarıda tutar; boyunda hematom veya hızla artan şişlikte hava yolu riski nedeniyle yara açılır ve cerrah çağrılır.
+/me yüzde buz uygular, göz ve görmeyi, yüz hareketini (fasiyal sinir) ve boyunda ses kısıklığını (rekürren sinir) kontrol eder.
+/me çene kırığında sıvı ve yumuşak diyet verir, klorheksidinli gargara ile ağız bakımı ister.
+## Yatış sonrası: pansuman ve dikiş takibi (boyun / yüz) | Hemşire / Cerrah
+/me yüz dikişlerini 5-7. günde, boyun dikişlerini 7-10. günde aldırır; yara bakımı için pansuman ve antibiyotikli merhem yazar.
+/me izin görünümü için güneşten korumayı ve 2-3 haftadan sonra silikon jel önerir.
+## Yatış sonrası: taburculuk kriterleri ve kontrol (boyun / yüz) | Doktor
+/do Nefes ve yutma rahat, şişlik azalıyor, ateş yok.
+/me kontrol muayenesini 5-7 gün sonraya yazar; nefes darlığı, hızla artan şişlik veya kanamada acile gelmesini söyler.
+@YATIS_KAFA
+## Yatış sonrası: yoğun bakım ve servis (kafa) | Beyin cerrahı / Hemşire
+/me Glasgow Koma Skalası ve pupilleri saatlik kontrol eder; kötüleşme olursa acil BT ister.
+/me başı 30 derece yukarıda tutar, kontrol BT'yi 6-24 saat içinde planlar, sodyum ve kan şekerini izler.
+/me nöbet profilaksisi için Levetirasetam başlatır, ateş ve kan basıncını hedef aralıkta tutar.
+/me sedasyonu azaltıp uyanma ve ekstübasyon kriterlerini değerlendirir; erken mobilizasyon ve yutma testi ister.
+## Yatış sonrası: dikiş ve yara takibi (kafa) | Hemşire / Cerrah
+/me yaradan berrak sıvı (BOS) gelip gelmediğini kontrol eder; zımba veya dikişleri 10-14. günde aldırır.
+## Yatış sonrası: taburculuk kriterleri ve kontrol (kafa) | Doktor
+/do Glasgow 15, nöbet yok, kontrol BT stabil.
+/me kontrol BT'si ve poliklinik randevusunu yazar; araç kullanmamayı ve spordan uzak durmayı söyler.
+/me şiddetli baş ağrısı, kusma, uykuya eğilim veya nöbette hemen acile gelmesini yazar.
+@YATIS_OMURGA
+## Yatış sonrası: servis vizitesi (omurga) | Omurga cerrahı / Hemşire
+/me log-roll ile döndürür, gerekirse korse taktırır; 4 saatte bir motor, duyu ve anal tonus muayenesi yapar.
+/me mesane sondasını izler, aralıklı kateterizasyon ve bağırsak programı planlar.
+/me basınç yarasını önlemek için iki saatte bir pozisyon verir, Enoksaparin ile pıhtı profilaksisi başlatır.
+/me yaradan berrak sıvı gelirse veya baş ağrısı olursa BOS kaçağını düşünür.
+## Yatış sonrası: taburculuk kriterleri ve kontrol (omurga) | Doktor
+/do Motor ve duyu muayenesi stabil, ağrı ağızdan ilaçla kontrol altında, hasta güvenle mobilize.
+/me dikişleri 14. günde aldırır, fizik tedavi ve kontrol grafisi planlar; yeni güç kaybı veya idrar-gaita tutamamada acile gelmesini yazar.

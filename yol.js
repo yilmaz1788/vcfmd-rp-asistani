@@ -299,7 +299,15 @@ function cerrahiler(ad,m,t){
   if(kalpYar||(gogus&&t==="A"))mid.push("ARREST");
   if(gogus)son.push("KAPAT_GOGUS");else if(karin)son.push("KAPAT_KARIN");else if(uzuv||boyun||yuz)son.push("KAPAT_UZUV");
   if(!pre.length&&!mid.length&&!son.length)return null;
-  return{pre,mid,son,rsi:t==="A"?"RSI_A":"RSI_S"};
+  const yat=[];
+  if(t==="A")yat.push("YATIS_A");
+  if(gogus)yat.push("YATIS_GOGUS");
+  if(karin)yat.push("YATIS_KARIN");
+  if(uzuv&&!gogus&&!karin)yat.push("YATIS_UZUV");
+  if(boyun||yuz)yat.push("YATIS_BOYUNYUZ");
+  if(kemik&&/kafa|kraniyotomi/.test(n))yat.push("YATIS_KAFA");
+  if(kemik&&/omurga|sirt/.test(n)&&!/kafa/.test(n))yat.push("YATIS_OMURGA");
+  return{pre,mid,son,yat:yat.slice(0,3),rsi:t==="A"?"RSI_A":"RSI_S"};
 }
 function cerrahiEkle(ad,m,t){
   const c=cerrahiler(ad,m,t);if(!c)return m;
@@ -324,6 +332,7 @@ function cerrahiEkle(ad,m,t){
   if(a>=0)ek.push([a,G(c.pre)]);
   if(z>=0)ek.push([sonra(z),G([c.rsi,"MON"])]);
   if(t==="A"){const s=L.findIndex(l=>/^## Nakil/.test(l));if(s>0&&L.slice(0,s).some(l=>/Paramedik/.test(l)))ek.push([s,G(["SAHA_KAN"])])}
+  if(c.yat.length){let ya=L.findIndex(l=>/^## (Adli işlem|Taburcu)/.test(l));if(ya<0)ya=L.length;ek.push([ya,G(c.yat)])}
   ek.sort((p,q)=>q[0]-p[0]);
   for(const [x,s] of ek)if(s.length)L.splice(x,0,...s);
   return L.join('\n');

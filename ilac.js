@@ -23,7 +23,8 @@ function ciz(){
   $('ir').classList.toggle('on',tur==='R');$('ii').classList.toggle('on',tur==='I');
   if(q){const l=V[tur].flatMap(k=>k.l.map(x=>[x,k.ad])).filter(([x,g])=>{const h=norm(x.join(' ')+' '+g);return q.split(/\s+/).every(w=>h.includes(w))});
     o.append(el('div',l.length?l.length+" ilaç":"Eşleşen ilaç yok.",'color:var(--dim)'));l.slice(0,50).forEach(([x])=>o.append(kart(x)));return}
-  if(sec!==''){V[tur==='R'?'P':'D'][+sec].l.forEach(a=>{const x=bul(tur,a);if(x)o.append(kart(x))});o.append(el('small',tur==='R'?"Örnek paket: alerji, böbrek, gebelik ve kullanılan ilaçlara göre eksilt veya değiştir.":"Örnek liste: hepsi birden verilmez, bulguya göre seç."));return}
+  if(sec!==''){const pk=V[tur==='R'?'P':'D'][+sec],w=window.ETK?ETK.tara(pk.l.join(' '),' '):[];if(w.length){const u=el('div','','background:var(--card2,#fff3cd);border:1px solid var(--line);border-radius:8px;padding:8px;margin:6px 0');u.append(el('b','İlaç uyarıları (bu listede)'));w.forEach(x=>{const d=el('div','','margin-top:4px');d.append(el('b',x.i.join(' + ')+': '),document.createTextNode(x.u));u.append(d)});o.append(u)}
+    pk.l.forEach(a=>{const x=bul(tur,a);if(x)o.append(kart(x))});o.append(el('small',tur==='R'?"Örnek paket: alerji, böbrek, gebelik ve kullanılan ilaçlara göre eksilt veya değiştir.":"Örnek liste: hepsi birden verilmez, bulguya göre seç."));return}
   for(const k of V[tur]){const a=el('details'),s=el('summary',k.ad+" ("+k.l.length+")","cursor:pointer;margin-top:10px;font-weight:600");a.append(s);a.addEventListener('toggle',()=>{if(a.open&&a.childElementCount===1)k.l.forEach(x=>a.append(kart(x)))});o.append(a)}
 }
 function secenek(){const s=$('idurum');s.textContent="";const o=el('option',"Duruma göre seç…");o.value='';s.append(o);V[tur==='R'?'P':'D'].forEach((p,i)=>{const o=el('option',p.ad);o.value=i;s.append(o)})}
@@ -33,6 +34,7 @@ window.ilacAc=async()=>{
   try{const y=await fetch('ilac.txt');if(!y.ok)throw 0;V=ayir(await y.text())}catch(e){$('iliste').textContent="İlaç listesi yüklenemedi. Sekmeye tekrar dokun.";return}
   $('ir').onclick=()=>sec('R');$('ii').onclick=()=>sec('I');$('iq').oninput=gecik(()=>{$('idurum').value='';ciz()});$('idurum').onchange=()=>{$('iq').value='';ciz()};
   sec('R');
+  lazyJs('etkilesim.js').then(()=>{if($('idurum').value!=='')ciz()}).catch(()=>{});
 };
 window.ILAC=()=>V&&{...V,bul};
 })();
