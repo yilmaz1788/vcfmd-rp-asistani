@@ -1,0 +1,153 @@
+@MON
+## İzlem monitörü ve çift damar yolu | Anestezi doktoru / Hemşire
+/me ameliyathane ekibi hastayı dezenfekte edip ameliyathaneye alır; ekip el yıkayıp cerrahi önlük, maske ve bone giyer.
+/me birinci damar yoluna serum bağlayıp üç yollu musluk sistemini kurar, ikinci damar yoluna kan seti için ayrı bir branül hattı hazırlar.
+/me monitörü bağlar: EKG (yeşil çizgi), SpO2 (mavi çizgi, parmak probu), arter hattından invaziv tansiyon (kırmızı çizgi) ve kapnografi EtCO2 (sarı çizgi).
+/do Monitörde ritim, satürasyon, arteriyel basınç ve EtCO2 eğrisi izlenir; EtCO2 sıfırlanırsa tüpün çıktığı veya solunumun durduğu anlaşılır.
+/me alnına BİS sensörünü yapıştırır, anestezi derinliğini 40-60 arasında tutar.
+/do BİS 45; hasta derin uykudadır, ağrı hissetmez ve ameliyat içi uyanıklık riski yoktur.
+@RSI_A
+## Hızlı seri indüksiyon (kanaması olan hasta) | Anestezi doktoru
+/me ağrı için damar yolundan 100 mikrogram Fentanil yavaşça verir.
+/me tansiyonu düşük, kanaması olan hastada Propofol kullanmaz; tansiyonu düşürmediği için 100 mg Ketamin'i damar yolundan yapar.
+/do İlaç damara girince hastanın gözleri kayar, bilinci tamamen kapanır.
+/me kas gevşetici olarak damar yolundan 50 mg Roküronyum basar.
+/do Hastanın kasları kısa süre kasılır, ardından gevşer; solunum durmuştur, hasta tamamen ventilatöre bağımlıdır.
+/me iç kanaması olan hastaya ilk üç saat içinde 1 gram Traneksamik Asit'i serumdan verir.
+/me ameliyata başlamadan 30 dakika önce geniş spektrumlu antibiyotik olarak 2 gram Sefazolin'i serumdan yollatır.
+@RSI_S
+## Hızlı seri indüksiyon (stabil hasta) | Anestezi doktoru
+/me ağrı için damar yolundan 100 mikrogram Fentanil yavaşça verir.
+/me tansiyonu stabil hastada uyutucu olarak Propofol'ü (süt gibi beyaz ilaç) damar yolundan, tansiyonu izleyerek yavaş verir.
+/do Hastanın bilinci kapanır; tansiyonda hafif bir düşme olur, serumla dengelenir.
+/me kas gevşetici olarak damar yolundan Roküronyum verir, kaslar gevşeyince entübasyona geçer.
+/do Solunum durmuştur, hasta tamamen ventilatöre bağımlıdır.
+/me ameliyata başlamadan 30 dakika önce 2 gram Sefazolin'i serumdan yollatır.
+@SAHA_KAN
+## Saha: hızlı kan basma ve kemik içi erişim | Paramedik
+/do Kanama durdurulamıyor; hasta masif kan kaybı nedeniyle şoktadır.
+/me buzdolabından aldığı O Rh negatif eritrosit torbasını basınçlı torbanın (pressure bag) kılıfına yerleştirir.
+/me kan setini hastanın koldaki en kalın (16G) damar yoluna bağlar, setin havasını çıkarır.
+/me basınç torbasının pompasını elle sıkarak kılıfı şişirir.
+/do Kılıf şiştikçe kan torbasını ezer; kan damla damla değil, tazyikli şekilde damara girer.
+/do Damarlar şoktan çökmüştür, branül açılamamaktadır.
+/me EZ-IO matkabıyla iğneyi diz kapağının hemen altına, kaval kemiğinin (tibia) proksimal yüzüne hizalar, tetiğe basarak iliğe yerleştirir.
+/do Matkap sesi kesilir; iğne ucu kemik iliğine oturmuştur, serum rahat akmaktadır.
+/me kan hortumunu iğnenin ucuna bağlayıp kanı basınçla kemik iliğinden ana dolaşıma verir.
+@ACILIS_KARIN
+## Cerrahi alet sırası: açılış ve derine iniş (karın) | Genel cerrah / Hemşire
+/me cildi 10 numara bistüri ile avuç içi ve tüm kol gücüyle, tek hamlede uzun ve düz bir hatla keser; epidermis ve dermis geçilir.
+/me deri altındaki sarı yağ dokusuna ulaşınca elektrokoteri (Cut sarı tuş) ister; kılcal kanamaları Coag mavi tuşla mühürler.
+/me fasyayı dişli penset (Adson) ile çadır gibi havaya kaldırır, altındaki bağırsaklardan uzaklaştırarak Metzenbaum makası ile keser.
+/me kalın kas ve bağ dokusu için Mayo makasını, kasları kesmeden ayırmak için ucu kapalı Kelly klempini liflerin arasında açarak küt diseksiyon yapar.
+/me peritonu iki penset arasında kaldırıp bağırsağa zarar vermeden açar.
+/me karın duvarını Balfour ekartörü ile açar, bağırsaklar ezilmesin diye altına ıslak kompres koyar.
+@ACILIS_GOGUS
+## Cerrahi alet sırası: açılış ve derine iniş (göğüs) | Cerrah / Hemşire
+/me cildi 10 numara bistüri ile beşinci kaburga aralığı hizasından, yandan uzun bir hatla keser; koterle kasları kanatmadan ilerler.
+/me kasları Mayo makası ve koterle keser, kaburga aralığındaki kasları kesmek yerine Kelly klempi ile küt diseksiyonla ayırır.
+/me kaburga altından plevraya girer, akciğeri sünger forseps (yuvarlak ağızlı pens) ile zedelemeden tutar.
+/me Finochietto kaburga ayırıcısını iki kaburga arasına oturtup krikoyu çevirerek göğüs kafesini açar.
+/me gerekirse kıkırdak kısımlarında Liston kemik makası ile kaburgayı keser; sternumu tam ortadan ikiye bölmek gerekirse elektrikli sternal testere kullanır.
+/me dar alanlarda (köprücük kemiği gibi) Gigli telli testere ile kemiği altından geçirdiği teli ileri-geri çekerek keser.
+@ACILIS_UZUV
+## Cerrahi alet sırası: açılış ve derine iniş (uzuv) | Cerrah / Hemşire
+/me uzuv kesilerinde tek hamlede, kalın gövdeli 10 numara bistüri ile yaranın uzun eksenine uyan düz bir kesi yapar.
+/me ele ve parmağa yakın, sinirlerin yoğun olduğu küçük bölgelerde milimetrik kesi için 15 numara bistüri kullanır.
+/me deri altı yağa inince koterle kılcal kanamaları mühürleyip kası kesmek yerine Kelly klempi ile küt diseksiyonla ayırır.
+/me kalın kas ve fasya tabakasını Mayo makasıyla, ince dokuyu Metzenbaum ile keser.
+/me yarayı Weitlaner veya Gelpi otomatik ekartörü ile açık tutar; derindeki alan için Farabeuf ve Richardson ekartörlerini asistana verir.
+@ACILIS_ZARIF
+## Cerrahi alet sırası: hassas bölge açılışı | Cerrah / Hemşire
+/me boyun, yüz ve el gibi sinir ve damar yoğunluğu yüksek bölgede 15 numara bistüri ile milimetrik, doku çizgilerine uygun kesi yapar.
+/me deri altını koterle düşük akımda mühürleyerek ilerler, yüz ve boyun sinirlerinin yanında koteri kısa dokunuşlarla kullanır.
+/me dokuları Metzenbaum makasıyla ve Kelly klempi ile küt diseksiyonla açar; kalın kas yoksa Mayo makasını kullanmaz.
+/me yarayı küçük Weitlaner ekartörü ile açık tutar, damar ve sinirleri vessel loop ile işaretleyip kenara alır.
+@ACILIS_KEMIK
+## Cerrahi alet sırası: kemik engelini aşmak | Cerrah / Hemşire
+/me kemikte parçalanmış kenarları Kerrison rongeur (kemik yiyici) ile ufak ufak ısırarak temizler ve mermi yoluna ulaşır.
+/me dar alanda Gigli telli testereyi kemiğin altından geçirip ileri-geri hareketle kemiği keser.
+/me kemiğin kanayan iç yüzeyine Bone Wax (kemik mumu) sürüp sızıntıyı keser.
+/me kemik tozunu ve parçaları serum ile yıkayıp aspiratör ile uzaklaştırır.
+@KANAMA
+## Cerrahi alet sırası: kanama kontrolü ve görüş | Genel cerrah / Hemşire
+/me kanı Yankauer aspiratörle (ucu delikli demir vakum) çeker; karın içinde bağırsakları vakumlayıp yırtmamak için Poole aspiratör kullanır.
+/me aspiratörün hızı yetmezse dev havlu boyutunda 4-5 lap-pad'i (röntgende mavi çizgisi parlar) kanayan bölgeye var gücüyle bastırarak paketler.
+/me kanayan küçük damarın ucunu bulunca hemostatik pens (mosquito klemp) ile yakalayıp kilitler, sonra bağlar.
+/me kanayan ana atardamarı pensle ezmez; Satinsky veya Bulldog klempi ile baraj gibi kapatır, alternatif olarak vessel loop (silikon lastik) ile damarı çekip boğar.
+/do Alan netleşir, kanama kaynağı ve hasarlı doku açıkça görülür.
+@CISIM
+## Cerrahi alet sırası: kurşun ve yabancı cismin çıkarılması | Cerrah
+/me kurşun karaciğer, mide veya kas içindeyse Rus forsepsi (kalın dişli penset) ile sıkıca tutar, çevredeki sinir ve damarlara değmeden çıkarır.
+/me şarapnel dağınıksa veya pıhtı avuçlanacaksa sponge forseps (yuvarlak ağızlı pens) ile dokuları toparlar.
+/me kemiğe çivi gibi saplanmış mermi için Kocher klempi ile kavrayıp sağa sola çevirerek kemikten söker; yumuşak dokuya bu klempi değdirmez.
+/me çıkan parçayı kayda geçirip sayımda ayrı not eder, yarayı çok miktarda serumla yıkar.
+@DAMAR_ONARIM
+## Damar onarımı: temizleme ve dikiş | Damar cerrahı
+/me kopan damarın içinde oluşan pıhtıyı temizlemeden dikmez; ucunda sönük balon taşıyan Fogarty kateterini damarın içinden distale yollar.
+/me Fogarty balonunu şırıngayla şişirip geri çeker, balon siyah pıhtıları önüne katıp dışarı çıkarır (trombektomi).
+/me damarın içini özel uçlu şırıngayla heparinli serum ile yıkar, yeni pıhtı oluşmasını önler.
+/me damarı asla eriyen iple dikmez; kalıcı mavi Prolene kullanır: aort için 3-0 veya 4-0, şah damarı için 4-0, kasık atardamarı için 5-0 veya 6-0, kol ve bacak atardamarları için 6-0, el ve parmak damarları için 7-0 ile 8-0.
+/me damarın arka duvarını paraşüt tekniğiyle sürekli dikip ipi hemen sıkmaz, bitince çekerek uçları birbirine yaklaştırır; damar içini görerek ilerler.
+/me damarın 5 cm'lik kısmı tamamen yok olmuşsa uçlar birbirine yetişmez; kesilip hazırlanmış beyaz PTFE (teflon) greft ile uç uca köprü kurar.
+/do Klempler açılır, distal nabız ve kapiller dolum geri gelir; anastomozdan sızıntı olmadığı doğrulanır.
+@AKCIGER
+## Akciğer: ölü doku temizliği ve onarım | Göğüs cerrahı
+/me mermi yolunda yanmış, morarmış, pelte gibi ölü akciğer dokusunu (nekroz) Metzenbaum makası veya bistüri ile sağlıklı pembe doku kalana kadar keser.
+/me akciğer ucu tamamen parçalanmışsa lineer GIA stapler'ı hasarlı kısma kıstırır, tetiğe basıp ölü dokuyu keserken üç sıra titanyum zımba ile hava sızdırmaz kapatır (wedge rezeksiyon).
+/me akciğerin ortasındaki küçük kurşun deliğini 3-0 veya 4-0 Vicryl ile içeriden dışarıya doğru dikerek kapatır; bıçak yarasında pledget (teflon keçe) destekli 3-0 veya 4-0 Prolene ile sürekli matres dikiş atar.
+/me göğüs boşluğunu ılık serum fizyolojik ile doldurur, anestezi uzmanından ciğerlere sertçe hava bastırmasını ister (su altı sızıntı testi).
+/do Suyun içinde kabarcık çıkıyor mu? Kabarcık görülen yerde dikiş hava kaçırıyordur; cerrah ekstra dikiş atar.
+/me nefes borusu (trakea) yaralanmasında 3-0 PDS ile her dikişi tek tek atıp bağlar (aralıklı dikiş).
+@KATI
+## Katı organ onarımı: karaciğer, dalak, böbrek | Genel cerrah
+/me karaciğer ve dalak kanlı süngerdir; ince iple dikmeye kalkmaz, kalın 0 veya 1 numara Vicryl/PDS ile derin matres dikişi atar.
+/me dikişi küt uçlu (blunt) iğne ile atar; iğne karaciğerin içindeki damarları delmez, dokunun etrafından dolanır.
+/me ip dokuyu kesmesin diye dikişin altına teflon yastıkçık veya hastanın kendi doku parçalarını koyar.
+/me yarık derinse içine Surgicel (kan durdurucu ağ) basar; delik çok büyükse hastanın karın yağından (omentum) tıkaç keser, deliğe yerleştirip karaciğeri üstünden diker.
+/do Yarıktan sızan kanama durur, organ yüzeyi kuru kalır.
+@GIS
+## Mide ve bağırsak onarımı | Genel cerrah
+/me mide ve bağırsak delik kenarlarını 3-0 İpek veya Vicryl ile tek tek ve iç kat dikişlerle kapatır; asit ve dışkı karın içine sızmamalıdır.
+/me iç kat dikiş hattının üstüne ikinci bir kat serozal Lembert dikişi atar; çift katlı kapama (Lembert / Connell) sızdırmazlığı güvenceye alır.
+/me bağırsak tamamen koptuysa yırtık kısımları keser; sağlam iki ucu yan yana getirip bowel (GIA) stapler ile anastomoz yapar.
+/do Anastomoz hattından sızıntı olmadığı, ince bağırsağın iyi kanlandığı doğrulanır.
+@KALPACIL
+## Kalp ve kalp zarı yaralanmasında müdahale | Göğüs / Kalp cerrahı
+/do Monitörde taşikardi ve ağır hipotansiyon izlenir; kalp zarı kanla dolu, gergin ve balon gibi şişkin.
+/me 11 numara sivri bistüri ile gergin perikarda küçük bir çentik atar, Metzenbaum makasını delikten sokup zarı boydan boya keser (perikardiyotomi).
+/do Zar kesilince basınçla sıkışmış siyah pıhtılar fışkırır; kalp odacıkları kanla dolar, tansiyon toparlanır.
+/me kalp duvarındaki delik kanıyorsa kalbe klemp veya pens takmaz; eldivenli işaret parmağıyla deliğe bastırarak geçici kanamayı durdurur (dijital oklüzyon).
+/me delikten Foley kateteri ventriküle iterek balonu şişirir, geri çekip balonu delikte içeriden kilitler; kanama durur.
+/me pledget (teflon keçe) destekli 3-0 Prolene ile balonun çevresinden dikişleri atar, düğümü sıkmadan önce asistana "Balonu indir ve çek!" der, kateter çıkar çıkmaz düğümler.
+/me kalp kası yorgunsa ve tansiyon düşükse kasıktan kılavuz telle intra-aortik balon pompası (IABP) kateterini aortta kalp çıkışına kadar ilerletir; balon EKG ile senkronize olarak diyastolde şişer, sistolde söner.
+@ARREST
+## Ameliyat masasında kalp durursa: açık masaj ve iç şok | Göğüs cerrahı / Anestezi
+/do Masif kan kaybıyla kalp durursa monitörden uzun, kesintisiz bir "diiiip" sesi gelir (asistoli); göğüs açıkken dıştan masaj ve dış şok etkisizdir.
+/me iki elini açık göğüsten sokup kalbi avuç içine alarak saniyede bir ritmik sıkıp kanı vücuda pompalar (açık kalp masajı).
+/do Kalp elektriksel olarak titremektedir (ventriküler fibrilasyon).
+/me steril çelik internal paddle'ları (çorba kaşığı büyüklüğünde iç elektrotlar) çıplak kalbin iki yüzeyine yapıştırır, "Herkes çekilsin, 20 Joule!" diyerek şok verir.
+/do Şoktan sonra kalp güçlü şekilde kasılır, ritim sinüse döner.
+/me yanıt gelmezse kalp kasının içine uzun iğneyle doğrudan Epinefrin enjekte eder.
+@KAPAT_GOGUS
+## Kapatma: göğüs (sternum, dren, sayım) | Cerrah / Hemşire
+/me hemşire sünger, iğne ve alet sayımını sesli doğrulamadan göğsü kapatmaz.
+/me toraks drenini (göğüs tüpü) yerleştirir; tüpü 1-0 ipek ile giriş yerinin yanına önce U (horizontal matres) dikişi atıp düğümü sıkmadan bırakır (purse-string).
+/me ipleri tüpün gövdesine Roma sandaleti tekniğiyle çaprazlayarak sarar, en tepeye düğüm atar; böylece tüp öksürükle yerinden çıkmaz.
+/me tüpü su altı drenaj sistemine bağlar, hava sızdırmazlığını kontrol eder.
+/me kaburgaları approximator (kanca) ile yaklaştırır; sternum açıldıysa kalın çelik tellerle sarar ve penseyle sıkıp kilitler.
+/me kas ve fasya tabakalarını Vicryl ile kat kat kapatır, cildi zımba veya subkütiküler dikişle kapatır.
+@KAPAT_KARIN
+## Kapatma: karın (dren, periton, fasya, cilt) | Cerrah / Hemşire
+/me hemşire sünger, iğne ve alet sayımını sesli doğrular; sayım tamam olmadan cerrah karnı kapatmaz.
+/me ameliyat bölgesinde sonradan birikecek kan veya sıvı için hortumlu silikon Jackson-Pratt veya Hemovac dren yerleştirir, ucunu deriden dışarı çıkarır.
+/me drenin cilde girdiği yerin yanına 2-0 veya 3-0 ipek ile sabitleme dikişi atar, uzun bıraktığı iplerle hortumu sıkıca sarıp düğümler (kravat tekniği); dren çekilecekte yalnızca bu ip kesilir.
+/me önce en alttaki periton, ardından kalın kas zarı fasyayı 0 numara Vicryl veya 1-0 loop PDS ile sımsıkı dikip kapatır; fasya gevşek kalırsa bağırsaklar dikişten dışarı fıtıklaşır (evisserasyon).
+/me zaman darsa cildi cilt zımbası ile tık-tık boydan boya zımbalar; zaman varsa deri altından eriyen iple subkütiküler dikiş atıp üstüne Dermabond veya Steri-Strip çeker.
+/me yaranın üstünü steril kompres ve flasterle kapatır.
+@KAPAT_UZUV
+## Kapatma: uzuv ve yumuşak doku | Cerrah / Hemşire
+/me hemşire sünger, iğne ve alet sayımını sesli doğrular.
+/me yara boşluğunda kan birikmesin diye hortumlu Hemovac veya Jackson-Pratt dren yerleştirir; ipek ile cilde sabitler.
+/me derin kas ve cilt altı dokuyu Vicryl 2-0 ile sekiz (8) dikişi tekniğiyle, fasyayı ayrı dikişle kapatır.
+/me cildi zımba ile veya zaman varsa deri altı eriyen dikiş ve Dermabond ile kapatır; üstünü steril kompres ve flasterle örter.

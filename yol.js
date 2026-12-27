@@ -200,10 +200,27 @@ function agirlik(ad,m){
   return"C";
 }
 const KS=(()=>{const o={};let c;for(const x of KAN){if(x.startsWith('## Kan nakli: ')){c=x.slice(14).split(' | ')[0];o[c]=[x]}else if(c)o[c].push(x)}return o})();
+// bir senaryoda eritrosit + en fazla bir ek ürün: masif kanamada plazma (1:1), trombosit yalnızca trombosit sorunu varsa
+function urunPlan(ad,m,t){
+  const n=norm(ad+" "+m);
+  const trom=/trombositopeni|antiagregan|losemi|kok hucre|kemik iligi/.test(n);
+  const tdp=!trom&&(t==="A"||/varfarin|antikoag|koagulopati|dic|karaciger nakli|karaciger yetmez/.test(n));
+  return{tdp,trom};
+}
+function urunDuzelt(m,t,pl){
+  const e=pl.trom?"eritrositi ısıtıcıdan, trombositi ısıtmadan ayrı setten verir":pl.tdp?"eritrosit ve plazmayı ısıtıcıdan 1:1 oranında verir":"yalnızca ısıtılmış eritrosit süspansiyonunu verir";
+  return m.split('\n').map(l=>{
+    if(/Masif Transfüzyon Protokolü başlatır, ısıtılmış kan ve plazma ile oda sıcaklığındaki trombositi verir/.test(l))return pl.trom?"/me şok bulgusunda Masif Transfüzyon Protokolü başlatır, ısıtılmış eritrosit verir; trombosit sorunu olduğu için trombositi ısıtmadan ayrı setten verir.":"/me şok bulgusunda Masif Transfüzyon Protokolü başlatır, ısıtılmış eritrosit ve taze donmuş plazmayı 1:1 verir; trombosit endikasyonu TEG sonucuna göre ayrıca değerlendirilir.";
+    if(/kan, plazma ve trombositi eşit oranda verir; trombositi ısıtmaz/.test(l))return"/me "+e+".";
+    if(/bir ünite kan, bir ünite plazma, bir ünite trombosit sırasıyla verir/.test(l))return pl.trom?"/me bir ünite eritrosit verir, ardından trombositi ısıtmadan ayrı setten verir; plazma endikasyonu yoktur.":"/me bir ünite eritrosit, bir ünite plazma sırasıyla verir; ikisini de ısıtır, trombosit endikasyonu yoktur.";
+    if(/"Masif Transfüzyon Protokolü başlatın!" der, O negatif kan ve TDP/.test(l))return pl.trom?'/me "Masif Transfüzyon Protokolü başlatın!" der, O negatif kanı ısıtıcıdan, trombositi ısıtmadan ayrı setten verdirir.':'/me "Masif Transfüzyon Protokolü başlatın!" der, O negatif kan ve TDP\'yi ısıtıcıdan verdirir; trombosit gerekirse TEG sonucuna göre ayrıca istenir.';
+    if(/plazma ve trombosit endikasyonu yoktur/.test(l)&&(pl.tdp||pl.trom))return"/me tansiyon düşerse önce ısıtılmış eritrosit süspansiyonunu verir; "+(pl.trom?"trombosit sorunu için trombositi ayrı setten verir.":"pıhtılaşma bozukluğu için plazmayı ayrı setten verir.");
+    return l;
+  }).join('\n');
+}
 function kanSec(ad,m,t){
   const n=norm(ad+" "+m),adn=norm(ad);
-  const tdp=t==="A"||/varfarin|antikoag|koagulopati|dic|karaciger nakli|karaciger yetmez/.test(n);
-  const trom=t==="A"||/trombositopeni|antiagregan|losemi|kok hucre|kemik iligi|dic/.test(n);
+  const pl=urunPlan(ad,m,t),tdp=pl.tdp,trom=pl.trom;
   const adlar=["İstem ve kan örneği","Çift kişi doğrulaması","Hat ve set hazırlığı","Eritrosit süspansiyonu verme"];
   if(tdp)adlar.push("Taze donmuş plazma (TDP) verme");
   if(trom)adlar.push("Trombosit verme");
@@ -216,6 +233,8 @@ function kanSec(ad,m,t){
         x=x.replace("0 Rh negatif eritrosit ve AB plazma ister","0 Rh negatif eritrosit ister");
         if(!tdp&&!trom)x=x.replace("plazma ve trombosit","eritrosit");
       }
+      if(t!=="A"&&/stabil hastada ilk 15 dakika yavaş/.test(x)){r.push(x);r.push("/me infüzyon pompasında hızı saatte 100 mL'ye ayarlar; ünitenin yaklaşık 2 saatte bitmesini bekler.");continue}
+      if(pl.tdp&&!pl.trom&&/oda sıcaklığında çalkalayıcıdan/.test(x)){}
       r.push(x);
     }
   }
@@ -239,13 +258,74 @@ function kan0(ad,m){
   if(m.includes('## Kan nakli: '))return m;
   const t=agirlik(ad,m);m=duzelt(m,t);
   if(t==="C")return m;
+  m=urunDuzelt(m,t,urunPlan(ad,m,t));
   const s=m.split('\n');let i=s.findIndex(x=>/plazma|trombosit|eritrosit|Transfüzyon Protokolü|\bTDP\b/.test(x));
   if(i<0&&/kopan (kol|bacak|el|ayak)|kesilen bacak|ampütasyon|sıkışan (bacak|kol)/i.test(ad))i=s.findIndex(x=>/kan ürünlerini ayırtır/.test(x));
   if(i<0)return m;
   let j=s.findIndex((x,k)=>k>i&&x.startsWith('## '));if(j<0)j=s.length;
   s.splice(j,0,...kanSec(ad,m,t));return s.join('\n');
 }
-function kan(ad,m){const t=agirlik(ad,m);return cihazEkle(ad,kan0(ad,m),t)}
+
+// ameliyathane cerrahi rehberi (genel cerrahi kitapçığından): alet sırası, RSI, kanama kontrolü, onarım, kapatma
+let CR;const cerrahiMetni=()=>{if(!CR){CR={};let t="";try{if(typeof XMLHttpRequest!=="undefined"){const x=new XMLHttpRequest();x.open("GET","cerrahi.txt",false);x.send();t=x.responseText}else t=require("fs").readFileSync("/home/claude/rp/cerrahi.txt","utf8")}catch(e){}t.split(/\n(?=@)/).forEach(b=>{const i=b.indexOf("\n");if(i>0)CR[b.slice(1,i).trim()]=b.slice(i+1).trim()})}return CR};
+function cerrahiler(ad,m,t){
+  const n=norm(ad),ids=cihazlar(ad,m,t);
+  if(!ids.length)return null;
+  const ozel=ids.some(x=>/^(APENDIS|KORNEA|BAGIS|NAKIL|KALP|KALPROBOT|KORONER|PIL)$/.test(x));
+  const kalpYar=/kalp yaralan|tamponad/.test(n);
+  if(ozel&&!kalpYar)return null;
+  const pen=/kursun|bicak|demir|sarapnel|bomba|ic kanama|torakotomi|laparotomi|ameliyat|kalp yaralan/.test(n);
+  const gogus=(/gogus|torakotomi|kalp yaralan/.test(n))&&pen&&!/kafatasi/.test(n);
+  const karin=(/karin|laparotomi/.test(n))&&pen&&!/kafatasi|sikisan/.test(n)&&!kalpYar;
+  const uzuv=/\bkol\b|bacak|omuz|\bel\b|\belden|uyluk|diz|ayak|kasik|kalca|pelvis|uzuv|femur|tibia|humerus|civileme/.test(n)&&!/sikisan|ampute/.test(n);
+  const boyun=/boyun/.test(n),yuz=/\byuz\b|\bcene\b/.test(n);
+  const kemik=/kafa|kraniyotomi|omurga|sirt/.test(n)&&/kursun|kraniyotomi|ameliyat/.test(n);
+  const damar=(/fiskir|atardamar|damar|kasik|ic kanama/.test(n)&&(uzuv||boyun))&&!/kopan|kesilen/.test(n);
+  const cisim=/kursun|sarapnel|demir|bomba|bicak/.test(n)&&!/kafa|omurga|sirt|kopan|kesilen/.test(n);
+  const pre=[],mid=[],son=[];
+  if(gogus)pre.push("ACILIS_GOGUS");
+  if(karin)pre.push("ACILIS_KARIN");
+  if(uzuv&&!gogus&&!karin)pre.push("ACILIS_UZUV");
+  if(boyun||yuz)pre.push("ACILIS_ZARIF");
+  if(kemik)pre.push("ACILIS_KEMIK");
+  if(gogus||karin||damar||(uzuv&&/ic kanama|fiskir|atardamar|kasik|pelvis/.test(n)))pre.push("KANAMA");
+  if(cisim)mid.push("CISIM");
+  if(damar)mid.push("DAMAR_ONARIM");
+  if(gogus&&!kalpYar)mid.push("AKCIGER");
+  if(kalpYar||(gogus&&t==="A"&&/kursun|bicak/.test(n)))mid.push("KALPACIL");
+  if(karin){mid.push("KATI");mid.push("GIS")}
+  if(kalpYar||(gogus&&t==="A"))mid.push("ARREST");
+  if(gogus)son.push("KAPAT_GOGUS");else if(karin)son.push("KAPAT_KARIN");else if(uzuv||boyun||yuz)son.push("KAPAT_UZUV");
+  if(!pre.length&&!mid.length&&!son.length)return null;
+  return{pre,mid,son,rsi:t==="A"?"RSI_A":"RSI_S"};
+}
+function cerrahiEkle(ad,m,t){
+  const c=cerrahiler(ad,m,t);if(!c)return m;
+  const B=cerrahiMetni(),G=a=>a.map(i=>B[i]).filter(Boolean).join('\n').split('\n').filter(Boolean);
+  const L=m.split('\n'),ad0=l=>l.split(' | ')[0],H=(i)=>L[i].startsWith('## ');
+  const sonra=i=>{i++;while(i<L.length&&!H(i))i++;return i};
+  const ek=[];
+  // orta/son anchor için cerrahi aşamayı bul
+  const ilk=L.findIndex(l=>l.startsWith('## ')&&/ameliyat|torakotomi|laparotomi|kraniyotomi|fiksasyon|çivileme|onarım|replantasyon|girişim/i.test(ad0(l))&&!/hazırlığı|kararı|sonu|sonrası|devir|taburcu|rehabilitasyon|cihaz|monitör|alet/i.test(ad0(l)));
+  // son: ameliyat sonu / sayım / uyandırma / devir aşamasından önce (kan nakli aşamaları sayılmaz)
+  let k=L.findIndex((l,i)=>i>ilk&&ilk>=0&&l.startsWith('## ')&&!/^## Kan nakli/.test(l)&&/ameliyat sonu|sayım|uyandırma|devir|yoğun bakım|taburcu|rehabilitasyon|takip/i.test(ad0(l)));
+  if(k>=0)ek.push([k,G(c.son)]);
+  // orta: kapatma aşamasından önce
+  let km=-1;
+  if(ilk>=0)km=L.findIndex((l,i)=>i>ilk&&l.startsWith('## ')&&!/^## Kan nakli/.test(l)&&/kapat|kapanış|sayım|uyandırma|devir/i.test(ad0(l)));
+  if(km>=0)ek.push([km,G(c.mid)]);
+  // anestezi aşamasından sonra izlem ve RSI; steril saha sonrası alet açılışı
+  let z=L.findIndex(l=>/^## (Ameliyat hazırlığı ve anestezi|Anestezi)\b/.test(l));
+  let a=-1;for(let i=L.length-1;i>=0;i--)if(/^## (Steril saha|Ameliyathane ve anestezi)\b/.test(L[i])){a=sonra(i);break}
+  if(a<0&&z>=0)a=sonra(z);
+  if(a>=0)ek.push([a,G(c.pre)]);
+  if(z>=0)ek.push([sonra(z),G([c.rsi,"MON"])]);
+  if(t==="A"){const s=L.findIndex(l=>/^## Nakil/.test(l));if(s>0&&L.slice(0,s).some(l=>/Paramedik/.test(l)))ek.push([s,G(["SAHA_KAN"])])}
+  ek.sort((p,q)=>q[0]-p[0]);
+  for(const [x,s] of ek)if(s.length)L.splice(x,0,...s);
+  return L.join('\n');
+}
+function kan(ad,m){const t=agirlik(ad,m);return cihazEkle(ad,cerrahiEkle(ad,kan0(ad,m),t),t)}
 function sivi(ad,m,g,anahtar){
   if(g==="Dikiş rehberi"||g==="Ameliyat"||m.includes('## Sıvı: '))return m;
   const n=norm(ad+" "+(anahtar||"")),r=S.find(x=>x[0].test(norm(ad)))||S.find(x=>x[0].test(n));
