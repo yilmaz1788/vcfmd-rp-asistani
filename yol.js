@@ -339,8 +339,8 @@ function cerrahiEkle(ad,m,t){
 }
 
 // kırık: kaymamış / kaymış aşama aşama (kayma.txt, ilk kullanımda yüklenir)
-let KB;const kaymaMetni=()=>{if(!KB){KB={};let t="";try{if(typeof XMLHttpRequest!=="undefined"){const x=new XMLHttpRequest();x.open("GET","kayma.txt",false);x.send();t=x.responseText}else t=require("fs").readFileSync("/home/claude/rp/kayma.txt","utf8")}catch(e){}t.split(/\n(?=@)/).forEach(b=>{const L=b.split("\n"),h=L.shift().slice(1).split("|"),o={ad:h[1],D:[],N:[],K:[]};let c=null;L.forEach(l=>{if(/^#[DNK]$/.test(l))c=l[1];else if(c&&l.trim())o[c].push(l)});KB[h[0]]=o})}return KB};
-const KAYMA_BOLGE=[["onkol",/on kol|radius|ulna|dirsek/],["bilek",/el bilegi|skafoid|distal radius/],["el",/el ve parmak|el parmagi|^el \+|\+ el\b/],["humerus",/ust kol|humerus/],["omuz",/omuz/],["kopruck",/kopruc/],["kaburga",/kaburga/],["pelvis",/pelvis|sakrum/],["kalca",/kalca|femur boynu/],["femur",/uyluk|femur saf/],["patella",/diz kapag|patella|\+ diz\b/],["tibia",/bacak|tibia|kaval/],["ayakbilek",/ayak bilegi/],["ayak",/ayak tarak|topuk|metatars|ayak parmak/]];
+let KB;const kaymaMetni=()=>{if(!KB){KB={};let t="";try{if(typeof XMLHttpRequest!=="undefined"){const x=new XMLHttpRequest();x.open("GET","kayma.txt",false);x.send();t=x.responseText}else t=require("fs").readFileSync("/home/claude/rp/kayma.txt","utf8")}catch(e){}t.split(/\n(?=@)/).forEach(b=>{const L=b.split("\n"),h=L.shift().slice(1).split("|"),o={ad:h[1],ops:h[2]==="A",D:[],N:[],K:[],A:[]};let c=null;L.forEach(l=>{if(/^#[DNKA]$/.test(l))c=l[1];else if(c&&l.trim())o[c].push(l)});KB[h[0]]=o})}return KB};
+const KAYMA_BOLGE=[["onkol",/on kol|radius|ulna|dirsek/],["bilek",/el bilegi|skafoid|distal radius/],["el",/el ve parmak|el parmagi|^el \+|\+ el\b/],["humerus",/ust kol|humerus saf/],["omuz",/omuz/],["kopruck",/kopruc/],["kaburga",/kaburga/],["pelvis",/pelvis|sakrum/],["kalca",/kalca|femur boynu/],["femur",/uyluk|femur saf/],["patella",/diz kapag|patella|\+ diz\b/],["tibia",/bacak|tibia|kaval/],["ayakbilek",/ayak bilegi/],["ayak",/ayak tarak|topuk|metatars|ayak parmak/]];
 function kaymaEkle(ad,m){
   const n=norm(ad);
   if(!/kirik|catlak|kirig/.test(n)||/kafa|omurga|servikal|torakal|lomber|\bc1\b|\byuz\b|le fort|temporal|mandibula/.test(n)||m.includes('## Kayma değerlendirmesi'))return m;
@@ -358,8 +358,10 @@ function kaymaEkle(ad,m){
     const e=anahtar.length>1||k!=="genel"?": "+o.ad:"";
     const D=(j===0&&not?[not]:[]).concat(o.D);
     ek.push("## Kayma değerlendirmesi"+e+", kaymış mı kaymamış mı? | Ortopedist / Radyolog",...D);
-    ek.push("## Kaymamış kırık"+e+": aşama aşama | Ortopedist / Hemşire",...o.N);
-    ek.push("## Kaymış kırık"+e+": aşama aşama | Ortopedist / Anestezi doktoru",...o.K);
+    const acik=/acik/.test(n),cokp=/cok parcali/.test(n),cat=/catlak|sac teli|hairline|stres/.test(n);
+    if(!acik&&!cokp)ek.push("## Kaymamış kırık"+e+": aşama aşama | Ortopedist / Hemşire",...o.N);
+    if(!acik&&!cokp&&!o.ops&&o.K.length)ek.push("## Kaymış kırık"+e+": ameliyatsız tedavi (redüksiyon, alçı veya askı) | Ortopedist / Anestezi doktoru",...o.K);
+    if(!cat)ek.push("## Kaymış kırık"+e+": ameliyat gerekiyorsa | Ortopedist / Anestezi doktoru",...o.A);
   });
   if(!ek.length)return m;
   L.splice(i,0,...ek);return L.join('\n');
