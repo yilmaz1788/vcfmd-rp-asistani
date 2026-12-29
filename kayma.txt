@@ -1,0 +1,290 @@
+@genel|kırık bölgesi
+#D
+/me iki yönlü (ön-arka ve yan) grafiyi ışık kutusuna asar; kırık hattının tek mi çok mu olduğuna, kemik uçlarının birbirine göre durumuna bakar.
+/me kayma (translasyon) için kemik uçlarının birbirinden kaç milimetre ayrıldığını, açılanma için iki parçanın eksen farkını derece olarak, rotasyon için parçaların dönüp dönmediğini ve kısalma için boyun kaç santim kısaldığını ölçer.
+/do Kemik uçları karşılıklı oturuyor mu, kenar kenara mı kaymış, yoksa kemik boyu kısalmış mı?
+/me kırığa komşu eklemin yüzeyine bakar; eklem içine uzanan ve 2 milimetreden fazla basamak yapan kırığı kaymış sayar.
+/me ayrıca sağlam tarafın grafisiyle karşılaştırıp boy ve dönüklük farkını doğrular.
+#N
+/do Kırık hattı görünüyor ama kemik uçları hizalı; kayma ve açılanma yok, kırık kaymamış.
+/me elle hafif çekip nabız, kılcal dolum ve hissi kontrol eder; deride gerilme veya çadırlaşma olmadığını doğrular.
+/me redüksiyon gerekmediği için kemiği zorlamaz; kırık bölgeyi kemik uçlarını oynatmadan atelle ya da alçıyla tespit eder.
+/me atelin eklem üstünden ve altından en az bir eklemi aşmasını ve sargının sıkmamasını kontrol eder.
+/me ilk 48-72 saat şişme için yarım alçı (atel) uygular, bölgeyi kalp hizasından yukarı kaldırır ve bezli buz koydurur.
+/me parmak veya ayak ucu hareketini, rengini ve hissini 24 saat boyunca saat başı kontrol ettirir.
+/me 5-7 gün içinde kontrol grafisi çektirir; kırığın sonradan kaymadığını görmeden tam alçıya geçmez.
+/do Kontrol grafisinde kayma çıkarsa kaymış kırık akışına geçilir.
+/me 4-8 haftalık alçı ve ardından fizik tedavi planını anlatır, ek müdahale gerekmediğini kaydeder.
+#K
+/do Kemik uçları birbirinden ayrılmış; kırık kaymış, ölçülen kayma ve açılanma kabul edilen sınırın üzerinde.
+/me önce nabız, kılcal dolum, his ve parmak hareketini yazarak damar-sinir hasarını kaydeder; yoksa kırık redüksiyondan önce ve sonra bu muayeneyi tekrarlar.
+/me hastayı bilgilendirip onam alır, damar yolundan ağrı kesici ve sedasyonu anestezi eşliğinde başlatır.
+/me kırık hematomuna lokal anestezik enjekte eder veya bölgesel blok yapar, kasların gevşemesini bekler.
+/me kırığı oluşturan yönün tersine önce çekiş (traksiyon) uygular, kemik uçlarını birbirinden kurtarır, sonra kaymayı ve açılanmayı düzeltecek şekilde baskı verip oturtur.
+/me redüksiyon sırasında kemik uçlarının kayarak oturduğunu elle hisseder.
+/me redüksiyon sonrası uzun veya kısa alçı atel hazırlar, kemik ucuna baskı uygulamadan kalıplayıp bandajla sarar.
+/me atel sertleşirken elini kırık hizasında tutarak redüksiyonu korur.
+/me sargı sonrası nabzı, kılcal dolumu, hissi ve parmak hareketini yeniden kontrol eder.
+/me redüksiyon sonrası kontrol grafisi çektirir; ölçülen kayma ve açılanmayı karşılaştırır.
+/do Redüksiyon sonrası kayma kabul edilebilir sınırda mı, kırık hizalı mı?
+/me hizalanamayan, tekrar kayan, eklem içi basamağı 2 milimetreden büyük kalan veya damar-sinir hasarlı kırıkta ameliyat kararı verir; açık redüksiyon ve plak-vida ya da intramedüller çivi planlar.
+/me ameliyat bekleyen hastayı aç bırakır, ekstremiteyi atelli ve yüksekte tutar, kan ve damar-sinir izlemini saatlik yapar.
+
+@onkol|ön kol (radius-ulna)
+#D
+/me ön kol grafisini dirsek ve el bileğini içine alacak şekilde iki yönlü çektirir; radius ile ulnanın aynı hizada olup olmadığına bakar.
+/me radius veya ulna şaftında kayma (kortikal temas), açılanma (10 dereceden fazla mı) ve dönüklük (bicipital tüberkül - radius stiloid ilişkisi) ölçer.
+/do İki kemikte birden mi kırık var? Radyo-ulnar eklem (Monteggia veya Galeazzi) yerinde mi?
+/me kırığın yalnızca ulnada olduğu, 50 dereceden az açılanma ve %50'den az kayma gösterdiği durumu kaymamış (izole ulna sopa kırığı) sayar.
+#N
+/do Radius ve ulna hizalı; açılanma 10 dereceden az, kemik uçları yerinde; kaymamış kırık.
+/me dirsek 90 derece bükülü, ön kol nötr rotasyonda olacak şekilde dirsek üstünden el bileği ve el altına kadar uzun kol atel uygular.
+/me başparmak tabanından el yumruğu kapanacak şekilde parmak uçlarını açık bırakır, parmakları hareket ettirmesini ister.
+/me bölgeyi yükseltir, buz uygular, kompartman gerginliğini (ön kolda gergin şişlik, parmakları pasif uzatınca ağrı) 24 saat boyunca izler.
+/me 1 hafta sonra kontrol grafisi alır; kayma yoksa uzun kol alçıya geçer, 6-8 haftada kemik kaynayana kadar rotasyon hareketi yaptırmaz.
+/me izole ulna kırığında kısa kol alçı veya fonksiyonel brace (koruyucu bilek bandı) uygular.
+#K
+/do Radius ve ulna kaymış; yetişkinde iki kemik birden kaymışsa ameliyat gerekir.
+/me nabız ve hissi kaydeder, kompartman riskini yazıp acil atel uygular: dirsek 90 derece, uzun kol atel.
+/me redüksiyonu anestezi altında yapmayı veya doğrudan ameliyata geçmeyi seçer; kaymış çift kemik kırığında kapalı redüksiyonla hizayı korumak güçtür.
+/me radiusu volar, ulnayı subkütan yoldan açar, her kemiğe 3.5 mm kilitli kompresyon plağı yerleştirir, en az 6 korteks vidalar.
+/me radyo-ulnar eklemin stabil olduğunu ve rotasyonun serbest döndüğünü ameliyat içi test eder.
+/me skopiyle kırık hizasını, plak konumunu ve vida boylarını doğrular.
+/me ameliyat sonrası atel yapar, 2 hafta sonra dikişi alır, rotasyonu erken başlatır.
+/me çocukta veya kaymamış çocuk kırığında kapalı redüksiyon ve uzun kol alçı yeterlidir; yetişkinde yeterli değildir.
+
+@bilek|el bileği (distal radius)
+#D
+/me el bileği PA ve yan grafisini çektirir; radyal yükseklik, radyal eğim ve volar tilt değerlerini ölçer.
+/me kaymamış sayılan değerleri not eder: radyal yükseklik 10 mm üzeri, radyal eğim 15 derece üzeri, volar tilt 0-20 derece, eklem basamağı 2 mm altı.
+/me dorsale (arkaya) kaymayı yan grafide, radyal kısalmayı ön grafide gösterir; eklem içine uzanıyorsa BT ister.
+/do Eklem yüzeyinde basamak veya boşluk var mı? Karpal tünel belirtisi (median sinir) var mı?
+#N
+/do Eklem yüzeyi düzgün, tilt ve radyal yükseklik normal sınırda; kayma yok, kırık stabil.
+/me el bileğini hafif fleksiyon ve ulnar deviasyondan kaçınarak nötr konumda, dirsek altından kısa kol atelle (volar veya sugar-tong) tespit eder.
+/me parmakların metakarpofalangeal eklemlerini serbest bırakıp parmak hareketini teşvik eder.
+/me ilk hafta şişlik çekildikçe atelin sıkmadığını kontrol eder, medyan sinir (başparmak-işaret-orta parmak hissi) muayenesini her vizitte tekrarlar.
+/me 1 ve 2. haftalarda kontrol grafisi çektirir, kayma gelişmezse kısa kol alçıya geçip toplam 4-6 hafta tutar.
+#K
+/do Distal radius kaymış (Colles tipi dorsal kayma ya da Smith tipi volar kayma), vilka (çatal) deformitesi var.
+/me ağrı kesici verir, hematom bloğu için kırık hematomuna 5-10 mL lokal anestezik enjekte eder, 5 dakika bekler.
+/me parmakları finger-trap sistemine asıp 3-5 kg ağırlıkla 5-10 dakika çekiş uygular.
+/me dorsale kaymış kırıkta önce traksiyonla kemik uçlarını ayırır, başparmağıyla distal parçayı volar fleksiyon ve ulnar deviasyona getirip oturtur.
+/me sugar-tong atel uygular, kemik uçlarına baskı uygulamadan kalıplar, kontrol grafisi çektirir.
+/do Redüksiyon sonrası radyal yükseklik, eğim ve volar tilt kabul edilen sınırda mı? Eklem basamağı 2 mm'den az mı?
+/me kayma tekrar ediyorsa, eklem içi basamak kalıyorsa veya çok parçalıysa volar kilitli plakla açık redüksiyon yapar.
+/me ameliyatta flexor carpi radialis tendonunun yanından volar yaklaşım yapar, kırığı oturtur, kilitli plak ve vidalarla sabitler, skopiyle doğrular.
+/me karpal tünel sıkışması varsa aynı seansta karpal tüneli açar.
+
+@el|el (metakarp) ve parmak (falanks)
+#D
+/me el grafisini PA, yan ve oblik üç yönlü çektirir; metakarp veya falanks kırığında açılanmayı derece olarak ölçer.
+/me parmaklar yumruk yaparken birbiri üzerinden çaprazlaşıyor mu diye rotasyon kusurunu klinikte kontrol eder.
+/me 5. metakarp boyun kırığında 40-50 dereceye kadar açılanmayı kabul eder; 2. ve 3. metakarpta kabul edilen açılanma çok daha azdır.
+/do Parmaklar birbirine çaprazlaşıyor mu? Tırnak planı düz mu?
+#N
+/do Kırık kaymamış, rotasyon kusuru yok, parmaklar yumrukta paralel.
+/me parmağı yanındaki sağlam parmağa bantlayarak (buddy taping) komşu parmakla birlikte hareket ettirir.
+/me metakarp kırığında ulnar (5. parmak) veya radyal oluk atelini ön kol ortasından parmak uçlarına kadar uygular, MCP eklemini 70 derece bükülü bırakır.
+/me atel süresini 3 hafta tutar, 1 hafta sonra grafiyle kaymayı kontrol eder, 3. haftadan sonra hareket egzersizine geçer.
+#K
+/do Metakarp veya falanks kemik uçları kaymış; rotasyon veya açılanma kabul edilen sınırı aşıyor.
+/me dijital blokla veya hematom bloğuyla parmağı uyuşturur, 5 dakika bekler.
+/me metakarp boynunda Jahss manevrasıyla MCP ve PIP eklemini 90 dereceye bükerek proksimal falanksı yukarı iterek kemiği oturtur.
+/me falanks kırığında traksiyon verip kemik uçlarını karşılıklı getirir; parmağı doğru dizilimde bantlayıp atel koyar.
+/me redüksiyonu tutmuyorsa veya rotasyon düzelmiyorsa K teli, minivida veya mini plakla perkütan ya da açık tespit yapar.
+/me ameliyat sonrası parmak atelini 3-4 hafta tutar, K telini 4 hafta sonra çıkarır ve hareket egzersizine geçer.
+
+@humerus|üst kol (humerus şaftı)
+#D
+/me tüm humerusu omuzdan dirseğe iki yönlü grafide gösterir; şaft kırığında kayma, açılanma ve kısalmayı ölçer.
+/me kabul edilen sınırları değerlendirir: anteroposterior açılanma 20 dereceye, varus-valgus 30 dereceye, kısalma 3 santimetreye kadar.
+/me radial sinir muayenesi için el bileği ve parmak ekstansiyonunu ve el sırtının his bölgesini kontrol eder.
+/do Düşük el (el bileği düşmesi) var mı? Radial sinir etkilenmiş mi?
+#N
+/do Şaft kırığı kaymamış veya sınırlı kaymış; açılanma 20 derecenin altında.
+/me U şeklinde (coaptation) atel yapar: koltuk altından omuz üstüne, dirsek 90 derece bükülü.
+/me kolu askıyla göğse çeker, dik oturtur, uyurken yatırmaz.
+/me 1-2 hafta sonra şişlik inince fonksiyonel brace (Sarmiento) giydirir, pendulum egzersizi başlatır.
+/me kontrol grafisi çekerek kaymanın artmadığını doğrular, toplam 8-12 hafta takip eder.
+#K
+/do Humerus şaftı belirgin kaymış, açılanma kabul edilen sınırı aşıyor veya radial sinir bulgusu var.
+/me radial sinir muayenesini yazıp traksiyon uygulayarak U atel ile geçici sabitler.
+/me açık redüksiyon ve plak-vida (4.5 mm geniş kompresyon plağı) veya intramedüller çivi planlar.
+/me plak için posterior veya anterolateral yaklaşım yapar; radial siniri bularak korur, kırığı oturtup 8 korteks vidalar.
+/me skopiyle hizayı doğrular, ameliyat sonrası askıyla pasif hareket başlatır; sinir hasarı varsa kontrolde elektromiyografi planlar.
+
+@omuz|omuz (humerus başı ve boynu)
+#D
+/me omuz grafisini AP, skapular Y ve aksiller çekilerek ister; Neer sınıflamasına göre kırık parçalarını sayar.
+/me bir parçanın 1 santimetreden fazla ayrılması veya 45 dereceden fazla açılması durumunu kaymış sayar.
+/do Parça sayısı kaç (1, 2, 3 veya 4)? Humerus başı çıkık mı? Aksiller sinir ve nabız normal mi?
+#N
+/do Kırık parçaları 1 cm'den az ayrılmış, açı 45 derecenin altında; Neer tek parça (kaymamış).
+/me kolu omuz askılığıyla göğse sabitler, dirseği 90 derece tutar, ağrı kontrolü sağlar.
+/me ilk 1-2 haftada pendulum (sarkaç) egzersizini başlatır, 2-3 hafta sonra kontrol grafisi çekip pasif hareketlere geçer.
+/me 6 hafta sonra aktif harekete ve güçlendirmeye geçer.
+#K
+/do Humerus başı ve boynu kaymış; iki, üç veya dört parçalı Neer kırığı.
+/me aksiller sinir (omuz yan kısmı hissi, deltoid kasılması) ve nabzı yazar, omuzdan dirseğe sling uygular.
+/me genç hastada kilitli proksimal humerus plağıyla açık redüksiyon yapar, deltopektoral yaklaşımla kırığı oturtup vidalar.
+/me yaşlı ve çok parçalı kırıkta hemiartroplasti veya ters total omuz protezi planlar.
+/me skopiyle plak ve vida konumunu doğrular, ameliyat sonrası askı ve pasif hareketle başlar.
+
+@kopruck|köprücük kemiği
+#D
+/me köprücük grafisini AP ve 15 derece sefalik açılı çektirir; kemik uçlarının kayma ve kısalma miktarını ölçer.
+/me 2 santimetreden fazla kısalma, tam kayma, deri çadırlaşması ve çok parçalı yapıyı cerrahi eşik sayar.
+/do Deride gerilme veya çadırlaşma var mı? Kemik uçları deriyi delmek üzere mi?
+#N
+/do Köprücük kırığı kaymamış veya minimal kaymış; kısalma yok.
+/me kolu kol askısı veya sekiz (8) bandajla omuzları geriye çekecek şekilde tutar.
+/me 2-4 hafta askı verir, ağrı kesince pendulum egzersizi başlatır, 6 haftada kontrol grafisi çeker.
+#K
+/do Köprücük kemiği tam kaymış, 2 cm'den fazla kısalmış veya çok parçalı.
+/me deriyi tehdit eden uç ve nörovasküler bulgu yoksa önce kol askısıyla izler; deri tehdidi, açık kırık veya sporcuda erken fonksiyon için cerrahi seçer.
+/me köprücüğe paralel kesiyle açılıp supraklaviküler sinir dallarını korur, kilitli plak veya intramedüller çivi ile sabitler.
+/me ameliyat sonrası kolu askıda 2 hafta tutar, 6 haftada 90 dereceyi geçen harekete izin verir.
+
+@kaburga|kaburga
+#D
+/me göğüs ön-arka grafisini çektirir; kaburga kırığı sayısını, kayma durumunu ve pnömotoraks-hemotoraks bulgusunu değerlendirir.
+/me akciğer sesini dinler, paradoks solunum (flail segment) olup olmadığına bakar.
+/me kaymış kırık için göğüs duvarı BT'si ister: kaburgalar kortikal genişliğin üzerinde kaymışsa kaymış sayar.
+/do Kaç kaburga kırık? Aynı kaburga birden fazla yerinden mi kırık (flail)? Akciğer sesi var mı?
+#N
+/do Kaburga kırıkları kaymamış, pnömotoraks ve hemotoraks yok.
+/me ağrı kontrolü için bölgesel blok (erector spinae veya interkostal) veya epidural yapar, hastayı insentif spirometreyle derin nefes alıp öksürmeye teşvik eder.
+/me sargıyla göğsü sıkmaz; solunum kısıtlanır ve pnömoni riski artar.
+/me yaşlı veya KOAH'lı hastayı akciğer enfeksiyonu açısından izler, saturasyon düşerse yatırır.
+#K
+/do Kaburgalar kaymış; üç veya daha fazla kaburga iki yerden kırık (flail segment) veya akciğer yaralanması var.
+/me tansiyon ve satürasyonu izler, pnömotoraks-hemotoraks varsa göğüs tüpü hazırlar.
+/me paradoks hareketi düzelmiyorsa mekanik ventilasyon ve bölgesel blok planlar.
+/me stabilizasyon için kaburga plağı (SSRF) takar: kaburgayı kesiyle açar, kılavuz teli ve vidalarla plağı yerleştirir.
+/me ameliyat sonrası solunum fizyoterapisi başlatır, 2-3 gün içinde göğüs tüpünü çekmeyi planlar.
+
+@pelvis|pelvis
+#D
+/me pelvis AP grafisini çektirir; simfizis aralığına, sakroiliak eklemlere ve pubik ramusa bakar.
+/me simfizis diastazı 2.5 santimetreyi aşıyorsa veya sakroiliak aralık açıksa instabil sayar.
+/me BT ve gerekirse inlet-outlet görüntülerle arka halka kırığının kaymasını ölçer.
+/do Tile sınıflaması nedir (A: stabil, B: kısmen stabil, C: instabil)? Karında ve kasıkta hematom var mı?
+#N
+/do Pelvis halkası stabil (Tile A), kemik uçları kaymamış.
+/me yatak istirahatı verir, ağrı kontrolü sağlar, derin ven trombozu için sıkıştırma çorabı ve heparin başlatır.
+/me 1-2 gün sonra koltuk değneğiyle yürümeye başlatır; kırık tarafa 6 hafta tam yük vermez.
+/me kontrol grafisini 1 ve 2 haftada çekerek kaymanın gelişmediğini doğrular.
+#K
+/do Pelvis kaymış, halka instabil; simfizis açılmış veya sakroiliak ayrılmış.
+/me pelvik bağlayıcıyı (binder) büyük trokanterler hizasında bağlar, bacakları içe çevirip bağlar.
+/me kan ve sıvı resüsitasyonuna geçer; hipotansiyon sürüyorsa anjiyo embolizasyon veya preperitoneal pelvik paketleme ister.
+/me hemodinami düzelince eksternal fiksatör veya simfizis plağı ve iliosakral vidayla kesin tespit planlar.
+/me üretral kan (meatusta kan) arar; varsa sonda takmaz, üroloji ister.
+
+@kalca|kalça (femur boynu)
+#D
+/me pelvis AP ve kalçanın yan grafisini çektirir; femur boynunda kayma derecesini Garden sınıflamasıyla belirler.
+/me Garden I-II kaymamış, III-IV kaymış sayılır; kaymış kırıkta bacak kısalmış ve dışa dönük (eksternal rotasyonda) durur.
+/me yaş ve yürüme düzeyini sorar; gençte kemik korunur, yaşlıda protez düşünülür.
+/do Bacak kısalmış ve dışa mı dönmüş? Hasta yaşlı mı yoksa genç mi?
+#N
+/do Femur boynu kaymamış (Garden I-II).
+/me hastayı yatağa alır, ağrı kontrolü ve sıvıyı başlatır, 24-48 saat içinde ameliyat planlar.
+/me kayma olmamasına rağmen yük vermeyi yasaklar; yük verilirse kayma ve avasküler nekroz riski doğar.
+/me skopi altında 3 adet kanülize vidayla (in situ pinning) kırığı yerinde sabitler.
+/me ameliyat sonrası ilk günde koltuk değnekleriyle yürümeyi başlatır.
+#K
+/do Femur boynu kaymış (Garden III-IV); avasküler nekroz riski yüksek.
+/me genç hastada 6-8 saat içinde acil redüksiyon planlar; Garden III-IV'te kırığı skopiyle redükte edip vida veya dinamik kalça vidasıyla tespit eder.
+/me yaşlı hastada hemiartroplasti (bipolar protez) veya total kalça protezi için ameliyat hazırlığı yapar.
+/me protezde femur boynunu kesip başı çıkarır, kemik çimentosuyla gövdeyi yerleştirir, kalça dengesini ve bacak boyunu kontrol eder.
+/me ameliyat sonrası 1. gün ayağa kaldırır, ilk haftada heparin ile tromboz profilaksisi yapar.
+
+@femur|uyluk (femur şaftı)
+#D
+/me tüm femuru kalça ve diz eklemini içine alacak şekilde iki yönlü grafiyle çektirir.
+/me şaft kırığında kayma, açılanma ve kısalmayı ölçer; kısalma 2 santimetreden fazlaysa kaymış sayar.
+/me uyluk çevresini sağlam tarafla karşılaştırıp hematomun büyüklüğünü (1-1.5 litre kan kaybı) tahmin eder.
+/do Uyluk şiş ve gergin mi? Nabız ve his alınıyor mu? Yağ embolisi belirtisi var mı?
+#N
+/do Femur şaftı kaymamış veya çok hafif kaymış.
+/me yine de iskelet traksiyonu veya traksiyon atelle (Thomas) bacağı geçici sabitler.
+/me kaymamış kırıkta bile kilitli intramedüller çivi (antegrad) planlar; bu kırık yük altında kolayca kayar.
+/me ameliyat sonrası 1. gün koltuk değneğiyle yük vermeden yürütür, 6 haftada kontrol grafisi çeker.
+#K
+/do Femur şaftı kaymış, uyluk kısalmış ve dışa dönük.
+/me traksiyon atel (Hare veya Thomas) takıp tespit eder, yağ embolisi ve kan kaybı için damar yolu ve kan ürünlerini ayarlar.
+/me traksiyon masasında skopiyle kırığı kapalı redükte eder; kayma kapanmıyorsa küçük bir açık redüksiyon yapar.
+/me trokanter ucundan girip kılavuz tel ve rayba ile kanalı genişletir, kilitli intramedüller çiviyi ilerletip proksimal ve distal vidalarla kilitler.
+/me rotasyonu ve bacak boyunu sağlam taraflı karşılaştırır, ameliyat sonrası erken mobilizasyona geçer.
+
+@patella|diz kapağı (patella)
+#D
+/me diz AP, yan ve skyline (merchant) grafisi çektirir; kırık parçaları arasındaki mesafeye bakar.
+/me parçalar arası boşluk 3 milimetreden fazla veya eklem basamağı 2 milimetreden fazlaysa kaymış sayar.
+/me ekstansör mekanizmayı değerlendirir: hastanın düz bacak kaldırıp kaldıramadığını test eder.
+/do Düz bacak kaldırabiliyor mu? Diz eklemi şişliği (hemartroz) var mı?
+#N
+/do Diz kapağı kırığı kaymamış; ekstansör mekanizma sağlam, hasta düz bacağı kaldırabiliyor.
+/me hemartrozu gerekirse aspire eder, dizi tam ekstansiyonda silindir atel veya diz immobilizeriyle tespit eder.
+/me hastaya tam yük vermeye izin verir, 4-6 hafta immobilize eder, 2 haftada kontrol grafisi çektirir.
+/me kuadriseps güçlendirme ve diz fleksiyon açısını kademeli arttıran fizik tedavi başlatır.
+#K
+/do Diz kapağı kaymış; parçalar arası boşluk var veya ekstansör mekanizma kopmuş.
+/me ameliyat için hastayı hazırlar, turnike uygular, diz önünden boyuna kesi yapar.
+/me iki parçayı oturtup K telleri ve 8 şeklinde çelik tel ile gergi bandı (tension band) uygular.
+/me çok parçalıysa küçük parçaları çıkarıp parsiyel patellektomi yapar, patellar tendonu kalan parçaya dikerek onarır.
+/me ameliyat sonrası dizi ekstansiyonda atelle tutar, erken pasif fleksiyon hareketi başlatır.
+
+@tibia|bacak (tibia ve fibula)
+#D
+/me tibia ve fibulanın tamamını diz ve ayak bileğini içine alarak iki yönlü grafide gösterir.
+/me tibia şaft kırığında açılanmanın 5 dereceden, rotasyonun 10 dereceden, kısalmanın 1 santimetreden az, kortikal temasın %50'den fazla olmasını kabul edilen sınır sayar.
+/me ön bacak kompartmanı gerginliğini (5P: ağrı, solukluk, parestezi, felç, nabızsızlık) kontrol eder.
+/do Cilt açık mı? Kompartman gergin mi? Kırık kaymış mı?
+#N
+/do Tibia ve fibula kaymamış; hizalama kabul edilen sınırda.
+/me dizden ayağa kadar uzun bacak atel yapar, ayağı 90 derece nötr tutar, bacağı yükseltir.
+/me kompartman sendromu açısından 24-48 saat sıkı izler, 1-2 hafta sonra kontrol grafisiyle uzun bacak alçıya geçer.
+/me 4-6 hafta sonra patellar tendon taşıyan (PTB) alçıya veya fonksiyonel brace'e geçip yükü artırır.
+#K
+/do Tibia şaftı kaymış; hizalama kabul edilen sınırın dışında.
+/me traksiyonla bacağı kabaca hizalayıp uzun bacak atelle sabitler, kompartman gerginliğini saatlik izler.
+/me kilitli intramedüller çivi planlar: patellar tendon üzerinden girip skopiyle kılavuz teli ilerletir, rayba yapar, çiviyi yerleştirip proksimal ve distal vidalarla kilitler.
+/me yumuşak doku zedelenmesi ağırsa eksternal fiksatör kullanır, deri iyileşince çiviye geçer.
+/me kompartman sendromu gelişirse acil fasiyotomi yapar.
+
+@ayakbilek|ayak bileği
+#D
+/me ayak bileği AP, yan ve mortis grafisini çektirir; mortis (talus ve malleol) aralığını ve talus eğimini ölçer.
+/me Weber sınıflamasına göre fibula kırığının sindesmoza göre düzeyini belirler; medial açıklığın 4 milimetreyi geçmesini instabil sayar.
+/me stres grafisi veya yük altında grafiyle stabiliteyi kontrol eder.
+/do Mortis simetrik mi, talus yerinde mi? Medial malleol veya sindesmoz yaralanması var mı?
+#N
+/do Ayak bileği kırığı kaymamış (basamak 2 mm altı) ve stabil.
+/me kısa bacak atel veya CAM walker bot uygular; ayağı 90 derece nötr tutar.
+/me şişlik inince tam alçı veya walking boot ile 6 hafta tespit eder, 1 ve 2 haftada kontrol grafisi çektirir.
+/me yük vermeyi 4-6 hafta sonra kontrol grafisine göre başlatır.
+#K
+/do Ayak bileği kaymış; talus yerinden çıkmış (subluksasyon) veya mortis açılmış, instabil.
+/me kırık-çıkıkta hemen traksiyonla redüksiyon yapar: dizi bükerek ayağı hafif plantar fleksiyonda çeker ve talusu yerine oturtup atelle tespit eder.
+/me cildi gergin ve soluksa bekletmeden redüksiyon yapar; deri nekrozu riski vardır.
+/me medial ve lateral malleolü plak-vida veya kanülize vidayla açık redüksiyonla tespit eder; sindesmoz açıksa sindesmoz vidası veya tespit düğmesi koyar.
+/me ameliyat sonrası kısa bacak atelle ayağı nötr tutar, 2 hafta sonra dikişleri alır, yük vermeyi 6 hafta sonra başlatır.
+
+@ayak|ayak (metatars, kalkaneus, parmak)
+#D
+/me ayağı AP, yan ve oblik grafiyle çektirir; metatars kırıklarında kayma ve açılanmayı ölçer.
+/me kalkaneus kırığında Böhler açısını ve eklem yüzeyi basamağını değerlendirir; Lisfranc (orta ayak) yaralanması için yük altında grafi ister.
+/do Ayak kemerinde düzleşme var mı? Metatars kaymış ve ayak boyu kısalmış mı?
+#N
+/do Ayak kırığı kaymamış; ayak kemeri korunmuş.
+/me sert tabanlı ayakkabı veya kısa bacak alçı uygular, ayağı yüksekte tutar.
+/me 4-6 hafta yük vermez veya ağrı elverdiğince yük verir; kalkaneus kırığında 8-12 hafta yük vermez.
+/me kontrol grafisini 2 haftada çekip kaymanın gelişmediğini doğrular.
+#K
+/do Metatars veya kalkaneus kaymış; ayak yüzeyi çökmüş veya Lisfranc ayrışması var.
+/me ağrı kesici ve bölgesel blokla ayak kemiklerini traksiyonla hizalar, atelle tespit eder.
+/me metatars kırığında K teli veya mini plakla açık redüksiyon yapar, kalkaneusta lateral genişletilmiş yaklaşımla eklem yüzeyini oturtup plak koyar.
+/me Lisfranc ayrışmasında perkütan vida veya füzyon planlar, deri iyileşinceye kadar ameliyatı geciktirir.
