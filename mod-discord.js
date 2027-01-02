@@ -47,12 +47,21 @@ panel.addEventListener('toggle',()=>{
   if(gecerli(kimlik)){yukle();sayac=setInterval(()=>{if(!document.hidden&&document.body.classList.contains('kilit'))yukle()},60000)}else kurulum();
 });
 ANA.insertBefore(panel,ANA.querySelector('.mnav'));
-// Duyurular: depodaki zamanlanmış görev duyuru.json üretirse görünür.
-const liste=h('div'),duyuru=h('details',{class:'sc',id:'dcduyuru',hidden:''},h('summary',null,'Discord duyuruları'),liste);
-ANA.insertBefore(duyuru,panel.nextSibling);
-fetch('duyuru.json',{cache:'no-store'}).then(y=>y.ok?y.json():null).then(v=>{
-  if(!v||!Array.isArray(v.mesajlar)||!v.mesajlar.length)return;
-  liste.replaceChildren(h('p',{class:'say'},'#'+v.kanal),...v.mesajlar.map(m=>h('div',{class:'k'},h('b',null,String(m.yazar)),h('span',{class:'say'},' · '+new Date(m.zaman).toLocaleString('tr-TR')),h('p',{class:'tb',style:'white-space:pre-wrap'},String(m.metin)))));
-  duyuru.hidden=false;
-}).catch(()=>{});
+// Duyurular: duyuru.json dosyasından okunur; Discord hesabı gerekmez.
+const liste=h('div'),duyuru=h('details',{class:'sc',id:'dcduyuru',hidden:'',open:''},h('summary',null,'📢 VCFMD duyuruları'),liste);
+ANA.insertBefore(duyuru,panel);
+const tarih=z=>new Date(z).toLocaleString('tr-TR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+const kart=m=>h('div',{class:'k'},h('b',null,String(m.yazar)),h('span',{class:'say'},' · '+tarih(m.zaman)),h('p',{class:'tb',style:'white-space:pre-wrap'},String(m.metin)));
+function duyuruCiz(v){
+  const kanallar=(v&&Array.isArray(v.kanallar)?v.kanallar:[]).filter(k=>k.mesajlar&&k.mesajlar.length);
+  if(!kanallar.length)return;
+  const govde=h('div'),sek=h('div',{class:'dgm'});
+  const sec=i=>{[...sek.children].forEach((b,j)=>b.className=i===j?'ana':'');const m=kanallar[i].mesajlar;
+    const eski=m.slice(3);
+    govde.replaceChildren(...m.slice(0,3).map(kart),eski.length?h('button',{type:'button',class:'tam',onclick:e=>e.target.replaceWith(...eski.map(kart))},'Eski duyurular ('+eski.length+')'):'')};
+  kanallar.forEach((k,i)=>sek.append(h('button',{type:'button',onclick:()=>sec(i)},String(k.kanal))));
+  liste.replaceChildren(sek,govde,h('p',{class:'say'},'Discord’dan alındı: '+tarih(v.guncelleme)));
+  sec(0);duyuru.hidden=false;
+}
+fetch('duyuru.json',{cache:'no-store'}).then(y=>y.ok?y.json():null).then(duyuruCiz).catch(()=>{});
 })();

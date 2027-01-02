@@ -14,7 +14,6 @@ jobs:
       - run: python3 araclar/discord_duyuru.py
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-          DUYURU_KANAL: ${{ vars.DUYURU_KANAL }}
       - run: |
           if [ -n "$(git status --porcelain duyuru.json)" ]; then
             git config user.name "github-actions[bot]"

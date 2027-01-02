@@ -1,17 +1,23 @@
-"""Tek bir Discord duyuru kanalının son mesajlarını duyuru.json dosyasına yazar.
+"""Seçili Discord duyuru kanallarının son mesajlarını duyuru.json dosyasına yazar.
 
-Gerekli ortam değişkenleri: DISCORD_BOT_TOKEN (GitHub secret), DUYURU_KANAL (GitHub variable).
-Kanal @everyone'a kapalıysa hiçbir şey yayımlanmaz.
+Gerekli ortam değişkeni: DISCORD_BOT_TOKEN (GitHub secret).
+Yalnız KANALLAR listesindeki kanallar okunur; listedeki her şey herkese açık yayımlanır.
 """
 import json
 import os
 import re
 import sys
 import urllib.request
+from datetime import datetime, timezone
 
 API = "https://discord.com/api/v10"
 SUNUCU = "767382423696441395"
-KANALI_GOR = 1 << 10
+# Yalnız bu kanallar yayımlanır (ic-duyurular, ooc-duyurular, akademi-duyuru).
+KANALLAR = {
+    "1441930161376333894": "ic-duyurular",
+    "1502068359963869244": "ooc-duyurular",
+    "1503514360008540220": "akademi-duyuru",
+}
 
 
 def iste(yol: str, token: str):
@@ -23,15 +29,9 @@ def iste(yol: str, token: str):
         return json.load(yanit)
 
 
-def herkese_kapali(kanal: dict) -> bool:
-    return any(
-        o["id"] == SUNUCU and int(o.get("deny", 0)) & KANALI_GOR
-        for o in kanal.get("permission_overwrites", [])
-    )
-
-
 def temizle(mesaj: dict) -> str:
     metin = mesaj.get("content", "")
+    metin = re.split(r"\n\s*Katılacaklar Listesi", metin)[0]  # aday adları yayımlanmaz
     adlar = {u["id"]: u.get("global_name") or u["username"] for u in mesaj.get("mentions", [])}
     metin = re.sub(r"<@!?(\d+)>", lambda m: "@" + adlar.get(m.group(1), "üye"), metin)
     metin = re.sub(r"<@&\d+>", "@rol", metin)
@@ -57,15 +57,20 @@ def derle(mesajlar: list) -> list:
 
 def main() -> int:
     token = os.environ.get("DISCORD_BOT_TOKEN", "")
-    kanal_no = os.environ.get("DUYURU_KANAL", "")
-    if not token or not kanal_no.isdigit():
+    if not token:
         print("Kurulum yapılmamış; atlandı.")
         return 0
-    kanal = iste("/channels/" + kanal_no, token)
-    if kanal.get("guild_id") != SUNUCU or herkese_kapali(kanal):
-        print("Bu kanal VCFMD'de herkese açık değil; yayımlanmadı.")
-        return 1
-    veri = {"kanal": kanal.get("name", "duyuru"), "mesajlar": derle(iste(f"/channels/{kanal_no}/messages?limit=20", token))}
+    kanallar = [
+        {"kanal": ad, "mesajlar": derle(iste(f"/channels/{no}/messages?limit=20", token))}
+        for no, ad in KANALLAR.items()
+    ]
+    try:
+        with open("duyuru.json", encoding="utf-8") as dosya:
+            if json.load(dosya).get("kanallar") == kanallar:
+                return 0
+    except (OSError, ValueError):
+        pass
+    veri = {"guncelleme": datetime.now(timezone.utc).isoformat(timespec="seconds"), "kanallar": kanallar}
     with open("duyuru.json", "w", encoding="utf-8") as dosya:
         json.dump(veri, dosya, ensure_ascii=False, indent=1)
     return 0
