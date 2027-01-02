@@ -50,7 +50,7 @@ ANA.insertBefore(panel,ANA.querySelector('.mnav'));
 // Duyurular: duyuru.json dosyasından okunur; Discord hesabı gerekmez.
 const liste=h('div'),duyuru=h('details',{class:'sc',id:'dcduyuru',hidden:'',open:''},h('summary',null,'📢 VCFMD duyuruları'),liste);
 ANA.insertBefore(duyuru,panel);
-const tarih=z=>new Date(z).toLocaleString('tr-TR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+const tarih=z=>new Date(z).toLocaleString('tr-TR',String(z).length===10?{day:'2-digit',month:'2-digit',year:'numeric'}:{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
 const kart=m=>h('div',{class:'k'},h('b',null,String(m.yazar)),h('span',{class:'say'},' · '+tarih(m.zaman)),h('p',{class:'tb',style:'white-space:pre-wrap'},String(m.metin)));
 function duyuruCiz(v){
   const kanallar=(v&&Array.isArray(v.kanallar)?v.kanallar:[]).filter(k=>k.mesajlar&&k.mesajlar.length);
