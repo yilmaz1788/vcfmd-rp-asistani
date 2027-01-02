@@ -1,0 +1,50 @@
+// Discord paneli: sunucunun herkese açık widget verisini gösterir (bot, token veya mesaj okuma yok).
+// Sunucu ayarlarında "Sunucu Widget'ı" açık olmalıdır.
+(function(){
+'use strict';
+const SUNUCU=''; // VCFMD sunucu kimliği buraya yazılırsa herkes için hazır gelir.
+const ANA=document.getElementById('modmenu');if(!ANA)return;
+const ANAHTAR='vcfmd.discord',gecerli=k=>/^\d{17,20}$/.test(k);
+const h=(t,o,...c)=>{const e=document.createElement(t);for(const k in o||{}){if(k.startsWith('on'))e[k]=o[k];else if(k==='class')e.className=o[k];else e.setAttribute(k,o[k])}e.append(...c.filter(x=>x!=null&&x!==false));return e};
+let kimlik=SUNUCU;try{kimlik=kimlik||localStorage.getItem(ANAHTAR)||''}catch(e){}
+const govde=h('div'),panel=h('details',{class:'sc',id:'dcpanel'},h('summary',null,'Discord: sunucuda şu an neler oluyor'),govde);
+let sayac=0,istek=0;
+const yaz=id=>{kimlik=id;try{localStorage.setItem(ANAHTAR,id)}catch(e){}yukle()};
+function kurulum(uyari){
+  const g=h('input',{type:'text',inputmode:'numeric',placeholder:'Sunucu kimliği (17-20 rakam)',autocomplete:'off'});
+  govde.replaceChildren(h('p',{class:'say'},uyari||'Bağlamak için: Sunucu Ayarları → Widget → "Sunucu Widget’ını Etkinleştir". Aynı sayfadaki sunucu kimliğini buraya yapıştırın.'),g,
+    h('div',{class:'dgm'},h('button',{type:'button',class:'ana',onclick:()=>{const v=g.value.trim();if(gecerli(v))yaz(v);else kurulum('Sunucu kimliği 17-20 rakam olmalı.')}},'Bağla')));
+}
+const degistir=()=>SUNUCU?null:h('button',{type:'button',onclick:()=>{istek++;kurulum()}},'Sunucuyu değiştir');
+const dugmeler=(...ek)=>h('div',{class:'dgm'},h('button',{type:'button',onclick:()=>yukle()},'Yenile'),...ek,degistir());
+function ciz(v){
+  const uyeler=Array.isArray(v.members)?v.members:[],kanallar=(Array.isArray(v.channels)?v.channels:[]).slice().sort((a,b)=>a.position-b.position);
+  const DURUM={online:'🟢',idle:'🌙',dnd:'⛔'};
+  const satir=u=>h('div',{class:'satir'},h('span',null,(DURUM[u.status]||'⚪')+' '+u.username+(u.game&&u.game.name?' · '+u.game.name:'')));
+  const ses=kanallar.map(k=>[k,uyeler.filter(u=>u.channel_id===k.id)]).filter(x=>x[1].length);
+  let davet=null;
+  if(/^https:\/\/(discord\.gg|discord\.com\/invite)\//.test(v.instant_invite||''))davet=h('a',{href:v.instant_invite,target:'_blank',rel:'noopener noreferrer'},'Sunucuya katıl');
+  govde.replaceChildren(h('p',null,h('b',null,String(v.name||'Discord')),' · '+(Number(v.presence_count)||0)+' kişi çevrimiçi'),
+    h('h4',null,'Ses kanalları'),...(ses.length?ses.map(([k,l])=>h('div',null,h('p',{class:'say'},'🔊 '+k.name+' ('+l.length+')'),...l.map(satir))):[h('p',{class:'say'},'Seste kimse görünmüyor.')]),
+    h('h4',null,'Çevrimiçi'),...(uyeler.length?uyeler.map(satir):[h('p',{class:'say'},'Liste boş.')]),
+    h('p',{class:'say'},'Son güncelleme '+new Date().toLocaleTimeString('tr-TR')+' · Mesajlar gösterilmez; Discord en fazla 100 üye verir.'),dugmeler(davet));
+}
+async function yukle(){
+  if(!gecerli(kimlik)){kurulum();return}
+  const no=++istek;
+  if(!govde.firstChild)govde.replaceChildren(h('p',{class:'say'},'Yükleniyor…'));
+  try{
+    const y=await fetch('https://discord.com/api/guilds/'+kimlik+'/widget.json',{cache:'no-store',credentials:'omit'});
+    if(no!==istek)return;
+    if(!y.ok){hata(y.status===403?'Sunucunun widget’ı kapalı. Sunucu Ayarları → Widget bölümünden açın.':y.status===404?'Bu kimlikte sunucu bulunamadı.':y.status===429?'Discord çok sık istek aldı; biraz sonra tekrar deneyin.':'Discord yanıtı: '+y.status);return}
+    const v=await y.json();if(no===istek)ciz(v);
+  }catch(e){if(no===istek)hata('Discord’a ulaşılamadı. Claude önizlemesinde engellidir; GitHub Pages sürümünde çalışır.')}
+}
+const hata=m=>govde.replaceChildren(h('p',{class:'say'},m),dugmeler());
+panel.addEventListener('toggle',()=>{
+  clearInterval(sayac);
+  if(!panel.open){istek++;return}
+  if(gecerli(kimlik)){yukle();sayac=setInterval(()=>{if(!document.hidden&&document.body.classList.contains('kilit'))yukle()},60000)}else kurulum();
+});
+ANA.insertBefore(panel,ANA.querySelector('.mnav'));
+})();
