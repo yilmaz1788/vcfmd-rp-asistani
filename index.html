@@ -98,7 +98,8 @@ body.kilit #kapi{display:block}
 #modmenu .mbas{display:flex;gap:10px;align-items:center;margin-bottom:10px}
 #modmenu .mbas img,#modmenu .logo{width:52px;height:52px;border-radius:8px;object-fit:cover}#modmenu .logo{background:#c01d6b;display:flex;align-items:center;justify-content:center;font-size:28px}
 #modmenu .mbas b{font-size:20px;letter-spacing:1px}#modmenu .mbas small{display:block;color:#9aa3b8;font-size:12px}
-#modmenu .mnav{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;position:sticky;top:0;background:#0b0d12;padding:6px 0;z-index:3}
+#kapi h4{margin:12px 0 4px}#kapi .tb{font-size:13px;overflow-wrap:anywhere}#kapi button.tam{display:block;width:100%;text-align:left;margin:4px 0}#kapi input[type=checkbox]{width:auto;flex:none}
+#modmenu .mnav{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;position:sticky;top:0;background:#0b0d12;padding:6px 0;z-index:3}
 #kapi .mnav button{background:#141821;border:1px solid #262c3b;padding:8px 2px;font-size:12px}#kapi .mnav button.on{background:#c01d6b;border-color:#c01d6b}
 #kapi button{background:#262c3b;font-weight:500;cursor:pointer}#kapi button.ana,#kapi .cips button.on,#kapi form button{background:#c01d6b}
 #kapi .cips{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0;max-height:190px;overflow:auto}#kapi .cips button{padding:5px 9px;font-size:13px}#kapi .cips button.vk{border:1px solid #ffd24a}
@@ -609,7 +610,7 @@ var t1=a[7]+(R(a[4],6)^R(a[4],11)^R(a[4],25))+(a[4]&a[5]^~a[4]&a[6])+K[i]+x[i]|0
 a=[t1+t2|0,a[0],a[1],a[2],a[3]+t1|0,a[4],a[5],a[6]]}
 for(i=0;i<8;i++)h[i]=h[i]+a[i]|0}
 return h.map(function(v){return("00000000"+(v>>>0).toString(16)).slice(-8)}).join("")}
-function ac(){document.body.classList.remove("kilit");try{sessionStorage.setItem("vcfmdGiris",H)}catch(e){}window.scrollTo(0,0)}
+function ac(){window.vcfmdAcik=1;document.body.classList.remove("kilit");try{sessionStorage.setItem("vcfmdGiris",H)}catch(e){}window.scrollTo(0,0)}
 try{if(sessionStorage.getItem("vcfmdGiris")===H){var d=document.getElementById("kf");d.querySelectorAll("input").forEach(function(i){i.hidden=true});d.querySelector("button").textContent="Tıbbi rehberi aç"}}catch(e){}
 document.getElementById("kf").onsubmit=function(e){e.preventDefault();var v=document.getElementById("ks").value,u=document.getElementById("ku");
 if(u.hidden){ac();return}
@@ -617,6 +618,7 @@ if(!u.value.trim()){document.getElementById("kh").textContent="Kullanıcı adın
 if(sha(S+v)===H){if(window.vcfmdMenu)vcfmdMenu.ad(u.value.trim());e.target.querySelectorAll("input").forEach(function(i){i.hidden=true});e.target.querySelector("button").textContent="Tıbbi rehberi aç";document.getElementById("kh").textContent="";ac()}else{document.getElementById("kh").textContent="Şifre yanlış.";document.getElementById("ks").value=""}};
 })();
 </script>
+<script src="mod-form.js"></script>
 <script src="mod.js"></script>
 <script src="senaryo.js"></script>
 <script src="coklu.js"></script>

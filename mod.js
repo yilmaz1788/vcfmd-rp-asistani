@@ -26,9 +26,28 @@ const kopyaBtn=al=>btn('Kopyala',async()=>bildir(await kopyala(al())?'Kopyaland�
 
 // ---- Discord (webhook adresi yalnız bu tarayıcıda saklanır)
 const WH=/^https:\/\/(?:ptb\.|canary\.)?(?:discord|discordapp)\.com\/api\/webhooks\/\d+\/[\w-]+$/;
+// Ekip kurulumu: webhook depoya yalnız şifreli girer (PBKDF2 + AES-GCM). Boşsa elle girilir.
+const EKIP=window.VCFMD_EKIP||'';
+const b64=u=>btoa(String.fromCharCode(...u)),b64c=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+async function turet(parola,tuz){
+  const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(parola),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:tuz,iterations:600000},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+async function sifrele(metin,parola){
+  const tuz=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+  const c=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},await turet(parola,tuz),new TextEncoder().encode(metin)));
+  return b64(new Uint8Array([...tuz,...iv,...c]));
+}
+async function coz(kod,parola){
+  const v=b64c(kod.trim());
+  return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:v.slice(16,28)},await turet(parola,v.slice(0,16)),v.slice(28)));
+}
+let sonGonderim=0;
 async function gonder(metin,dosyalar){
   const u=D.ayar.webhook;
   if(!WH.test(u)){bildir('Önce Ayarlar sekmesine Discord webhook adresini girin.');return false}
+  if(Date.now()-sonGonderim<5000){bildir('Art arda gönderim engellendi; birkaç saniye bekleyin.');return false}
+  sonGonderim=Date.now();
   const f=new FormData(),ek=[...(dosyalar||[])];
   let icerik=metin;
   if(icerik.length>1900){ek.unshift(new File([metin],'rapor.txt',{type:'text/plain'}));icerik=metin.split('\n')[0].slice(0,200)+' (tamamı ekte)'}
@@ -222,7 +241,7 @@ function sGonderilen(s){
   if(!D.rapor.length&&!D.mesailer.length)s.append(h('p',{class:'say'},'Henüz kayıt yok.'));
   D.rapor.slice(0,80).forEach(r=>{const t=kutu('',r.metin,8);
     s.append(h('details',{class:'sc'},h('summary',null,(r.g?'✔ ':'• ')+r.tar+' · '+r.tur+(r.ad?' · '+r.ad:'')),t,h('div',{class:'dgm'},kopyaBtn(()=>t.value),
-      btn('Discord\u2019a gönder',async()=>{if(await gonder(t.value)){r.g=true;r.metin=t.value;kaydet()}}),btn('Sil',()=>{D.rapor.splice(D.rapor.indexOf(r),1);kaydet();ac(5)}))))});
+      btn('Discord\u2019a gönder',async()=>{if(await gonder(t.value)){r.g=true;r.metin=t.value;kaydet()}}),btn('Sil',()=>{D.rapor.splice(D.rapor.indexOf(r),1);kaydet();ac(SEKME.findIndex(x=>x[1]===sGonderilen))}))))});
   D.mesailer.slice(0,20).forEach(m=>s.append(h('details',{class:'sc'},h('summary',null,'Mesai · '+m.tar),kutu('',m.metin,6))));
 }
 function sAyar(s){
@@ -237,9 +256,23 @@ function sAyar(s){
     kaydet();bildir(n+' hasta kaydı alındı.')}catch(e){bildir('Dosya okunamadı.')}};
   s.append(alan('Ad Soyad',a),alan('Rütbe',r),alan('Yüz fotoğrafı',f),alan('Discord webhook (yalnız bu tarayıcıda saklanır)',w),
     btn('Ayarları kaydet',()=>{if(w.value&&!WH.test(w.value.trim())){bildir('Webhook adresi Discord adresi olmalı.');return}D.ayar.ad=a.value.trim();D.ayar.rutbe=r.value;D.ayar.webhook=w.value.trim();kaydet();kimlik();bildir('Ayarlar kaydedildi.')},'ana'),
+    ekipKurulum(()=>{w.value=D.ayar.webhook}),
     h('h3',null,'Veritabanını paylaş'),h('p',{class:'say'},'Dışa aktarılan dosyada hasta ve randevu kayıtları bulunur; webhook bulunmaz.'),
     h('div',{class:'dgm'},btn('Dışa aktar',()=>{const u=URL.createObjectURL(new Blob([JSON.stringify({hasta:D.hasta,randevu:D.randevu})],{type:'application/json'}));h('a',{href:u,download:'vcfmd-veritabani.json'}).click();setTimeout(()=>URL.revokeObjectURL(u),2000)})),
     alan('İçe aktar',ice));
+}
+function ekipKurulum(bitti){
+  const kod=kutu('Şifreli kurulum kodu',EKIP,3),anahtar=giris('Ekip anahtarı (en az 12 karakter)','','password'),adres=giris('Webhook adresi (yalnız kod üretirken)','','password');
+  const uret=btn('Rastgele anahtar üret',()=>{const a='abcdefghjkmnpqrstuvwxyz23456789';anahtar.type='text';anahtar.value=[...crypto.getRandomValues(new Uint8Array(20))].map(x=>a[x%a.length]).join('')});
+  return h('details',{class:'sc'},h('summary',null,'Ekip için şifreli webhook kurulumu'),
+    h('p',{class:'say'},'Personel: kurulum kodu ve ekip anahtarıyla bir kez bağlanır. Anahtarı yalnız ekibe özelden verin; giriş şifresiyle aynı olmasın.'),
+    kod,anahtar,h('div',{class:'dgm'},btn('Bağlan',async()=>{
+      try{const u=await coz(kod.value,anahtar.value);if(!WH.test(u))throw 0;D.ayar.webhook=u;kaydet();bitti();bildir('Discord bağlantısı kuruldu.')}catch(e){bildir('Kod veya ekip anahtarı yanlış.')}},'ana')),
+    h('p',{class:'say'},'Yönetici: kod üretmek için adresi ve anahtarı girin.'),adres,h('div',{class:'dgm'},uret,btn('Şifreli kod üret',async()=>{
+      const u=adres.value.trim()||D.ayar.webhook;
+      if(!WH.test(u)){bildir('Geçerli bir Discord webhook adresi girin.');return}
+      if(anahtar.value.length<12){bildir('Ekip anahtarı en az 12 karakter olmalı.');return}
+      kod.value=await sifrele(u,anahtar.value);adres.value='';bildir('Kod üretildi. Anahtarı bir yere not edin.')}),kopyaBtn(()=>kod.value)));
 }
 function sRehber(s){
   s.append(h('p',{class:'say'},'Senaryolar, kitapçık, teşhis, ilaç ve dikiş rehberi. Kullanıcı adı ve şifre ile açılır.'),$('kgiris'));
@@ -247,6 +280,11 @@ function sRehber(s){
 
 const SEKME=[['Raporlar',sRapor],['Hastalar',sHasta],['Mesai',sMesai],['Randevu',sRandevu],['Notlar',sNot],['Gönderilen',sGonderilen],['Ayarlar',sAyar],['Tıbbi Rehber',sRehber]];
 let aktif=0;
+if(window.VCFMD_EK){
+  const sakla=(tur,ad,metin,g,al)=>{if(ad&&al&&al.kimlik)hastaKaydet(ad,al.kimlik.value,al.tel&&al.tel.value,al.gorunus&&al.gorunus.value);D.rapor.unshift({t:Date.now(),tar:simdi(),tur,ad,metin,g});D.rapor.length=Math.min(D.rapor.length,200);return kaydet()};
+  const ek=window.VCFMD_EK({h,btn,alan,giris,kutu,simdi,anah,kopyaBtn,kopyala,bildir,gonder,sakla,D,kaydet,sekme:n=>ac(SEKME.findIndex(x=>x[0]===n))});
+  SEKME.splice(1,0,ek[0]);SEKME.splice(SEKME.length-2,0,ek[1]);
+}
 const depo=$('kgiris'),nav=h('div',{class:'mnav'}),govde=h('div',{class:'mgov'}),bas=h('div',{class:'mbas'});
 durum=h('div',{class:'mdurum',role:'status'});
 function kimlik(){
@@ -256,15 +294,15 @@ function kimlik(){
 function ac(i){
   aktif=i;durum.textContent='';
   if(depo.parentNode&&depo.parentNode!==ANA){ANA.append(depo)}
-  depo.hidden=i!==7;
+  depo.hidden=SEKME[i][1]!==sRehber;
   [...nav.children].forEach((b,j)=>b.classList.toggle('on',i===j));
   govde.textContent='';SEKME[i][1](govde);
 }
-SEKME.forEach(([ad],i)=>nav.append(btn((i+1)+' '+ad,()=>ac(i))));
+SEKME.forEach(([ad],i)=>nav.append(btn((i+1)%10+' '+ad,()=>ac(i))));
 ANA.append(bas,nav,govde,durum);kimlik();ac(0);
 window.vcfmdMenu={ac,ad:n=>{if(!D.ayar.ad&&n){D.ayar.ad=n;kaydet();kimlik()}}};
 document.addEventListener('keydown',e=>{
   if(!document.body.classList.contains('kilit')||e.ctrlKey||e.altKey||e.metaKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
-  if(e.key>='1'&&e.key<='8')ac(+e.key-1);
+  if(e.key>='0'&&e.key<='9'){const i=(+e.key+9)%10;if(SEKME[i])ac(i)}
 });
 })();
