@@ -75,7 +75,50 @@ summary{padding-top:8px;padding-bottom:8px}
 h1+small{font-size:12px;display:block;line-height:1.35}
 }
 @media(max-height:500px){.tabs{position:static}#chat{max-height:45vh}}
-</style></head><body><main>
+
+body.kilit>main{display:none}
+#kapi{display:none;min-height:100vh;background:#0b0d12;color:#e9ecf3;padding:18px 14px 40px;box-sizing:border-box}
+body.kilit #kapi{display:block}
+#kapi .w{max-width:760px;margin:0 auto}
+#kapi .ust{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+#kapi .ust i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#e5293e;box-shadow:0 0 10px #e5293e;animation:kp 1.4s infinite}
+@keyframes kp{50%{opacity:.25}}
+#kapi h1{font-size:22px;margin:0;letter-spacing:.5px}
+#kapi .alt{color:#9aa3b8;font-size:13px;margin:0 0 14px}
+#kapi .k{background:#141821;border:1px solid #262c3b;border-radius:10px;padding:12px 14px;margin:10px 0}
+#kapi .k h2{font-size:15px;margin:0 0 6px;color:#ffd24a}
+#kapi .k ul{margin:0;padding-left:18px}#kapi .k li{margin:3px 0}
+#kapi kbd{background:#262c3b;border:1px solid #39415a;border-radius:5px;padding:1px 7px;font:13px monospace}
+#kapi .uy{border-color:#7a5b16;background:#211b0c}
+#kapi form{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+#kapi input{flex:1;min-width:150px;background:#0b0d12;color:#e9ecf3;border-color:#39415a}
+#kapi button{background:#c01d6b;color:#fff;border:0;border-radius:7px;padding:9px 16px;font:inherit;font-weight:600}
+#kapi .hata{color:#ff7b8b;min-height:1.3em;font-size:13px;margin-top:6px}
+
+#modmenu .mbas{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+#modmenu .mbas img,#modmenu .logo{width:52px;height:52px;border-radius:8px;object-fit:cover}#modmenu .logo{background:#c01d6b;display:flex;align-items:center;justify-content:center;font-size:28px}
+#modmenu .mbas b{font-size:20px;letter-spacing:1px}#modmenu .mbas small{display:block;color:#9aa3b8;font-size:12px}
+#modmenu .mnav{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;position:sticky;top:0;background:#0b0d12;padding:6px 0;z-index:3}
+#kapi .mnav button{background:#141821;border:1px solid #262c3b;padding:8px 2px;font-size:12px}#kapi .mnav button.on{background:#c01d6b;border-color:#c01d6b}
+#kapi button{background:#262c3b;font-weight:500;cursor:pointer}#kapi button.ana,#kapi .cips button.on,#kapi form button{background:#c01d6b}
+#kapi .cips{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0;max-height:190px;overflow:auto}#kapi .cips button{padding:5px 9px;font-size:13px}#kapi .cips button.vk{border:1px solid #ffd24a}
+#kapi input,#kapi textarea,#kapi select{background:#0b0d12;color:#e9ecf3;border:1px solid #39415a;width:100%;box-sizing:border-box}
+#kapi .al{display:block;margin:7px 0}#kapi .al>span{display:block;font-size:12px;color:#9aa3b8}
+#kapi .iki{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+#kapi .sc{background:#141821;border:1px solid #262c3b;border-radius:8px;padding:7px 10px;margin:6px 0}#kapi .sc summary{cursor:pointer;font-weight:600}#kapi .sc input,#kapi .sc textarea{margin-top:6px}
+#kapi .dgm{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#kapi .satir{display:flex;gap:6px;align-items:center;border-top:1px solid #262c3b;padding:6px 0}#kapi .satir span{flex:1;overflow-wrap:anywhere}
+#kapi .say{color:#9aa3b8;font-size:13px}#kapi .saat{font-size:18px;font-weight:700;margin:6px 0}#kapi .saat.k{color:#ffd24a;font-size:15px}
+#kapi .mdurum{position:sticky;bottom:0;background:#0b0d12;color:#ffd24a;font-size:13px;min-height:1.4em;padding:4px 0}
+#kgiris[hidden]{display:none}
+#menuyeDon{margin:6px 0}
+</style></head><body class="kilit"><div id="kapi"><div class="w">
+<div id="modmenu"></div>
+<div id="kgiris" class="k" hidden><h2>Tıbbi rehber girişi</h2>
+<form id="kf" autocomplete="off"><input id="ku" placeholder="Kullanıcı adı" autocomplete="username"><input id="ks" type="password" placeholder="Şifre" autocomplete="current-password"><button type="submit">Giriş</button></form><div class="hata" id="kh"></div></div>
+
+</div></div>
+<main><button type="button" id="menuyeDon" onclick="document.body.classList.add('kilit');window.scrollTo(0,0)">← VCFMD menüsü</button>
 <h1>VCFMD RP Asistanı</h1>
 <small>Doktor · Paramedik · İtfaiye için /me akışı. Yalnızca oyun içi roleplay içindir, gerçek tıbbi rehber değildir.</small>
 <div class="tabs"><button id="t1" class="on">Vaka</button><button id="t2">Kitapçıkta ara</button><button id="t3">Teşhis rehberi</button><button id="t4">İlaç rehberi</button></div>
@@ -553,6 +596,28 @@ h1+small{font-size:12px;display:block;line-height:1.35}
 <div id="bar" hidden><div><button class="p" id="sirada">Sıradakini kopyala</button><span class="dim" id="say"></span></div></div>
 <textarea id="yedek" hidden rows="2" style="position:fixed;bottom:70px;left:14px;width:calc(100% - 28px)"></textarea>
 
+<script>
+(function(){
+var H="577a172b6cc731212f9b65b4437c99293d2d9cdf916acc2b53bef76aecd81138",S="vcfmd-rp:";
+function sha(m){var K=[1116352408,1899447441,-1245643825,-373957723,961987163,1508970993,-1841331548,-1424204075,-670586216,310598401,607225278,1426881987,1925078388,-2132889090,-1680079193,-1046744716,-459576895,-272742522,264347078,604807628,770255983,1249150122,1555081692,1996064986,-1740746414,-1473132947,-1341970488,-1084653625,-958395405,-710438585,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,-2117940946,-1838011259,-1564481375,-1474664885,-1035236496,-949202525,-778901479,-694614492,-200395387,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,-2067236844,-1933114872,-1866530822,-1538233109,-1090935817,-965641998],h=[1779033703,-1150833019,1013904242,-1521486534,1359893119,-1694144372,528734635,1541459225],b=unescape(encodeURIComponent(m)),L=b.length,i,j,w=[];
+function R(x,n){return x>>>n|x<<32-n}
+for(i=0;i<L;i++)w[i>>2]|=b.charCodeAt(i)<<24-8*(i%4);
+w[L>>2]|=128<<24-8*(L%4);var n=(L+8>>6)+1<<4;for(i=0;i<n;i++)w[i]=w[i]|0;w[n-1]=L*8;
+for(j=0;j<n;j+=16){var x=w.slice(j,j+16),a=h.slice(0),t;
+for(i=0;i<64;i++){if(i>=16){var s0=R(x[i-15],7)^R(x[i-15],18)^x[i-15]>>>3,s1=R(x[i-2],17)^R(x[i-2],19)^x[i-2]>>>10;x[i]=x[i-16]+s0+x[i-7]+s1|0}
+var t1=a[7]+(R(a[4],6)^R(a[4],11)^R(a[4],25))+(a[4]&a[5]^~a[4]&a[6])+K[i]+x[i]|0,t2=(R(a[0],2)^R(a[0],13)^R(a[0],22))+(a[0]&a[1]^a[0]&a[2]^a[1]&a[2])|0;
+a=[t1+t2|0,a[0],a[1],a[2],a[3]+t1|0,a[4],a[5],a[6]]}
+for(i=0;i<8;i++)h[i]=h[i]+a[i]|0}
+return h.map(function(v){return("00000000"+(v>>>0).toString(16)).slice(-8)}).join("")}
+function ac(){document.body.classList.remove("kilit");try{sessionStorage.setItem("vcfmdGiris",H)}catch(e){}window.scrollTo(0,0)}
+try{if(sessionStorage.getItem("vcfmdGiris")===H){var d=document.getElementById("kf");d.querySelectorAll("input").forEach(function(i){i.hidden=true});d.querySelector("button").textContent="Tıbbi rehberi aç"}}catch(e){}
+document.getElementById("kf").onsubmit=function(e){e.preventDefault();var v=document.getElementById("ks").value,u=document.getElementById("ku");
+if(u.hidden){ac();return}
+if(!u.value.trim()){document.getElementById("kh").textContent="Kullanıcı adını yazın.";return}
+if(sha(S+v)===H){if(window.vcfmdMenu)vcfmdMenu.ad(u.value.trim());e.target.querySelectorAll("input").forEach(function(i){i.hidden=true});e.target.querySelector("button").textContent="Tıbbi rehberi aç";document.getElementById("kh").textContent="";ac()}else{document.getElementById("kh").textContent="Şifre yanlış.";document.getElementById("ks").value=""}};
+})();
+</script>
+<script src="mod.js"></script>
 <script src="senaryo.js"></script>
 <script src="coklu.js"></script>
 <script src="detay.js"></script>
