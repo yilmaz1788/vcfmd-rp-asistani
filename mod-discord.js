@@ -64,4 +64,32 @@ function duyuruCiz(v){
   sec(0);duyuru.hidden=false;
 }
 fetch('duyuru.json',{cache:'no-store'}).then(y=>y.ok?y.json():null).then(duyuruCiz).catch(()=>{});
+// Kitapçıklar: bot discord-kitap.json yazınca görünür; yalnız açılınca indirilir.
+const kgov=h('div'),kitap=h('details',{class:'sc',id:'dckitap',hidden:''},h('summary',null,'📚 Discord kitapçıkları'),kgov);
+ANA.insertBefore(kitap,panel);
+const sadelik=s=>String(s).toLocaleLowerCase('tr');
+function kitapCiz(v){
+  const kanallar=v&&Array.isArray(v.kanallar)?v.kanallar:[];
+  const ara=h('input',{type:'text',placeholder:'Kitapçıklarda ara (en az 3 harf)',autocomplete:'off'}),liste=h('div');
+  const parca=m=>h('p',{class:'tb',style:'white-space:pre-wrap'},String(m));
+  const bolum=(k,mesajlar,acik)=>{const ic=h('div'),d=h('details',{class:'k'},h('summary',null,k.kanal),ic);
+    d.addEventListener('toggle',()=>{if(d.open&&!ic.firstChild)ic.append(...mesajlar.map(parca))});if(acik)d.open=true;return d};
+  const goster=()=>{const q=sadelik(ara.value.trim());let son='';const cikti=[];
+    for(const k of kanallar){
+      const m=q.length<3?k.mesajlar:k.mesajlar.filter(x=>sadelik(x).includes(q));
+      if(!m.length)continue;
+      if(k.kategori!==son){son=k.kategori;cikti.push(h('h4',null,String(son)))}
+      cikti.push(bolum(k,m,false));
+    }
+    liste.replaceChildren(...(cikti.length?cikti:[h('p',{class:'say'},'Sonuç yok.')]))};
+  ara.addEventListener('input',goster);
+  kgov.replaceChildren(ara,liste,h('p',{class:'say'},'Discord’dan alındı: '+tarih(v.guncelleme)));goster();
+}
+let kitapIstendi=false;
+fetch('discord-kitap.json',{method:'HEAD',cache:'no-store'}).then(y=>{if(y.ok)kitap.hidden=false}).catch(()=>{});
+kitap.addEventListener('toggle',()=>{
+  if(!kitap.open||kitapIstendi)return;kitapIstendi=true;
+  kgov.replaceChildren(h('p',{class:'say'},'Yükleniyor…'));
+  fetch('discord-kitap.json',{cache:'no-store'}).then(y=>y.json()).then(kitapCiz).catch(()=>{kitapIstendi=false;kgov.replaceChildren(h('p',{class:'say'},'Yüklenemedi; kapatıp tekrar açın.'))});
+});
 })();
