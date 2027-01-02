@@ -2,7 +2,7 @@
 // Sunucu ayarlarında "Sunucu Widget'ı" açık olmalıdır.
 (function(){
 'use strict';
-const SUNUCU=''; // VCFMD sunucu kimliği buraya yazılırsa herkes için hazır gelir.
+const SUNUCU='767382423696441395'; // VCFMD
 const ANA=document.getElementById('modmenu');if(!ANA)return;
 const ANAHTAR='vcfmd.discord',gecerli=k=>/^\d{17,20}$/.test(k);
 const h=(t,o,...c)=>{const e=document.createElement(t);for(const k in o||{}){if(k.startsWith('on'))e[k]=o[k];else if(k==='class')e.className=o[k];else e.setAttribute(k,o[k])}e.append(...c.filter(x=>x!=null&&x!==false));return e};
@@ -25,7 +25,7 @@ function ciz(v){
   let davet=null;
   if(/^https:\/\/(discord\.gg|discord\.com\/invite)\//.test(v.instant_invite||''))davet=h('a',{href:v.instant_invite,target:'_blank',rel:'noopener noreferrer'},'Sunucuya katıl');
   govde.replaceChildren(h('p',null,h('b',null,String(v.name||'Discord')),' · '+(Number(v.presence_count)||0)+' kişi çevrimiçi'),
-    h('h4',null,'Ses kanalları'),...(ses.length?ses.map(([k,l])=>h('div',null,h('p',{class:'say'},'🔊 '+k.name+' ('+l.length+')'),...l.map(satir))):[h('p',{class:'say'},'Seste kimse görünmüyor.')]),
+    h('h4',null,'Ses kanalları'),...(ses.length?ses.map(([k,l])=>h('div',null,h('p',{class:'say'},'🔊 '+k.name+' ('+l.length+')'),...l.map(satir))):[h('p',{class:'say'},kanallar.length?'Seste kimse görünmüyor.':'Herkese açık ses kanalı yok.')]),
     h('h4',null,'Çevrimiçi'),...(uyeler.length?uyeler.map(satir):[h('p',{class:'say'},'Liste boş.')]),
     h('p',{class:'say'},'Son güncelleme '+new Date().toLocaleTimeString('tr-TR')+' · Mesajlar gösterilmez; Discord en fazla 100 üye verir.'),dugmeler(davet));
 }
@@ -47,4 +47,12 @@ panel.addEventListener('toggle',()=>{
   if(gecerli(kimlik)){yukle();sayac=setInterval(()=>{if(!document.hidden&&document.body.classList.contains('kilit'))yukle()},60000)}else kurulum();
 });
 ANA.insertBefore(panel,ANA.querySelector('.mnav'));
+// Duyurular: depodaki zamanlanmış görev duyuru.json üretirse görünür.
+const liste=h('div'),duyuru=h('details',{class:'sc',id:'dcduyuru',hidden:''},h('summary',null,'Discord duyuruları'),liste);
+ANA.insertBefore(duyuru,panel.nextSibling);
+fetch('duyuru.json',{cache:'no-store'}).then(y=>y.ok?y.json():null).then(v=>{
+  if(!v||!Array.isArray(v.mesajlar)||!v.mesajlar.length)return;
+  liste.replaceChildren(h('p',{class:'say'},'#'+v.kanal),...v.mesajlar.map(m=>h('div',{class:'k'},h('b',null,String(m.yazar)),h('span',{class:'say'},' · '+new Date(m.zaman).toLocaleString('tr-TR')),h('p',{class:'tb',style:'white-space:pre-wrap'},String(m.metin)))));
+  duyuru.hidden=false;
+}).catch(()=>{});
 })();
